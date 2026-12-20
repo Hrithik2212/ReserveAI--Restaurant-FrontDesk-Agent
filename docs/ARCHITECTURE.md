@@ -2,27 +2,25 @@
 
 > **Assignment Reference:** Part 2 — Technical Implementation (60%) from [`CHALLENGE_STYATEMENT.txt`](../assigment/CHALLENGE_STYATEMENT.txt)
 > **Companion Business & Use Case Doc:** [`USE_CASE.md`](./USE_CASE.md)
-> **Scope of This Document:** Target technical architecture only — no application code is modified in this milestone.
+> **Scope of This Document:** End-to-end technical architecture blueprint for **GoodFoods Hearth**.
 > **Brand & Dataset:** **GoodFoods Hearth** — modeled on **Brik Oven** (Bengaluru; see scraped reference data in `data/brikoven/`) and scaled to **60+ real and virtual outlets** across **Bengaluru, Chennai, and Hyderabad**.
 
 ---
 
-## Baseline vs. Target Architecture Context
+## Architecture Summary
 
-The repository currently ships a lightweight starter prototype (`app.py`, `agent/`, `tests/`) built on Streamlit, in-memory storage, `llama-3.1-8b-instant` (via Groq / OpenAI-compatible API with offline `MockLLM` fallback), and 6 basic tools (`search_venues`, `check_availability`, `hold_table`, `confirm_booking`, `modify_booking`, `cancel_booking`).
+This document defines the end-to-end architecture for **GoodFoods Hearth's** personal AI front-desk system:
 
-This document defines the **target end-to-end architecture** that elevates that baseline into **GoodFoods Hearth's** personal AI front-desk system:
-
-| Layer | Current Starter Baseline | Target Architecture (This Blueprint) |
-| :--- | :--- | :--- |
-| **Positioning** | Reactive booking chatbot | Personal AI Front Desk (discovery, booking, reminders, launches, feedback, win-back, **Support Mode & staff relay**) |
-| **Channels** | Streamlit web chat | **Photon iMessage** (native contact list) + **React.js** web chat & Chat-to-Revenue Admin Dashboard |
-| **Backend & Agent** | Sync Python loop, no persistence | **FastAPI** async backend + single from-scratch main agent loop (**no LangChain**) + **MCP** tool layer (+ A2A contract seam) |
-| **Primary LLM** | `llama-3.1-8b-instant` | **Gemma 4 26B-A4B** (~3.8B active MoE params) + **5–10% A/B shadow router** (larger models / DeepSeek / Qwen 3) + fine-tuning flywheel *(Llama 3.1/3.3 8B kept as drop-in config swap)* |
-| **Memory** | Ephemeral session messages | **Honcho-style Waking + Dreaming** reasoning memory (Peer Cards, companion preferences, compressed summaries) — *Hindsight evaluated as alternative* |
-| **Dietary Safety** | None | **Model-driven guardrail layer** — fine-tuned dietary/allergen classifier &/or **typed Decisions API / Jev-style** evaluator with calibrated probabilities (`SAFE` / `UNSAFE` / `NEEDS_STAFF_CHECK`) — *no brittle hard SQL/regex filtering* |
-| **Proactive Engine** | None (user-only) | Durable **PostgreSQL-backed Scheduler / Queue** supporting user-driven, system-scheduled (jittered), and LLM-driven triggers |
-| **Data Store** | In-memory Python list | **PostgreSQL + `pgvector`** (60+ venues across BLR/CHN/HYD, menu items, reservations, receipts, memories, feedback, offers, support tickets, staff notes, attribution events, A/B trajectories) |
+| Layer | Architecture |
+| :--- | :--- |
+| **Positioning** | Personal AI Front Desk (discovery, booking, reminders, launches, feedback, win-back, **Support Mode & staff relay**) |
+| **Channels** | **Photon iMessage** (native contact list) + **React.js** web chat & Chat-to-Revenue Admin Dashboard |
+| **Backend & Agent** | **FastAPI** async backend + single from-scratch main agent loop (**no LangChain**) + **MCP** tool layer (+ A2A contract seam) |
+| **Primary LLM** | **Gemma 4 26B-A4B** (~3.8B active MoE params) + **5–10% A/B shadow router** (larger models / DeepSeek / Qwen 3) + fine-tuning flywheel *(Llama 3.1/3.3 8B kept as drop-in config swap)* |
+| **Memory** | **Honcho-style Waking + Dreaming** reasoning memory (Peer Cards, companion preferences, compressed summaries) — *Hindsight evaluated as alternative* |
+| **Dietary Safety** | **Model-driven guardrail layer** — fine-tuned dietary/allergen classifier &/or **typed Decisions API / Jev-style** evaluator with calibrated probabilities (`SAFE` / `UNSAFE` / `NEEDS_STAFF_CHECK`) — *no brittle hard SQL/regex filtering* |
+| **Proactive Engine** | Durable **PostgreSQL-backed Scheduler / Queue** supporting user-driven, system-scheduled (jittered), and LLM-driven triggers |
+| **Data Store** | **PostgreSQL + `pgvector`** (60+ venues across BLR/CHN/HYD, menu items, reservations, receipts, memories, feedback, offers, support tickets, staff notes, attribution events, A/B trajectories) |
 
 ---
 
@@ -202,27 +200,32 @@ sequenceDiagram
   6. Hard guardrails (never invent venue/slot/price/ID; hold before confirm; dietary claims require guardrail verdict)
 
 ### 2. MCP Tool Layer & A2A Contract Seam
-All side effects pass exclusively through the **MCP (Model Context Protocol)** tool server, exposing schema-described, idempotent capabilities:
+All side effects pass exclusively through the **MCP (Model Context Protocol)** tool server (`tools/registry.py`, validated via Pydantic v2 schemas in `tools/schemas.py`), exposing **22** schema-described, idempotent capabilities:
 
 | Category | MCP Tool Name | Purpose / Side Effect |
 | :--- | :--- | :--- |
-| **Discovery** | `search_restaurants` | Filter/rank 60+ venues by city, area, seating, ambiance tags, party size, rating, cost |
-| **Discovery** | `get_restaurant_details` | Full venue metadata, hours, accessibility, parking, hold policy, Google `place_id` |
-| **Discovery** | `search_menu_items` | Semantic (`pgvector`) + category search returning full ingredient & preparation prose |
-| **Booking** | `check_availability` | Live slot capacity check (30-min slots, 11:00–22:30) |
-| **Booking** | `hold_table` | Atomic 5-min hold with guest name & optional companion/occasion note |
-| **Booking** | `confirm_booking` | Finalize held booking (idempotent); triggers reminder queue jobs + attribution event |
-| **Booking** | `modify_booking` | Update date/slot/party size; automatically cancels & reschedules queued reminders |
-| **Booking** | `cancel_booking` | Cancel booking + cascade-cancel pending proactive reminders |
-| **Memory** | `recall_memory` | Retrieve Peer Card, companion notes, past visits, vector-matched preferences |
-| **Memory** | `save_memory` | Record explicit durable fact (with `subject`: `self` / companion name, provenance) |
-| **Lifecycle** | `record_feedback` | Log rating, sentiment, ordered-item link, outlet metrics |
-| **Lifecycle** | `generate_review_link` | Build Google Maps `writereview?placeid=...` URL + return draft snippet context |
-| **Lifecycle** | `schedule_followup` | Enqueue bounded, idempotent future trigger (respects quiet hours & caps) |
-| **Lifecycle** | `issue_offer` | Issue single-use, time-bounded win-back coupon tied to `user_id` |
-| **Support** | `create_support_ticket` | Structured grievance / operational inquiry ticket with severity & SLA |
-| **Support** | `relay_staff_note` | Push live host-stand note (late arrival, birthday, wheelchair, kitchen allergy alert) |
-| **Support** | `escalate_to_human` | Pause bot auto-replies, assign ticket + brief summary to human support agent |
+| **Discovery** | `search_restaurants` | Filter and rank GoodFoods Hearth outlets across Bengaluru, Chennai, and Hyderabad (party size, rating, cost, tags, programs, outdoor, parking, wheelchair accessibility) |
+| **Discovery** | `get_restaurant_details` | Fetch full outlet metadata, table summary by zone, hours, programs, and hold policy |
+| **Discovery** | `search_menu_items` | Hybrid category-chunk vector + BM25 search over the 197-item menu with automatic BM25 fallback |
+| **Discovery** | `get_offers_and_programs` | Query active offers (Unlimited Pizza, Focaccia Lunch, Mini Pizzas) and programs |
+| **Safety** | `dietary_guardrail_check` | Model-driven allergen/dietary safety check over full dish prose and companion profiles (`standard` / `strict` / `severe_allergy`) |
+| **Booking** | `check_availability` | Check table-level slot capacity (30-min slots, 11:00–22:30) and suggest matching tables or nearby open slots |
+| **Booking** | `hold_table` | Place an atomic 5-min table-level hold (supports combinable tables, dietary/occasion notes, optional configurable TTL) |
+| **Booking** | `confirm_booking` | Confirm a held booking idempotently and enqueue pre-arrival reminders |
+| **Booking** | `modify_booking` | Reallocate table(s), increment `slot_version`, and reschedule queued reminders |
+| **Booking** | `cancel_booking` | Cancel booking, release table(s), and cascade-cancel pending reminders |
+| **Booking** | `get_booking` | Fetch reservation details, assigned table(s), and attached staff notes |
+| **Memory** | `recall_memory` | Retrieve guest Peer Card, companion dietary notes, recent visits, and relevant memories |
+| **Memory** | `save_memory` | Persist a durable guest or companion observation with optional vector embedding |
+| **Lifecycle** | `record_feedback` | Log post-visit rating and sentiment; flags negative feedback to suppress review prompts |
+| **Lifecycle** | `generate_review_link` | Build Google Maps `writereview?placeid=...` deep-link + copyable draft (refused for negative visits) |
+| **Lifecycle** | `issue_offer` | Issue a single-use, time-bounded Embers Circle return perk code |
+| **Lifecycle** | `schedule_followup` | Schedule an idempotent future trigger respecting 22:00–09:30 IST quiet hours & caps |
+| **Reactions** | `react_to_message` | Set or remove any Unicode emoji tapback reaction (blocked in Support Mode, complaints, allergy alerts, low affinity) |
+| **Support** | `check_support_tickets` | List open or historical support tickets for a guest |
+| **Support** | `create_support_ticket` | Create a structured grievance/inquiry ticket with severity-based SLA (`low` / `medium` / `high` / `critical`) |
+| **Support** | `relay_staff_note` | Push a live host-stand or kitchen allergy note to an outlet |
+| **Support** | `escalate_to_human` | Escalate a ticket to a shift manager and pause bot auto-replies |
 
 - **A2A (Agent-to-Agent) Seam:** Standard JSON task envelope (`task_id`, `source_agent`, `target_capability`, `payload`, `callback_url`) reserved for future external peer agents (POS orchestrator, delivery aggregators, hotel concierges, table-inventory partners) without modifying the single main agent loop.
 
