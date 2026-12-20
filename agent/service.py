@@ -69,6 +69,7 @@ _CURATED_PROVIDER_MODELS: dict[str, tuple[str, ...]] = {
         "openai/gpt-oss-120b:free",
     ),
     "gemini": (
+        "gemma-4-26b-a4b-it",
         "gemma-4-31b-it",
         "gemini-helium",
         "gemini-2.5-flash",
@@ -91,11 +92,12 @@ _CURATED_PROVIDER_MODELS: dict[str, tuple[str, ...]] = {
 }
 
 # Ordered default primary + fallback chain for USER_MESSAGE turns.
-# Uses Gemma 4 across every provider: Vaaya (26B A4B free) -> Gemini (31B) -> OpenRouter (26B A4B).
+# Vaaya (26B A4B free) -> Gemini (26B A4B) -> OpenRouter (26B A4B) -> Gemini (31B).
 DEFAULT_FALLBACK_CHAIN: tuple[tuple[str, str], ...] = (
     ("vaaya", "google/gemma-4-26b-a4b-it:free"),
-    ("gemini", "gemma-4-31b-it"),
+    ("gemini", "gemma-4-26b-a4b-it"),
     ("openrouter", "google/gemma-4-26b-a4b-it"),
+    ("gemini", "gemma-4-31b-it"),
 )
 
 _PROVIDER_DISPLAY_ORDER: tuple[str, ...] = ("vaaya", "gemini", "openrouter", "openai-compatible")

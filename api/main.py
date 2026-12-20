@@ -12,6 +12,10 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from agent.proactive_triggers import (
+    scan_abandoned_threads,
+    scan_winback_candidates,
+)
 from agent.scheduler import (
     fire_scheduled_event,
     list_scheduled_events,
@@ -36,8 +40,12 @@ logger = logging.getLogger(__name__)
 
 
 async def _scheduler_loop(poll_seconds: float) -> None:
+    proactive_scan = (os.environ.get("PROACTIVE_SCAN_ENABLED") or "false").strip().lower() in ("1", "true", "yes")
     while True:
         try:
+            if proactive_scan:
+                await asyncio.to_thread(scan_abandoned_threads)
+                await asyncio.to_thread(scan_winback_candidates)
             summary = await asyncio.to_thread(process_due_events)
             if summary.get("claimed"):
                 logger.info(
@@ -267,3 +275,45 @@ def force_fire_scheduled_event(event_id: str, channel: Literal["web", "imessage"
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except Exception as exc:
         raise HTTPException(status_code=500, detail=f"Trigger fire failed: {type(exc).__name__}: {exc}") from exc
+
+
+@app.post("/api/proactive/scan-abandoned")
+def trigger_scan_abandoned(
+    conversation_id: str | None = Query(default=None),
+    min_idle_minutes: int = Query(default=120, ge=0, le=10080),
+    force_due: bool = Query(default=False),
+    limit: int = Query(default=20, ge=1, le=100),
+):
+    try:
+        return scan_abandoned_threads(
+            conversation_id=conversation_id,
+            min_idle_minutes=min_idle_minutes,
+            force_due=force_due,
+            limit=limit,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Scan failed: {type(exc).__name__}: {exc}") from exc
+
+
+@app.post("/api/proactive/scan-winback")
+def trigger_scan_winback(
+    user_id: str | None = Query(default=None),
+    min_days: int = Query(default=21, ge=0, le=365),
+    max_days: int = Query(default=30, ge=1, le=365),
+    force_due: bool = Query(default=False),
+    limit: int = Query(default=20, ge=1, le=100),
+):
+    try:
+        return scan_winback_candidates(
+            user_id=user_id,
+            min_days=min_days,
+            max_days=max_days,
+            force_due=force_due,
+            limit=limit,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Scan failed: {type(exc).__name__}: {exc}") from exc

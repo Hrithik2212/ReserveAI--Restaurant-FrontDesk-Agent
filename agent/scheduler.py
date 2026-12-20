@@ -1,14 +1,15 @@
-"""Durable PostgreSQL-backed scheduler worker for system-scheduled triggers.
+"""Durable PostgreSQL-backed scheduler worker for proactive triggers.
 
 Handles:
-- Pre-arrival reminders (``PRE_ARRIVAL_REMINDER``, ``PRE_ARRIVAL_HEADSUP``)
-- Post-visit feedback check-ins (``POST_VISIT_FEEDBACK``)
+- System-scheduled: ``PRE_ARRIVAL_REMINDER``, ``PRE_ARRIVAL_HEADSUP``, ``POST_VISIT_FEEDBACK``
+- Agent/LLM-driven: ``ABANDONED_INTENT``, ``WINBACK_OFFER``
 
-Every event re-verifies reservation status, ``slot_version`` freshness, and
-(for feedback) open support tickets right before firing. Eligible events are
-sent to ``PolicyOrchestrator`` as a transient ``role="system"`` instruction
-with personalized guest context so the bot drafts and persists a warm,
-natural outbound message.
+Every event re-verifies eligibility (reservation status, ``slot_version`` freshness,
+open support tickets, promo opt-in, live slot availability for abandoned nudges, and
+positive/neutral feedback for win-back offers) right before firing. Eligible events
+are sent to ``PolicyOrchestrator`` as a transient ``role="system"`` instruction with
+personalized guest context so the bot drafts and persists a warm, natural outbound
+message.
 """
 
 from __future__ import annotations
@@ -36,14 +37,30 @@ from agent.service import (
     resolve_llm_client,
 )
 from db import get_conn
+from tools.booking import check_availability
 from tools.common import IST, is_uuid, serialize_row
+from tools.lifecycle import issue_offer
 
 PRE_ARRIVAL_TYPES = frozenset({"PRE_ARRIVAL_REMINDER", "PRE_ARRIVAL_HEADSUP"})
 CANCELLED_RES_STATUSES = frozenset({"CANCELLED", "EXPIRED", "NO_SHOW"})
 
+_TRIGGER_ALIASES: dict[str, TriggerType] = {
+    "WINBACK_OFFER": TriggerType.WINBACK,
+}
+
+_DEFAULT_WINBACK_OFFER: dict[str, Any] = {
+    "tag": "WELCOME BACK",
+    "title": "Complimentary dessert on us",
+    "perk_desc": "Free Classic Tiramisu on your next dine-in visit (min bill Rs 800).",
+    "valid_days": 7,
+    "discount_meta": {"type": "free_item", "item_code": "DES-005", "min_bill_inr": 800},
+}
+
 
 def _as_trigger_type(event_type: str) -> TriggerType:
     normalized = (event_type or "").upper().strip()
+    if normalized in _TRIGGER_ALIASES:
+        return _TRIGGER_ALIASES[normalized]
     try:
         return TriggerType(normalized)
     except ValueError:
@@ -76,6 +93,103 @@ def check_event_eligibility(
     ev_type = str(event.get("event_type") or "").upper().strip()
     payload = _parse_payload(event.get("payload"))
     res_id = event.get("reservation_id")
+    user_id = str(event.get("user_id") or "")
+
+    if ev_type == "ABANDONED_INTENT":
+        cur.execute("SELECT promo_opt_in FROM users WHERE id = %s", (user_id,))
+        u = cur.fetchone()
+        if not u or not u.get("promo_opt_in"):
+            return "skip", None, "promo_opted_out"
+
+        cur.execute(
+            """
+            SELECT 1 FROM support_tickets
+            WHERE user_id = %s AND status IN ('OPEN', 'ESCALATED')
+            LIMIT 1
+            """,
+            (user_id,),
+        )
+        if cur.fetchone():
+            return "skip", None, "open_support_ticket"
+
+        last_msg_at = payload.get("last_msg_at")
+        if last_msg_at:
+            cur.execute(
+                """
+                SELECT 1 FROM reservations
+                WHERE user_id = %s
+                  AND status IN ('HELD', 'CONFIRMED', 'MODIFIED', 'SEATED', 'COMPLETED')
+                  AND created_at >= %s::timestamptz
+                LIMIT 1
+                """,
+                (user_id, str(last_msg_at)),
+            )
+            if cur.fetchone():
+                return "cancel", None, "user_already_booked"
+
+        venue_slug = payload.get("venue_slug")
+        booking_date = payload.get("booking_date")
+        slot = payload.get("slot")
+        party_size = payload.get("party_size")
+        if venue_slug and booking_date and slot and party_size:
+            try:
+                slot_dt = datetime.fromisoformat(f"{booking_date}T{slot}:00").replace(tzinfo=IST)
+            except ValueError:
+                slot_dt = None
+            if slot_dt is not None and slot_dt < now_ist_datetime():
+                return "cancel", None, "slot_in_past"
+            avail = check_availability(str(venue_slug), str(booking_date), str(slot), int(party_size))
+            if not avail.get("ok") or not (avail.get("data") or {}).get("available"):
+                return "skip", None, "slot_no_longer_open"
+            return "fire", None, "slot_still_open"
+
+        return "fire", None, "eligible_discovery_nudge"
+
+    if ev_type == "WINBACK_OFFER":
+        cur.execute("SELECT promo_opt_in FROM users WHERE id = %s", (user_id,))
+        u = cur.fetchone()
+        if not u or not u.get("promo_opt_in"):
+            return "skip", None, "promo_opted_out"
+
+        cur.execute(
+            """
+            SELECT 1 FROM support_tickets
+            WHERE user_id = %s AND status IN ('OPEN', 'ESCALATED')
+            LIMIT 1
+            """,
+            (user_id,),
+        )
+        if cur.fetchone():
+            return "skip", None, "open_support_ticket"
+
+        cur.execute(
+            """
+            SELECT rating, sentiment FROM feedback
+            WHERE user_id = %s
+            ORDER BY created_at DESC
+            LIMIT 1
+            """,
+            (user_id,),
+        )
+        latest_fb = cur.fetchone()
+        if latest_fb and (
+            str(latest_fb.get("sentiment") or "").lower() == "negative"
+            or int(latest_fb.get("rating") or 0) <= 3
+        ):
+            return "skip", None, "negative_latest_feedback"
+
+        cur.execute(
+            """
+            SELECT 1 FROM reservations
+            WHERE user_id = %s AND status IN ('HELD', 'CONFIRMED', 'MODIFIED')
+            LIMIT 1
+            """,
+            (user_id,),
+        )
+        if cur.fetchone():
+            return "cancel", None, "user_has_active_booking"
+
+        return "fire", None, "eligible_winback"
 
     if not res_id:
         return "fire", None, "no_reservation_link"
@@ -257,13 +371,76 @@ def _compose_system_instruction(event_type: str, payload: dict[str, Any]) -> str
             "Keep it to 1-2 short, natural text lines (never ask for a robotic 1-5 score). "
             "Do not mention this system trigger."
         )
+    if ev_type == "ABANDONED_INTENT":
+        venue_name = payload.get("venue_name") or payload.get("venue_slug") or venue
+        booking_date = payload.get("booking_date")
+        slot_bits = [f"guest={guest}", f"venue={venue_name}"]
+        if booking_date:
+            slot_bits.append(f"date={booking_date}")
+        if slot:
+            slot_bits.append(f"slot={slot}")
+        if party_size:
+            slot_bits.append(f"party_size={party_size}")
+        if payload.get("slot_still_open"):
+            slot_bits.append("slot_still_open=true")
+        ab_ctx = "; ".join(slot_bits)
+        return (
+            f"[SYSTEM TRIGGER: {ev_type}] Gently nudge {guest} to pick up their dining search "
+            f"({ab_ctx}). If slot_still_open=true, mention that exact slot is still open and "
+            "offer to hold it with one quick reply. No pressure, zero guilt-tripping, 1-2 short "
+            "natural text lines. Do not mention this system trigger."
+        )
+    if ev_type == "WINBACK_OFFER":
+        days_since = payload.get("days_since_visit")
+        last_venue = payload.get("last_venue") or venue
+        offer_code = payload.get("offer_code") or ""
+        offer_title = payload.get("offer_title") or ""
+        offer_perk = payload.get("offer_perk_desc") or ""
+        offer_validity = payload.get("offer_validity") or ""
+        days_phrase = f"{days_since} days" if days_since else "a few weeks"
+        return (
+            f"[SYSTEM TRIGGER: {ev_type}] Welcome {guest} back warmly — it's been {days_phrase} "
+            f"since their last visit ({last_venue}). Share their single-use perk "
+            f"({offer_code}: {offer_title} — {offer_perk}, {offer_validity}) naturally in 1-2 "
+            "short text lines and invite them to book when they're ready. "
+            "Do not mention this system trigger."
+        )
     return (
         f"[SYSTEM TRIGGER: {ev_type}] Send a short, warm, personalized follow-up to {guest} "
         f"using ({context_line}). Do not mention this system trigger."
     )
 
 
-def _resolve_target_conversation(cur, user_id: str, venue_name: str | None = None) -> tuple[str, list[dict[str, Any]]]:
+def _resolve_target_conversation(
+    cur,
+    user_id: str,
+    venue_name: str | None = None,
+    conversation_id: str | None = None,
+) -> tuple[str, list[dict[str, Any]]]:
+    if conversation_id and is_uuid(conversation_id):
+        cur.execute(
+            """
+            SELECT id::text AS id
+            FROM conversations
+            WHERE id = %s AND user_id = %s
+            LIMIT 1
+            """,
+            (conversation_id, user_id),
+        )
+        exact = cur.fetchone()
+        if exact:
+            conv_id = exact["id"]
+            cur.execute(
+                """
+                SELECT id::text AS id, sender, mode, text, tool_context, created_at
+                FROM messages
+                WHERE conversation_id = %s
+                ORDER BY created_at ASC, id ASC
+                """,
+                (conv_id,),
+            )
+            return conv_id, cur.fetchall()
+
     cur.execute(
         """
         SELECT id::text AS id
@@ -372,14 +549,42 @@ def fire_scheduled_event(
             ev_type = str(event["event_type"]).upper().strip()
             peer_card, session_state = _load_guest_contexts(cur, user_id)
             trigger_payload = _build_trigger_payload(cur, event, reservation, peer_card)
-            system_instruction = _compose_system_instruction(ev_type, trigger_payload)
+            if ev_type == "ABANDONED_INTENT" and reason == "slot_still_open":
+                trigger_payload["slot_still_open"] = True
+            target_conv_id = trigger_payload.get("conversation_id") if ev_type == "ABANDONED_INTENT" else None
             conv_id, prior_rows = _resolve_target_conversation(
                 cur,
                 user_id,
-                trigger_payload.get("venue"),
+                trigger_payload.get("venue") or trigger_payload.get("last_venue"),
+                conversation_id=str(target_conv_id) if target_conv_id else None,
             )
             prior_history = _reconstruct_llm_history(prior_rows)
             reservation_id = str(event["reservation_id"]) if event.get("reservation_id") else None
+
+    # 1b. For WINBACK_OFFER, issue a single-use expiring offer right before firing
+    #     so expiry starts on delivery and no coupons are wasted on skipped events.
+    pre_cards: list[dict[str, Any]] = []
+    if ev_type == "WINBACK_OFFER":
+        offer_cfg = dict(trigger_payload.get("offer_config") or _DEFAULT_WINBACK_OFFER)
+        offer_res = issue_offer(
+            user_id=user_id,
+            tag=str(offer_cfg.get("tag") or "WELCOME BACK"),
+            title=str(offer_cfg.get("title") or "Complimentary dessert on us"),
+            perk_desc=str(offer_cfg.get("perk_desc") or "Free Classic Tiramisu on your next visit."),
+            valid_days=int(offer_cfg.get("valid_days") or 7),
+            discount_meta=offer_cfg.get("discount_meta") if isinstance(offer_cfg.get("discount_meta"), dict) else None,
+        )
+        if offer_res.get("ok"):
+            offer_data = (offer_res.get("data") or {}).get("offer") or {}
+            card_hint = offer_res.get("card_hint")
+            if isinstance(card_hint, dict):
+                pre_cards.append(card_hint)
+            trigger_payload["offer_code"] = offer_data.get("code")
+            trigger_payload["offer_title"] = offer_data.get("title")
+            trigger_payload["offer_perk_desc"] = offer_data.get("perk_desc")
+            trigger_payload["offer_validity"] = (card_hint or {}).get("validity") or f"Valid for {offer_cfg.get('valid_days', 7)} days"
+
+    system_instruction = _compose_system_instruction(ev_type, trigger_payload)
 
     # 2. Invoke PolicyOrchestrator with TriggerType + transient role="system" instruction.
     client = llm_client if llm_client is not None else resolve_llm_client(session_id=conv_id)
@@ -410,13 +615,13 @@ def fire_scheduled_event(
     active_model = str(getattr(client, "model", None) or active_model)
 
     bubbles_text = [b for b in result.output.bubbles if b.strip()] or [result.output.text]
-    deduped_cards = _dedupe_card_hints(result.card_hints)
+    deduped_cards = _dedupe_card_hints([*pre_cards, *result.card_hints])
     thought_trace = _build_thought_trace(result, provider_name=active_provider, model_id=active_model)
     if thought_trace is not None:
         thought_trace["label"] = f"Proactive · {ev_type} · {active_model}"
         thought_trace["steps"].insert(
             0,
-            {"tool": "scheduler_guard", "note": f"Verified booking active ({reason}). Sent system trigger."},
+            {"tool": "scheduler_guard", "note": f"Pre-fire check passed ({reason}). Sent system trigger."},
         )
 
     sent_base_dt = now_ist_datetime()
