@@ -1,0 +1,4 @@
+name: gemini-provider
+kind: model-provider
+version: 1.0.0
+description: Google Gemini AI (OpenAI-compatible /v1beta/openai and native /v1beta generateContent)

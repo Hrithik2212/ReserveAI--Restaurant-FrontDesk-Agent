@@ -1,0 +1,4 @@
+name: openai-compatible-provider
+kind: model-provider
+version: 1.0.0
+description: Generic OpenAI-compatible chat-completions endpoint (Groq, Together, Ollama, vLLM, llama.cpp, LM Studio)

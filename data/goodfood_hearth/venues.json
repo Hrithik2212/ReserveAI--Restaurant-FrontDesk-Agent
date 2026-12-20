@@ -1,0 +1,8164 @@
+{
+  "brand": "GoodFood Hearth",
+  "count": 62,
+  "venues": [
+    {
+      "venue_code": "GFH-BLR-01",
+      "slug": "church-street",
+      "name": "GoodFood Hearth — Church Street",
+      "city": "Bengaluru",
+      "area": "Church Street",
+      "address": "#19, Church St, Bangalore 560001",
+      "pincode": "560001",
+      "phone": "+91 9148100119",
+      "format": "flagship",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.5,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "flagship",
+        "est-2016",
+        "date-night",
+        "central",
+        "groups"
+      ],
+      "capacity": 48,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "CHURCH_STREET_GFH",
+      "is_virtual": false,
+      "source_template_slug": "church-street",
+      "notes": "Original 2016 flagship outlet."
+    },
+    {
+      "venue_code": "GFH-BLR-02",
+      "slug": "indiranagar",
+      "name": "GoodFood Hearth — Indiranagar",
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "address": "872/A, HAL 2nd Stage, 80 Ft Road, Bangalore 560038",
+      "pincode": "560038",
+      "phone": "+91 6364938519",
+      "format": "flagship",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.6,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "wine",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "flagship",
+        "wine",
+        "breakfast",
+        "outdoor",
+        "date-night",
+        "groups"
+      ],
+      "capacity": 76,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T19",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T20",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_INDIRANAGAR",
+      "is_virtual": false,
+      "source_template_slug": "indiranagar",
+      "notes": "Features curated wine menu and breakfast service."
+    },
+    {
+      "venue_code": "GFH-BLR-03",
+      "slug": "koramangala",
+      "name": "GoodFood Hearth — Koramangala",
+      "city": "Bengaluru",
+      "area": "Koramangala",
+      "address": "Prem Chambers, Jyoti Nivas College Rd, Koramangala Industrial Layout, Bengaluru 560034",
+      "pincode": "560034",
+      "phone": "080-40998032",
+      "format": "flagship",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.5,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "flagship",
+        "outdoor",
+        "groups",
+        "students",
+        "date-night"
+      ],
+      "capacity": 60,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_KORAMANGALA",
+      "is_virtual": false,
+      "source_template_slug": "koramangala",
+      "notes": ""
+    },
+    {
+      "venue_code": "GFH-BLR-04",
+      "slug": "whitefield",
+      "name": "GoodFood Hearth — Whitefield",
+      "city": "Bengaluru",
+      "area": "Whitefield",
+      "address": "20-A3, Ground Floor, Santosh Tower, 3rd Road, EPIP Zone, Whitefield, Bengaluru 560066",
+      "pincode": "560066",
+      "phone": "080-48145609",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "groups",
+        "parking",
+        "family"
+      ],
+      "capacity": 66,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_WHITEFIELD",
+      "is_virtual": false,
+      "source_template_slug": "whitefield",
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST)."
+    },
+    {
+      "venue_code": "GFH-BLR-05",
+      "slug": "hsr",
+      "name": "GoodFood Hearth — HSR Layout",
+      "city": "Bengaluru",
+      "area": "HSR Layout",
+      "address": "1791, 19th Main Rd, Vanganahalli, 1st Sector, HSR Layout, Bengaluru 560102",
+      "pincode": "560102",
+      "phone": "+91 9972307487",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.5,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_HSR",
+      "is_virtual": false,
+      "source_template_slug": "hsr",
+      "notes": ""
+    },
+    {
+      "venue_code": "GFH-BLR-06",
+      "slug": "bellandur",
+      "name": "GoodFood Hearth — Bellandur (RMZ Ecoworld)",
+      "city": "Bengaluru",
+      "area": "Bellandur",
+      "address": "Shop No. 17, First Floor, RMZ Ecoworld 30, Bhoganahalli Village, Varthur Hobli, Bellandur, Bengaluru 560103",
+      "pincode": "560103",
+      "phone": "+91 7760295454",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.4,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups"
+      ],
+      "capacity": 62,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_BELLANDUR",
+      "is_virtual": false,
+      "source_template_slug": "bellandur",
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST)."
+    },
+    {
+      "venue_code": "GFH-BLR-07",
+      "slug": "palace-road",
+      "name": "GoodFood Hearth — Palace Road",
+      "city": "Bengaluru",
+      "area": "Palace Road",
+      "address": "Prestige Trade Towers, Palace Rd, High Grounds, Sampangi Rama Nagar, Bengaluru 560001",
+      "pincode": "560001",
+      "phone": "+91 8884700088",
+      "format": "flagship",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.6,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "breakfast",
+        "outdoor",
+        "corporate",
+        "parking",
+        "date-night"
+      ],
+      "capacity": 70,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_PALACE_ROAD",
+      "is_virtual": false,
+      "source_template_slug": "palace-road",
+      "notes": "Al-fresco breakfast-ready space; Unlimited Pizza Tue-Thu 12-6 PM."
+    },
+    {
+      "venue_code": "GFH-BLR-08",
+      "slug": "sarjapur",
+      "name": "GoodFood Hearth — Sarjapur",
+      "city": "Bengaluru",
+      "area": "Sarjapur",
+      "address": "Street 1522, Carmelaram Rd, Hadosiddapura, Chikkakannalli, Bengaluru 560035",
+      "pincode": "560035",
+      "phone": "+91 9741323435",
+      "format": "flagship",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.5,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "family",
+        "groups",
+        "outdoor",
+        "parking"
+      ],
+      "capacity": 72,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_SARJAPUR",
+      "is_virtual": false,
+      "source_template_slug": "sarjapur",
+      "notes": "Featured Unlimited Pizza outlet on brikoven.com (Tue-Thu 12-6 PM)."
+    },
+    {
+      "venue_code": "GFH-BLR-09",
+      "slug": "manyata",
+      "name": "GoodFood Hearth — Manyata Business Park",
+      "city": "Bengaluru",
+      "area": "Manyata",
+      "address": "Shop No. 25, Ground Floor, Embassy Manyata Business Park, Nagawara, Outer Ring Road, Bangalore 560045",
+      "pincode": "560045",
+      "phone": "+91 6364938518",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "lunch"
+      ],
+      "capacity": 50,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_MANYATA",
+      "is_virtual": false,
+      "source_template_slug": "manyata",
+      "notes": ""
+    },
+    {
+      "venue_code": "GFH-BLR-10",
+      "slug": "kanakapura",
+      "name": "GoodFood Hearth — Kanakapura Road (Forum Falcon City)",
+      "city": "Bengaluru",
+      "area": "Kanakapura Road",
+      "address": "Unit No. 3F-307, 3rd Floor, Forum Falcon City, Kanakapura Rd, Konanakunte Cross Metro Station, Bengaluru 560062",
+      "pincode": "560062",
+      "phone": "+91 6364924325",
+      "format": "mall",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "mall",
+        "family",
+        "parking",
+        "metro-adjacent",
+        "groups"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_KANAKAPURA",
+      "is_virtual": false,
+      "source_template_slug": "kanakapura",
+      "notes": "Inside Forum Falcon City mall."
+    },
+    {
+      "venue_code": "GFH-BLR-11",
+      "slug": "jp-nagar",
+      "name": "GoodFood Hearth — JP Nagar",
+      "city": "Bengaluru",
+      "area": "JP Nagar",
+      "address": "15th Cross Rd, JP Nagar, Bengaluru 560078",
+      "pincode": "560078",
+      "phone": null,
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.5,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "neighborhood",
+        "family",
+        "groups",
+        "south-bengaluru"
+      ],
+      "capacity": 46,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_JP_NAGAR",
+      "is_virtual": false,
+      "source_template_slug": "jp-nagar",
+      "notes": "Listed on /reservation outlet selector; exact street number verified at locality level."
+    },
+    {
+      "venue_code": "GFH-BLR-12",
+      "slug": "aecs",
+      "name": "GoodFood Hearth — AECS Layout",
+      "city": "Bengaluru",
+      "area": "AECS Layout",
+      "address": "No. 299, 60 Feet Road, Block A, AECS Layout, Brookefield, Bengaluru 560037",
+      "pincode": "560037",
+      "phone": null,
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "east-bengaluru"
+      ],
+      "capacity": 44,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_AECS",
+      "is_virtual": false,
+      "source_template_slug": "aecs",
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST)."
+    },
+    {
+      "venue_code": "GFH-BLR-13",
+      "slug": "vidyaranyapura",
+      "name": "GoodFood Hearth — Vidyaranyapura",
+      "city": "Bengaluru",
+      "area": "Vidyaranyapura",
+      "address": "Ground Floor, 1238, BEL Layout 1st Block, HMT Layout, Vidyaranyapura, Bengaluru 560097",
+      "pincode": "560097",
+      "phone": null,
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "north-bengaluru"
+      ],
+      "capacity": 42,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_VIDYARANYAPURA",
+      "is_virtual": false,
+      "source_template_slug": "vidyaranyapura",
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST)."
+    },
+    {
+      "venue_code": "GFH-BLR-14",
+      "slug": "akshay-nagar",
+      "name": "GoodFood Hearth — Akshay Nagar",
+      "city": "Bengaluru",
+      "area": "Akshay Nagar",
+      "address": "Akshay Nagar, Begur Road area, Bengaluru 560068",
+      "pincode": "560068",
+      "phone": null,
+      "format": "compact",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.3,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "compact",
+        "neighborhood",
+        "south-bengaluru"
+      ],
+      "capacity": 32,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_AKSHAY_NAGAR",
+      "is_virtual": false,
+      "source_template_slug": "akshay-nagar",
+      "notes": "Listed on /reservation outlet selector; exact street number not published on brikoven.com."
+    },
+    {
+      "venue_code": "GFH-BLR-15",
+      "slug": "jayanagar",
+      "name": "GoodFood Hearth — Jayanagar",
+      "city": "Bengaluru",
+      "area": "Jayanagar",
+      "address": "11th Main, 4th Block, Jayanagar, Bengaluru 560011",
+      "pincode": "560011",
+      "phone": "+91 804710015",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.39,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly",
+        "bengaluru"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_JAYANAGAR",
+      "is_virtual": true,
+      "source_template_slug": "hsr",
+      "notes": "Virtual Bengaluru outlet modeled on hsr layout."
+    },
+    {
+      "venue_code": "GFH-BLR-16",
+      "slug": "malleshwaram",
+      "name": "GoodFood Hearth — Malleshwaram",
+      "city": "Bengaluru",
+      "area": "Malleshwaram",
+      "address": "8th Cross, Sampige Road, Malleshwaram, Bengaluru 560003",
+      "pincode": "560003",
+      "phone": "+91 804710016",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.64,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "neighborhood",
+        "family",
+        "groups",
+        "south-bengaluru",
+        "bengaluru"
+      ],
+      "capacity": 46,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_MALLESHWARAM",
+      "is_virtual": true,
+      "source_template_slug": "jp-nagar",
+      "notes": "Virtual Bengaluru outlet modeled on jp-nagar layout."
+    },
+    {
+      "venue_code": "GFH-BLR-17",
+      "slug": "hebbal",
+      "name": "GoodFood Hearth — Hebbal",
+      "city": "Bengaluru",
+      "area": "Hebbal",
+      "address": "Outer Ring Road, Nagawara, Hebbal, Bengaluru 560024",
+      "pincode": "560024",
+      "phone": "+91 804710017",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.51,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "unlimited-pizza"
+      ],
+      "tags": [
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "lunch",
+        "bengaluru"
+      ],
+      "capacity": 50,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_HEBBAL",
+      "is_virtual": true,
+      "source_template_slug": "manyata",
+      "notes": "Virtual Bengaluru outlet modeled on manyata layout."
+    },
+    {
+      "venue_code": "GFH-BLR-18",
+      "slug": "ulsoor",
+      "name": "GoodFood Hearth — Ulsoor",
+      "city": "Bengaluru",
+      "area": "Ulsoor",
+      "address": "Halasuru Lake Road, Ulsoor, Bengaluru 560008",
+      "pincode": "560008",
+      "phone": "+91 804710018",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.62,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "date-night",
+        "central",
+        "groups",
+        "bengaluru"
+      ],
+      "capacity": 48,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_ULSOOR",
+      "is_virtual": true,
+      "source_template_slug": "church-street",
+      "notes": "Virtual Bengaluru outlet modeled on church-street layout."
+    },
+    {
+      "venue_code": "GFH-BLR-19",
+      "slug": "sadashivanagar",
+      "name": "GoodFood Hearth — Sadashivanagar",
+      "city": "Bengaluru",
+      "area": "Sadashivanagar",
+      "address": "Sankey Road, Sadashivanagar, Bengaluru 560080",
+      "pincode": "560080",
+      "phone": "+91 804710019",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.63,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "breakfast",
+        "outdoor",
+        "corporate",
+        "parking",
+        "date-night",
+        "bengaluru"
+      ],
+      "capacity": 70,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_SADASHIVANAGAR",
+      "is_virtual": true,
+      "source_template_slug": "palace-road",
+      "notes": "Virtual Bengaluru outlet modeled on palace-road layout."
+    },
+    {
+      "venue_code": "GFH-BLR-20",
+      "slug": "rajajinagar",
+      "name": "GoodFood Hearth — Rajajinagar",
+      "city": "Bengaluru",
+      "area": "Rajajinagar",
+      "address": "Dr Rajkumar Road, 2nd Block, Rajajinagar, Bengaluru 560010",
+      "pincode": "560010",
+      "phone": "+91 804710020",
+      "format": "mall",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.38,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "unlimited-pizza"
+      ],
+      "tags": [
+        "mall",
+        "family",
+        "parking",
+        "metro-adjacent",
+        "groups",
+        "bengaluru"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_RAJAJINAGAR",
+      "is_virtual": true,
+      "source_template_slug": "kanakapura",
+      "notes": "Virtual Bengaluru outlet modeled on kanakapura layout."
+    },
+    {
+      "venue_code": "GFH-BLR-21",
+      "slug": "btm-layout",
+      "name": "GoodFood Hearth — BTM Layout",
+      "city": "Bengaluru",
+      "area": "BTM Layout",
+      "address": "16th Main, 2nd Stage, BTM Layout, Bengaluru 560076",
+      "pincode": "560076",
+      "phone": "+91 804710021",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1350,
+      "rating": 4.51,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "unlimited-pizza"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly",
+        "bengaluru"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_BTM_LAYOUT",
+      "is_virtual": true,
+      "source_template_slug": "hsr",
+      "notes": "Virtual Bengaluru outlet modeled on hsr layout."
+    },
+    {
+      "venue_code": "GFH-BLR-22",
+      "slug": "marathahalli",
+      "name": "GoodFood Hearth — Marathahalli",
+      "city": "Bengaluru",
+      "area": "Marathahalli",
+      "address": "HAL Old Airport Road, Marathahalli, Bengaluru 560037",
+      "pincode": "560037",
+      "phone": "+91 804710022",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.48,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "groups",
+        "parking",
+        "family",
+        "bengaluru"
+      ],
+      "capacity": 66,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_MARATHAHALLI",
+      "is_virtual": true,
+      "source_template_slug": "whitefield",
+      "notes": "Virtual Bengaluru outlet modeled on whitefield layout."
+    },
+    {
+      "venue_code": "GFH-BLR-23",
+      "slug": "mg-road",
+      "name": "GoodFood Hearth — MG Road",
+      "city": "Bengaluru",
+      "area": "MG Road",
+      "address": "24, Mahatma Gandhi Road, Bengaluru 560001",
+      "pincode": "560001",
+      "phone": "+91 804710023",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.68,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "wine",
+        "breakfast",
+        "outdoor",
+        "date-night",
+        "groups",
+        "bengaluru"
+      ],
+      "capacity": 76,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T19",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T20",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_MG_ROAD",
+      "is_virtual": true,
+      "source_template_slug": "indiranagar",
+      "notes": "Virtual Bengaluru outlet modeled on indiranagar layout."
+    },
+    {
+      "venue_code": "GFH-BLR-24",
+      "slug": "yelahanka",
+      "name": "GoodFood Hearth — Yelahanka",
+      "city": "Bengaluru",
+      "area": "Yelahanka",
+      "address": "New Town Main Road, Yelahanka, Bengaluru 560064",
+      "pincode": "560064",
+      "phone": "+91 804710024",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1100,
+      "rating": 4.38,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "north-bengaluru",
+        "bengaluru"
+      ],
+      "capacity": 42,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_BLR_YELAHANKA",
+      "is_virtual": true,
+      "source_template_slug": "vidyaranyapura",
+      "notes": "Virtual Bengaluru outlet modeled on vidyaranyapura layout."
+    },
+    {
+      "venue_code": "GFH-CHN-01",
+      "slug": "chn-nungambakkam",
+      "name": "GoodFood Hearth — Nungambakkam",
+      "city": "Chennai",
+      "area": "Nungambakkam",
+      "address": "18, Khader Nawaz Khan Road, Nungambakkam, Chennai 600034",
+      "pincode": "600034",
+      "phone": "+91 444710001",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1350,
+      "rating": 4.63,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "wine",
+        "breakfast",
+        "outdoor",
+        "date-night",
+        "groups",
+        "chennai"
+      ],
+      "capacity": 76,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T19",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T20",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_NUNGAMBAKKAM",
+      "is_virtual": true,
+      "source_template_slug": "indiranagar",
+      "notes": "Virtual Chennai outlet modeled on indiranagar layout."
+    },
+    {
+      "venue_code": "GFH-CHN-02",
+      "slug": "chn-adyar",
+      "name": "GoodFood Hearth — Adyar",
+      "city": "Chennai",
+      "area": "Adyar",
+      "address": "2nd Main Road, Gandhi Nagar, Adyar, Chennai 600020",
+      "pincode": "600020",
+      "phone": "+91 444710002",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.44,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "outdoor",
+        "groups",
+        "students",
+        "date-night",
+        "chennai"
+      ],
+      "capacity": 60,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_ADYAR",
+      "is_virtual": true,
+      "source_template_slug": "koramangala",
+      "notes": "Virtual Chennai outlet modeled on koramangala layout."
+    },
+    {
+      "venue_code": "GFH-CHN-03",
+      "slug": "chn-velachery",
+      "name": "GoodFood Hearth — Velachery",
+      "city": "Chennai",
+      "area": "Velachery",
+      "address": "100 Feet Bypass Road, Velachery, Chennai 600042",
+      "pincode": "600042",
+      "phone": "+91 444710003",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.38,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "groups",
+        "parking",
+        "family",
+        "chennai"
+      ],
+      "capacity": 66,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_VELACHERY",
+      "is_virtual": true,
+      "source_template_slug": "whitefield",
+      "notes": "Virtual Chennai outlet modeled on whitefield layout."
+    },
+    {
+      "venue_code": "GFH-CHN-04",
+      "slug": "chn-anna-nagar",
+      "name": "GoodFood Hearth — Anna Nagar",
+      "city": "Chennai",
+      "area": "Anna Nagar",
+      "address": "2nd Avenue, Anna Nagar East, Chennai 600040",
+      "pincode": "600040",
+      "phone": "+91 444710004",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.72,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "breakfast",
+        "outdoor",
+        "corporate",
+        "parking",
+        "date-night",
+        "chennai"
+      ],
+      "capacity": 70,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_ANNA_NAGAR",
+      "is_virtual": true,
+      "source_template_slug": "palace-road",
+      "notes": "Virtual Chennai outlet modeled on palace-road layout."
+    },
+    {
+      "venue_code": "GFH-CHN-05",
+      "slug": "chn-besant-nagar",
+      "name": "GoodFood Hearth — Besant Nagar",
+      "city": "Chennai",
+      "area": "Besant Nagar",
+      "address": "4th Avenue, Elliot's Beach Road, Besant Nagar, Chennai 600090",
+      "pincode": "600090",
+      "phone": "+91 444710005",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.55,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "date-night",
+        "central",
+        "groups",
+        "chennai"
+      ],
+      "capacity": 48,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_BESANT_NAGAR",
+      "is_virtual": true,
+      "source_template_slug": "church-street",
+      "notes": "Virtual Chennai outlet modeled on church-street layout."
+    },
+    {
+      "venue_code": "GFH-CHN-06",
+      "slug": "chn-omr",
+      "name": "GoodFood Hearth — OMR Thoraipakkam",
+      "city": "Chennai",
+      "area": "OMR Thoraipakkam",
+      "address": "Rajiv Gandhi Salai, Thoraipakkam, OMR, Chennai 600097",
+      "pincode": "600097",
+      "phone": "+91 444710006",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.47,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "family",
+        "groups",
+        "outdoor",
+        "parking",
+        "chennai"
+      ],
+      "capacity": 72,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_OMR_THORAIPAKKAM",
+      "is_virtual": true,
+      "source_template_slug": "sarjapur",
+      "notes": "Virtual Chennai outlet modeled on sarjapur layout."
+    },
+    {
+      "venue_code": "GFH-CHN-07",
+      "slug": "chn-alwarpet",
+      "name": "GoodFood Hearth — Alwarpet",
+      "city": "Chennai",
+      "area": "Alwarpet",
+      "address": "TTK Road, Alwarpet, Chennai 600018",
+      "pincode": "600018",
+      "phone": "+91 444710007",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.64,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "date-night",
+        "central",
+        "groups",
+        "chennai"
+      ],
+      "capacity": 48,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_ALWARPET",
+      "is_virtual": true,
+      "source_template_slug": "church-street",
+      "notes": "Virtual Chennai outlet modeled on church-street layout."
+    },
+    {
+      "venue_code": "GFH-CHN-08",
+      "slug": "chn-t-nagar",
+      "name": "GoodFood Hearth — T. Nagar",
+      "city": "Chennai",
+      "area": "T. Nagar",
+      "address": "North Usman Road, T. Nagar, Chennai 600017",
+      "pincode": "600017",
+      "phone": "+91 444710008",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.46,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "neighborhood",
+        "family",
+        "groups",
+        "south-bengaluru",
+        "chennai"
+      ],
+      "capacity": 46,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_T_NAGAR",
+      "is_virtual": true,
+      "source_template_slug": "jp-nagar",
+      "notes": "Virtual Chennai outlet modeled on jp-nagar layout."
+    },
+    {
+      "venue_code": "GFH-CHN-09",
+      "slug": "chn-mylapore",
+      "name": "GoodFood Hearth — Mylapore",
+      "city": "Chennai",
+      "area": "Mylapore",
+      "address": "Luz Church Road, Mylapore, Chennai 600004",
+      "pincode": "600004",
+      "phone": "+91 444710009",
+      "format": "compact",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.45,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "compact",
+        "neighborhood",
+        "south-bengaluru",
+        "chennai"
+      ],
+      "capacity": 32,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_MYLAPORE",
+      "is_virtual": true,
+      "source_template_slug": "akshay-nagar",
+      "notes": "Virtual Chennai outlet modeled on akshay-nagar layout."
+    },
+    {
+      "venue_code": "GFH-CHN-10",
+      "slug": "chn-porur",
+      "name": "GoodFood Hearth — Porur",
+      "city": "Chennai",
+      "area": "Porur",
+      "address": "Mount Poonamallee Road, Porur, Chennai 600116",
+      "pincode": "600116",
+      "phone": "+91 444710010",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.44,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "chennai"
+      ],
+      "capacity": 62,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_PORUR",
+      "is_virtual": true,
+      "source_template_slug": "bellandur",
+      "notes": "Virtual Chennai outlet modeled on bellandur layout."
+    },
+    {
+      "venue_code": "GFH-CHN-11",
+      "slug": "chn-thiruvanmiyur",
+      "name": "GoodFood Hearth — Thiruvanmiyur",
+      "city": "Chennai",
+      "area": "Thiruvanmiyur",
+      "address": "East Coast Road, Thiruvanmiyur, Chennai 600041",
+      "pincode": "600041",
+      "phone": "+91 444710011",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.45,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly",
+        "chennai"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_THIRUVANMIYUR",
+      "is_virtual": true,
+      "source_template_slug": "hsr",
+      "notes": "Virtual Chennai outlet modeled on hsr layout."
+    },
+    {
+      "venue_code": "GFH-CHN-12",
+      "slug": "chn-sholinganallur",
+      "name": "GoodFood Hearth — Sholinganallur",
+      "city": "Chennai",
+      "area": "Sholinganallur",
+      "address": "Elcot Avenue, Sholinganallur, Chennai 600119",
+      "pincode": "600119",
+      "phone": "+91 444710012",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.41,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "unlimited-pizza"
+      ],
+      "tags": [
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "lunch",
+        "chennai"
+      ],
+      "capacity": 50,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_SHOLINGANALLUR",
+      "is_virtual": true,
+      "source_template_slug": "manyata",
+      "notes": "Virtual Chennai outlet modeled on manyata layout."
+    },
+    {
+      "venue_code": "GFH-CHN-13",
+      "slug": "chn-guindy",
+      "name": "GoodFood Hearth — Guindy",
+      "city": "Chennai",
+      "area": "Guindy",
+      "address": "Race Course Road, Guindy, Chennai 600032",
+      "pincode": "600032",
+      "phone": "+91 444710013",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.39,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "east-bengaluru",
+        "chennai"
+      ],
+      "capacity": 44,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_GUINDY",
+      "is_virtual": true,
+      "source_template_slug": "aecs",
+      "notes": "Virtual Chennai outlet modeled on aecs layout."
+    },
+    {
+      "venue_code": "GFH-CHN-14",
+      "slug": "chn-kilpauk",
+      "name": "GoodFood Hearth — Kilpauk",
+      "city": "Chennai",
+      "area": "Kilpauk",
+      "address": "New Avadi Road, Kilpauk, Chennai 600010",
+      "pincode": "600010",
+      "phone": "+91 444710014",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1350,
+      "rating": 4.54,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "neighborhood",
+        "family",
+        "groups",
+        "south-bengaluru",
+        "chennai"
+      ],
+      "capacity": 46,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_KILPAUK",
+      "is_virtual": true,
+      "source_template_slug": "jp-nagar",
+      "notes": "Virtual Chennai outlet modeled on jp-nagar layout."
+    },
+    {
+      "venue_code": "GFH-CHN-15",
+      "slug": "chn-egmore",
+      "name": "GoodFood Hearth — Egmore",
+      "city": "Chennai",
+      "area": "Egmore",
+      "address": "Pantheon Road, Egmore, Chennai 600008",
+      "pincode": "600008",
+      "phone": "+91 444710015",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.52,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "date-night",
+        "central",
+        "groups",
+        "chennai"
+      ],
+      "capacity": 48,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_EGMORE",
+      "is_virtual": true,
+      "source_template_slug": "church-street",
+      "notes": "Virtual Chennai outlet modeled on church-street layout."
+    },
+    {
+      "venue_code": "GFH-CHN-16",
+      "slug": "chn-perungudi",
+      "name": "GoodFood Hearth — Perungudi",
+      "city": "Chennai",
+      "area": "Perungudi",
+      "address": "RMZ Millenia Enclave, Perungudi, Chennai 600096",
+      "pincode": "600096",
+      "phone": "+91 444710016",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.5,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "groups",
+        "parking",
+        "family",
+        "chennai"
+      ],
+      "capacity": 66,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_PERUNGUDI",
+      "is_virtual": true,
+      "source_template_slug": "whitefield",
+      "notes": "Virtual Chennai outlet modeled on whitefield layout."
+    },
+    {
+      "venue_code": "GFH-CHN-17",
+      "slug": "chn-ambattur",
+      "name": "GoodFood Hearth — Ambattur",
+      "city": "Chennai",
+      "area": "Ambattur",
+      "address": "OT Main Road, Ambattur, Chennai 600053",
+      "pincode": "600053",
+      "phone": "+91 444710017",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.36,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "north-bengaluru",
+        "chennai"
+      ],
+      "capacity": 42,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_AMBATTUR",
+      "is_virtual": true,
+      "source_template_slug": "vidyaranyapura",
+      "notes": "Virtual Chennai outlet modeled on vidyaranyapura layout."
+    },
+    {
+      "venue_code": "GFH-CHN-18",
+      "slug": "chn-royapettah",
+      "name": "GoodFood Hearth — Royapettah",
+      "city": "Chennai",
+      "area": "Royapettah",
+      "address": "Whites Road, Royapettah, Chennai 600014",
+      "pincode": "600014",
+      "phone": "+91 444710018",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.38,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly",
+        "chennai"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_ROYAPETTAH",
+      "is_virtual": true,
+      "source_template_slug": "hsr",
+      "notes": "Virtual Chennai outlet modeled on hsr layout."
+    },
+    {
+      "venue_code": "GFH-CHN-19",
+      "slug": "chn-chromepet",
+      "name": "GoodFood Hearth — Chromepet",
+      "city": "Chennai",
+      "area": "Chromepet",
+      "address": "GST Road, Chromepet, Chennai 600044",
+      "pincode": "600044",
+      "phone": "+91 444710019",
+      "format": "mall",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.43,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "unlimited-pizza"
+      ],
+      "tags": [
+        "mall",
+        "family",
+        "parking",
+        "metro-adjacent",
+        "groups",
+        "chennai"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_CHN_CHROMEPET",
+      "is_virtual": true,
+      "source_template_slug": "kanakapura",
+      "notes": "Virtual Chennai outlet modeled on kanakapura layout."
+    },
+    {
+      "venue_code": "GFH-HYD-01",
+      "slug": "hyd-jubilee-hills",
+      "name": "GoodFood Hearth — Jubilee Hills",
+      "city": "Hyderabad",
+      "area": "Jubilee Hills",
+      "address": "Road No. 36, Jubilee Hills, Hyderabad 500033",
+      "pincode": "500033",
+      "phone": "+91 404710001",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.71,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "wine",
+        "breakfast",
+        "outdoor",
+        "date-night",
+        "groups",
+        "hyderabad"
+      ],
+      "capacity": 76,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T19",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T20",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_JUBILEE_HILLS",
+      "is_virtual": true,
+      "source_template_slug": "indiranagar",
+      "notes": "Virtual Hyderabad outlet modeled on indiranagar layout."
+    },
+    {
+      "venue_code": "GFH-HYD-02",
+      "slug": "hyd-banjara-hills",
+      "name": "GoodFood Hearth — Banjara Hills",
+      "city": "Hyderabad",
+      "area": "Banjara Hills",
+      "address": "Road No. 12, Banjara Hills, Hyderabad 500034",
+      "pincode": "500034",
+      "phone": "+91 404710002",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.5,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "date-night",
+        "central",
+        "groups",
+        "hyderabad"
+      ],
+      "capacity": 48,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_BANJARA_HILLS",
+      "is_virtual": true,
+      "source_template_slug": "church-street",
+      "notes": "Virtual Hyderabad outlet modeled on church-street layout."
+    },
+    {
+      "venue_code": "GFH-HYD-03",
+      "slug": "hyd-gachibowli",
+      "name": "GoodFood Hearth — Gachibowli",
+      "city": "Hyderabad",
+      "area": "Gachibowli",
+      "address": "Biodiversity Junction, Gachibowli, Hyderabad 500032",
+      "pincode": "500032",
+      "phone": "+91 404710003",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.51,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "groups",
+        "parking",
+        "family",
+        "hyderabad"
+      ],
+      "capacity": 66,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_GACHIBOWLI",
+      "is_virtual": true,
+      "source_template_slug": "whitefield",
+      "notes": "Virtual Hyderabad outlet modeled on whitefield layout."
+    },
+    {
+      "venue_code": "GFH-HYD-04",
+      "slug": "hyd-kondapur",
+      "name": "GoodFood Hearth — Kondapur",
+      "city": "Hyderabad",
+      "area": "Kondapur",
+      "address": "Botanical Garden Road, Kondapur, Hyderabad 500084",
+      "pincode": "500084",
+      "phone": "+91 404710004",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.4,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "hyderabad"
+      ],
+      "capacity": 62,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_KONDAPUR",
+      "is_virtual": true,
+      "source_template_slug": "bellandur",
+      "notes": "Virtual Hyderabad outlet modeled on bellandur layout."
+    },
+    {
+      "venue_code": "GFH-HYD-05",
+      "slug": "hyd-madhapur",
+      "name": "GoodFood Hearth — Madhapur",
+      "city": "Hyderabad",
+      "area": "Madhapur",
+      "address": "Ayyappa Society Main Road, Madhapur, Hyderabad 500081",
+      "pincode": "500081",
+      "phone": "+91 404710005",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.51,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "outdoor",
+        "groups",
+        "students",
+        "date-night",
+        "hyderabad"
+      ],
+      "capacity": 60,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_MADHAPUR",
+      "is_virtual": true,
+      "source_template_slug": "koramangala",
+      "notes": "Virtual Hyderabad outlet modeled on koramangala layout."
+    },
+    {
+      "venue_code": "GFH-HYD-06",
+      "slug": "hyd-hitech-city",
+      "name": "GoodFood Hearth — Hitech City",
+      "city": "Hyderabad",
+      "area": "Hitech City",
+      "address": "Cyber Towers Avenue, Hitech City, Hyderabad 500081",
+      "pincode": "500081",
+      "phone": "+91 404710006",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.48,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "family",
+        "groups",
+        "outdoor",
+        "parking",
+        "hyderabad"
+      ],
+      "capacity": 72,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_HITECH_CITY",
+      "is_virtual": true,
+      "source_template_slug": "sarjapur",
+      "notes": "Virtual Hyderabad outlet modeled on sarjapur layout."
+    },
+    {
+      "venue_code": "GFH-HYD-07",
+      "slug": "hyd-begumpet",
+      "name": "GoodFood Hearth — Begumpet",
+      "city": "Hyderabad",
+      "area": "Begumpet",
+      "address": "Prakash Nagar, Begumpet, Hyderabad 500016",
+      "pincode": "500016",
+      "phone": "+91 404710007",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.74,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "breakfast",
+        "outdoor",
+        "corporate",
+        "parking",
+        "date-night",
+        "hyderabad"
+      ],
+      "capacity": 70,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_BEGUMPET",
+      "is_virtual": true,
+      "source_template_slug": "palace-road",
+      "notes": "Virtual Hyderabad outlet modeled on palace-road layout."
+    },
+    {
+      "venue_code": "GFH-HYD-08",
+      "slug": "hyd-kompally",
+      "name": "GoodFood Hearth — Kompally",
+      "city": "Hyderabad",
+      "area": "Kompally",
+      "address": "NH-44 Suchitra Road, Kompally, Hyderabad 500014",
+      "pincode": "500014",
+      "phone": "+91 404710008",
+      "format": "mall",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1150,
+      "rating": 4.41,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "unlimited-pizza"
+      ],
+      "tags": [
+        "mall",
+        "family",
+        "parking",
+        "metro-adjacent",
+        "groups",
+        "hyderabad"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_KOMPALLY",
+      "is_virtual": true,
+      "source_template_slug": "kanakapura",
+      "notes": "Virtual Hyderabad outlet modeled on kanakapura layout."
+    },
+    {
+      "venue_code": "GFH-HYD-09",
+      "slug": "hyd-manikonda",
+      "name": "GoodFood Hearth — Manikonda",
+      "city": "Hyderabad",
+      "area": "Manikonda",
+      "address": "Puppalguda Main Road, Manikonda, Hyderabad 500089",
+      "pincode": "500089",
+      "phone": "+91 404710009",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1350,
+      "rating": 4.52,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly",
+        "hyderabad"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_MANIKONDA",
+      "is_virtual": true,
+      "source_template_slug": "hsr",
+      "notes": "Virtual Hyderabad outlet modeled on hsr layout."
+    },
+    {
+      "venue_code": "GFH-HYD-10",
+      "slug": "hyd-financial-district",
+      "name": "GoodFood Hearth — Financial District",
+      "city": "Hyderabad",
+      "area": "Financial District",
+      "address": "Nanakramguda IT Corridor, Financial District, Hyderabad 500032",
+      "pincode": "500032",
+      "phone": "+91 404710010",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1150,
+      "rating": 4.29,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "unlimited-pizza"
+      ],
+      "tags": [
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "lunch",
+        "hyderabad"
+      ],
+      "capacity": 50,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_FINANCIAL_DISTRICT",
+      "is_virtual": true,
+      "source_template_slug": "manyata",
+      "notes": "Virtual Hyderabad outlet modeled on manyata layout."
+    },
+    {
+      "venue_code": "GFH-HYD-11",
+      "slug": "hyd-somajiguda",
+      "name": "GoodFood Hearth — Somajiguda",
+      "city": "Hyderabad",
+      "area": "Somajiguda",
+      "address": "Raj Bhavan Road, Somajiguda, Hyderabad 500082",
+      "pincode": "500082",
+      "phone": "+91 404710011",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.64,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "neighborhood",
+        "family",
+        "groups",
+        "south-bengaluru",
+        "hyderabad"
+      ],
+      "capacity": 46,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_SOMAJIGUDA",
+      "is_virtual": true,
+      "source_template_slug": "jp-nagar",
+      "notes": "Virtual Hyderabad outlet modeled on jp-nagar layout."
+    },
+    {
+      "venue_code": "GFH-HYD-12",
+      "slug": "hyd-himayatnagar",
+      "name": "GoodFood Hearth — Himayatnagar",
+      "city": "Hyderabad",
+      "area": "Himayatnagar",
+      "address": "Street No. 8, Himayatnagar, Hyderabad 500029",
+      "pincode": "500029",
+      "phone": "+91 404710012",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1150,
+      "rating": 4.52,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "east-bengaluru",
+        "hyderabad"
+      ],
+      "capacity": 44,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_HIMAYATNAGAR",
+      "is_virtual": true,
+      "source_template_slug": "aecs",
+      "notes": "Virtual Hyderabad outlet modeled on aecs layout."
+    },
+    {
+      "venue_code": "GFH-HYD-13",
+      "slug": "hyd-secunderabad",
+      "name": "GoodFood Hearth — Secunderabad",
+      "city": "Hyderabad",
+      "area": "Secunderabad",
+      "address": "SD Road, Paradise Circle, Secunderabad, Hyderabad 500003",
+      "pincode": "500003",
+      "phone": "+91 404710013",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.67,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "breakfast",
+        "outdoor",
+        "corporate",
+        "parking",
+        "date-night",
+        "hyderabad"
+      ],
+      "capacity": 70,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_SECUNDERABAD",
+      "is_virtual": true,
+      "source_template_slug": "palace-road",
+      "notes": "Virtual Hyderabad outlet modeled on palace-road layout."
+    },
+    {
+      "venue_code": "GFH-HYD-14",
+      "slug": "hyd-sainikpuri",
+      "name": "GoodFood Hearth — Sainikpuri",
+      "city": "Hyderabad",
+      "area": "Sainikpuri",
+      "address": "5th Avenue, Sainikpuri, Hyderabad 500094",
+      "pincode": "500094",
+      "phone": "+91 404710014",
+      "format": "compact",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.29,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "compact",
+        "neighborhood",
+        "south-bengaluru",
+        "hyderabad"
+      ],
+      "capacity": 32,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_SAINIKPURI",
+      "is_virtual": true,
+      "source_template_slug": "akshay-nagar",
+      "notes": "Virtual Hyderabad outlet modeled on akshay-nagar layout."
+    },
+    {
+      "venue_code": "GFH-HYD-15",
+      "slug": "hyd-kokapet",
+      "name": "GoodFood Hearth — Kokapet",
+      "city": "Hyderabad",
+      "area": "Kokapet",
+      "address": "Neopolis Main Road, Kokapet, Hyderabad 500075",
+      "pincode": "500075",
+      "phone": "+91 404710015",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.62,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "family",
+        "groups",
+        "outdoor",
+        "parking",
+        "hyderabad"
+      ],
+      "capacity": 72,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_KOKAPET",
+      "is_virtual": true,
+      "source_template_slug": "sarjapur",
+      "notes": "Virtual Hyderabad outlet modeled on sarjapur layout."
+    },
+    {
+      "venue_code": "GFH-HYD-16",
+      "slug": "hyd-nallagandla",
+      "name": "GoodFood Hearth — Nallagandla",
+      "city": "Hyderabad",
+      "area": "Nallagandla",
+      "address": "Serilingampally Road, Nallagandla, Hyderabad 500019",
+      "pincode": "500019",
+      "phone": "+91 404710016",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.62,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "neighborhood",
+        "family",
+        "groups",
+        "south-bengaluru",
+        "hyderabad"
+      ],
+      "capacity": 46,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_NALLAGANDLA",
+      "is_virtual": true,
+      "source_template_slug": "jp-nagar",
+      "notes": "Virtual Hyderabad outlet modeled on jp-nagar layout."
+    },
+    {
+      "venue_code": "GFH-HYD-17",
+      "slug": "hyd-ameerpet",
+      "name": "GoodFood Hearth — Ameerpet",
+      "city": "Hyderabad",
+      "area": "Ameerpet",
+      "address": "Mythrivanam Enclave, Ameerpet, Hyderabad 500016",
+      "pincode": "500016",
+      "phone": "+91 404710017",
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.46,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "north-bengaluru",
+        "hyderabad"
+      ],
+      "capacity": 42,
+      "max_single_table": 6,
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_AMEERPET",
+      "is_virtual": true,
+      "source_template_slug": "vidyaranyapura",
+      "notes": "Virtual Hyderabad outlet modeled on vidyaranyapura layout."
+    },
+    {
+      "venue_code": "GFH-HYD-18",
+      "slug": "hyd-tolichowki",
+      "name": "GoodFood Hearth — Tolichowki",
+      "city": "Hyderabad",
+      "area": "Tolichowki",
+      "address": "7 Tombs Road, Tolichowki, Hyderabad 500008",
+      "pincode": "500008",
+      "phone": "+91 404710018",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.49,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly",
+        "hyderabad"
+      ],
+      "capacity": 54,
+      "max_single_table": 6,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_TOLICHOWKI",
+      "is_virtual": true,
+      "source_template_slug": "hsr",
+      "notes": "Virtual Hyderabad outlet modeled on hsr layout."
+    },
+    {
+      "venue_code": "GFH-HYD-19",
+      "slug": "hyd-kukatpally",
+      "name": "GoodFood Hearth — Kukatpally",
+      "city": "Hyderabad",
+      "area": "Kukatpally",
+      "address": "KPHB Phase 3, Kukatpally, Hyderabad 500072",
+      "pincode": "500072",
+      "phone": "+91 404710019",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1450,
+      "rating": 4.54,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "unlimited_pizza": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "hyderabad"
+      ],
+      "capacity": 62,
+      "max_single_table": 8,
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "google_place_id": "GFH_HYD_KUKATPALLY",
+      "is_virtual": true,
+      "source_template_slug": "bellandur",
+      "notes": "Virtual Hyderabad outlet modeled on bellandur layout."
+    }
+  ]
+}

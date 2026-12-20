@@ -1,0 +1,5388 @@
+{
+  "brand": "Brik Oven",
+  "currency": "INR",
+  "notes": [
+    "All dine-in, vegan, focaccia, breakfast prices are exclusive of taxes unless noted.",
+    "Deli prices (page_02.jpg) are inclusive of taxes.",
+    "All pizzas contain gluten.",
+    "Wine & mead menu is listed for Indiranagar; served only to patrons 21+ years of age."
+  ],
+  "total_items": 197,
+  "items_with_cropped_photo": 80,
+  "categories": [
+    "Breakfast - Bagel Bar",
+    "Breakfast - Beignets",
+    "Breakfast - Sourdough Sandwiches",
+    "Breakfast - Toasties",
+    "Calzones",
+    "Coffees",
+    "Cold Brews & Matcha",
+    "Cold Drinks & Kombucha",
+    "Craft Beverages",
+    "Deli - Cheeses",
+    "Deli - Regular Breads",
+    "Deli - Sourdough Breads",
+    "Desserts",
+    "Dips & Dressings",
+    "Focaccia Sandwiches",
+    "Garlic Breads",
+    "Salads",
+    "Shakes",
+    "Signature Hot Chocolates",
+    "Small Bites",
+    "Stuffed Garlic Breads",
+    "Sundaes",
+    "Vegan Garlic Breads",
+    "Vegan Pizzas",
+    "Vegan Salads",
+    "Wine - By The Bottle",
+    "Wine - Cocktails & Sparkling",
+    "Wine - House Wines",
+    "Wine - Moonshine Meads",
+    "Wood-Fired Sourdough Pizzas"
+  ],
+  "items": [
+    {
+      "id": "DEL-001",
+      "name": "Artisanal Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "description": "Daily baked from our oven.",
+      "price_inr": 110,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/gallery/deli_02_img_1965.jpg"
+    },
+    {
+      "id": "DEL-002",
+      "name": "Whole Wheat Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "description": "Daily baked from our oven.",
+      "price_inr": 110,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/gallery/deli_02_img_1965.jpg"
+    },
+    {
+      "id": "DEL-003",
+      "name": "Rosemary & Cheddar Cheese Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "description": "Daily baked from our oven.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/gallery/deli_02_img_1965.jpg"
+    },
+    {
+      "id": "DEL-004",
+      "name": "Honey & Oats Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "description": "Daily baked from our oven.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/gallery/deli_02_img_1965.jpg"
+    },
+    {
+      "id": "DEL-005",
+      "name": "Original Bagels (3 Pcs)",
+      "category": "Deli - Regular Breads",
+      "subcategory": null,
+      "description": "Soft & chewy, sesame topping, 30% wholewheat.",
+      "price_inr": 160,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": "assets/dishes/deli-sesame-bagel.jpg",
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "DEL-006",
+      "name": "Pretzel Bagels (3 Pcs)",
+      "category": "Deli - Regular Breads",
+      "subcategory": null,
+      "description": "Freshly baked pretzel-style bagels.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "DEL-007",
+      "name": "Fresh Mozzarella (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "price_inr": 240,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": "assets/dishes/deli-fresh-mozzarella.jpg",
+      "category_image": "assets/dishes/deli-fresh-mozzarella.jpg"
+    },
+    {
+      "id": "DEL-008",
+      "name": "Whey Ricotta (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "price_inr": 180,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/dishes/deli-fresh-mozzarella.jpg"
+    },
+    {
+      "id": "DEL-009",
+      "name": "Burrata (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "price_inr": 125,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/dishes/deli-fresh-mozzarella.jpg"
+    },
+    {
+      "id": "DEL-010",
+      "name": "Pizza Mozzarella (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/dishes/deli-fresh-mozzarella.jpg"
+    },
+    {
+      "id": "DEL-011",
+      "name": "Sour Cream (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "price_inr": 180,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "deli",
+      "tax_note": "inclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+      "image": null,
+      "category_image": "assets/dishes/deli-fresh-mozzarella.jpg"
+    },
+    {
+      "id": "APP-001",
+      "name": "Garlic Bread",
+      "category": "Garlic Breads",
+      "subcategory": null,
+      "description": "Sourdough, Garlic, Garlic Butter, Garlic Flakes, Oregano. Served with marinara dip.",
+      "price_inr": 190,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "first-visit",
+        "starter"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_02_563a3574.jpg"
+    },
+    {
+      "id": "APP-002",
+      "name": "Garlic Bread With Cheese",
+      "category": "Garlic Breads",
+      "subcategory": null,
+      "description": "Sourdough, Garlic, Mozzarella, Garlic Butter, Garlic Flakes, Oregano. Served with marinara dip.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "starter"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_02_563a3574.jpg"
+    },
+    {
+      "id": "APP-003",
+      "name": "Roasted Pepper, Basil, & Feta Garlic Bread",
+      "category": "Garlic Breads",
+      "subcategory": null,
+      "description": "Sourdough, Garlic, Mozzarella, Roasted Pepper, Garlic Butter, Feta, Garlic Flakes, Oregano, Basil. Served with marinara dip.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "starter"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_02_563a3574.jpg"
+    },
+    {
+      "id": "APP-004",
+      "name": "Hot Honey Four Cheese Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "description": "Four Cheese Stuffed Sourdough, Mozzarella, Garlic, Hot Honey, Parsley. Served with marinara dip.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "spicy",
+        "stuffed",
+        "popular"
+      ],
+      "recommended_add_on": "Pepperoni",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_03_563a3716.jpg"
+    },
+    {
+      "id": "APP-005",
+      "name": "Jalapeño Cream Cheese, Corn, & Chilli Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "description": "Jalapeño Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Corn, Bird's Eye Chilli, Parsley. Served with marinara dip.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "spicy",
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_03_563a3716.jpg"
+    },
+    {
+      "id": "APP-006",
+      "name": "Caramelised Onion, Mushroom, & Basil Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "description": "Caramelised Onion, Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Mushroom, Black Olive, Oregano, Basil. Served with marinara dip.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_03_563a3716.jpg"
+    },
+    {
+      "id": "APP-007",
+      "name": "Jalapeño Cream Cheese, Chicken, & Corn Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "description": "Jalapeño Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Roasted Chicken, Corn, Bird's Eye Chilli, Parsley. Served with marinara dip.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "spicy",
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_03_563a3716.jpg"
+    },
+    {
+      "id": "APP-008",
+      "name": "Caramelised Onion, Smoked Chicken, & Olives Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "description": "Caramelised Onion Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Smoked Chicken Ham, Black Olive, Oregano, Basil. Served with marinara dip.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [],
+      "tags": [
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_04.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_03_563a3716.jpg"
+    },
+    {
+      "id": "SMB-001",
+      "name": "Salted French Fries",
+      "category": "Small Bites",
+      "subcategory": null,
+      "description": "Classic salted crispy French fries.",
+      "price_inr": 310,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_06_patatas_el_rancho.jpg"
+    },
+    {
+      "id": "SMB-002",
+      "name": "Parmesan Garlic French Fries",
+      "category": "Small Bites",
+      "subcategory": null,
+      "description": "Parmesan, Garlic, Italian Seasoning, Parsley.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_06_patatas_el_rancho.jpg"
+    },
+    {
+      "id": "SMB-003",
+      "name": "Burrata And Salsa Verde",
+      "category": "Small Bites",
+      "subcategory": null,
+      "description": "Burrata, Sourdough Toast, Pesto, Walnuts, Chilli Oil.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "chilli",
+        "nuts"
+      ],
+      "tags": [
+        "spicy",
+        "in-house-cheese"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_06_patatas_el_rancho.jpg"
+    },
+    {
+      "id": "SMB-004",
+      "name": "Mamma's Ricotta Bombs",
+      "category": "Small Bites",
+      "subcategory": null,
+      "description": "Ricotta, Parmesan, Parsley, Basil, Marinara Dip.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_06_patatas_el_rancho.jpg"
+    },
+    {
+      "id": "SMB-005",
+      "name": "Mozzarella Fritta",
+      "category": "Small Bites",
+      "subcategory": null,
+      "description": "Mozzarella, Panko, Parmesan, Parsley, Basil, Marinara Dip.",
+      "price_inr": 380,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_06_patatas_el_rancho.jpg"
+    },
+    {
+      "id": "SMB-006",
+      "name": "Chicken Wings (Marinara)",
+      "category": "Small Bites",
+      "subcategory": null,
+      "description": "Marinara Sauce, Served With Sour Cream.",
+      "price_inr": 445,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_06_patatas_el_rancho.jpg"
+    },
+    {
+      "id": "SMB-007",
+      "name": "Chicken Wings (Hot Sauce)",
+      "category": "Small Bites",
+      "subcategory": null,
+      "description": "Hot Sauce, Served With Ranch.",
+      "price_inr": 425,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "spicy"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_06_patatas_el_rancho.jpg"
+    },
+    {
+      "id": "DIP-001",
+      "name": "Hot Honey (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-002",
+      "name": "Pesto (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-003",
+      "name": "Marinara (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-004",
+      "name": "Ranch (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-005",
+      "name": "Blue Cheese Dip (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-006",
+      "name": "Hot Sauce (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-007",
+      "name": "Mint Feta Dip (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-008",
+      "name": "Chilli Garlic Oil (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "DIP-009",
+      "name": "Smoked Oil (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "description": "House dip/dressing.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_05.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_04_10760558112_563a3285.jpg"
+    },
+    {
+      "id": "SAL-001",
+      "name": "Smoked Beetroot Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "description": "Spinach, Arugula, Lemon Dill Dressing, Smoked Beetroot, Red Onion, Goat Cheese, Walnut, Truffle Oil.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": "Burrata",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_06.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_11_smoked_beetroot_orange_salad.jpg"
+    },
+    {
+      "id": "SAL-002",
+      "name": "Smoked Vinaigrette Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "description": "Lollo Rosso, Romaine, Smoked Vinaigrette, Confit Cherry Tomato, Bell Pepper, Red Onion, Feta, Walnut, Green Olive, Parmesan.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_06.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_11_smoked_beetroot_orange_salad.jpg"
+    },
+    {
+      "id": "SAL-003",
+      "name": "Panzanella",
+      "category": "Salads",
+      "subcategory": null,
+      "description": "Burrata, Arugula, Smoked Vinaigrette, Toasted Sourdough, Roasted Apple, Red Onion, Basil, Almond.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_06.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_11_smoked_beetroot_orange_salad.jpg"
+    },
+    {
+      "id": "SAL-004",
+      "name": "Burrata & Fig Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "description": "Burrata, Fig, Arugula, Smoked Vinaigrette, Fig Jam, Red Paprika, Balsamic Glaze, Walnut, Basil, Chilli Oil, Sea Salt.",
+      "price_inr": 395,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "chilli",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": "Prosciutto",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_06.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_11_smoked_beetroot_orange_salad.jpg"
+    },
+    {
+      "id": "SAL-005",
+      "name": "Caesar Salad (Classic)",
+      "category": "Salads",
+      "subcategory": null,
+      "description": "Romaine, Classic Caesar Dressing, Sun-dried Tomato, Black Olive, Parmesan, Croutons.",
+      "price_inr": 295,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": "Bacon",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_06.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_11_smoked_beetroot_orange_salad.jpg"
+    },
+    {
+      "id": "SAL-006",
+      "name": "Caesar Salad With Chicken & Onion",
+      "category": "Salads",
+      "subcategory": null,
+      "description": "Romaine, Classic Caesar Dressing, Roasted Chicken, Red Onion, Parmesan, Croutons.",
+      "price_inr": 360,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_06.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_11_smoked_beetroot_orange_salad.jpg"
+    },
+    {
+      "id": "SAL-007",
+      "name": "Smoked Salmon Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "description": "Romaine, Arugula, Avocado, Lemon Dill Dressing, Smoked Salmon, Confit Cherry Tomato, Red Onion, Red Paprika, Ricotta, Almond, Caperberries.",
+      "price_inr": 490,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "nuts",
+        "chilli"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_06.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_11_smoked_beetroot_orange_salad.jpg"
+    },
+    {
+      "id": "PIZ-001",
+      "name": "Margherita",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Basil, Parmesan, Fresh Mozzarella, Olive Oil",
+      "price_inr": 365,
+      "prices": {
+        "mini": 225,
+        "medium": 365,
+        "large": 555
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "signature",
+        "first-visit",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+      "image": "assets/dishes/pizza-margherita.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-002",
+      "name": "Margherita 2.0",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Fresh Mozzarella, Provolone, Parmesan, Bocconcini, Basil, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+      "image": "assets/dishes/pizza-margherita-2-0.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-003",
+      "name": "Marinara",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Black Olive, Garlic, Arugula, Parmesan, Sea Salt, Olive Oil (No Mozzarella Pizza)",
+      "price_inr": 280,
+      "prices": {
+        "mini": 175,
+        "medium": 280,
+        "large": 425
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "lactose-free-available",
+        "no-mozzarella",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+      "image": "assets/dishes/pizza-marinara.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-004",
+      "name": "The Anna",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Red Onion, Red Pepper, Garlic, Jalapeño, Sun-Dried Tomato, Feta, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+      "image": "assets/dishes/pizza-the-anna.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-005",
+      "name": "Quattro Formaggi",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Provolone, Blue Cheese, Parmesan",
+      "price_inr": 435,
+      "prices": {
+        "mini": 270,
+        "medium": 435,
+        "large": 655
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "cheese-lovers",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+      "image": "assets/dishes/pizza-quattro-formaggi.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-006",
+      "name": "Smokey Marzano",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Sun-Dried Tomato, Garlic, Feta, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "lactose-free-available",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+      "image": "assets/dishes/pizza-smokey-marzano.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-007",
+      "name": "Red-Cotta",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Spinach, Red Pepper, Garlic, Feta, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "lactose-free-available",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+      "image": "assets/dishes/pizza-red-cotta.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-008",
+      "name": "Hawaiian",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Smoked Pineapple, Red Onion, Jalapeño, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": "Bacon",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+      "image": "assets/dishes/pizza-hawaiian.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-009",
+      "name": "Farm House",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Basil, Mozzarella, Red Onion, Tomato, Red Pepper, Jalapeño, Black Olive, Sautéed Mushroom, Garlic, Parmesan, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "spicy",
+        "popular",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+      "image": "assets/dishes/pizza-farm-house.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-010",
+      "name": "Shrooms (Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Sautéed Mushroom, Arugula, Goat Cheese, Truffle Oil",
+      "price_inr": 450,
+      "prices": {
+        "mini": 280,
+        "medium": 450,
+        "large": 680
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "dine-in-exclusive",
+        "signature",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+      "image": "assets/dishes/pizza-shrooms-veg.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-011",
+      "name": "Massive Vibe",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Spinach, Black Olive, Sun-Dried Tomato, Sautéed Mushroom, Olive Oil",
+      "price_inr": 440,
+      "prices": {
+        "mini": 275,
+        "medium": 440,
+        "large": 665
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "lactose-free-available",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+      "image": "assets/dishes/pizza-massive-vibe.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-012",
+      "name": "Diavola (Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Basil, Mozzarella, Grilled Baby Eggplant, Sun-Dried Tomato, Bird's Eye Chilli, Green Chilli, Garlic, Feta, Olive Oil",
+      "price_inr": 465,
+      "prices": {
+        "mini": 285,
+        "medium": 465,
+        "large": 700
+      },
+      "dietary": "veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+      "image": "assets/dishes/pizza-diavola-veg.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-013",
+      "name": "Stracciatello",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Confit Cherry Tomato, Pesto, Stracciatella",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "dine-in-exclusive",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+      "image": "assets/dishes/pizza-stracciatello.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-014",
+      "name": "Paneer In A Mood",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Basil, Mozzarella, Rosemary Lemon Paneer, Blue Cheese, Red Onion, House-Fermented Banana Pepper, Garlic, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+      "image": "assets/dishes/pizza-paneer-in-a-mood.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-015",
+      "name": "Popeye's Paneer",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Spinach, Rosemary Lemon Paneer, Garlic Flakes, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": "Burrata",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+      "image": "assets/dishes/pizza-popeyes-paneer.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-016",
+      "name": "Cabo",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "description": "San Marzano Tomato, Mozzarella, Corn, Red Paprika, Red Onion, Garlic Flakes, Chimichuri, Sour Cream, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+      "image": "assets/dishes/pizza-cabo.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-017",
+      "name": "Bird In Hand",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "description": "San Marzano Tomato, Mozzarella, Roasted Chicken, Red Onion, Bird's Eye Chilli, Blue Cheese Cream, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "non-veg",
+      "allergens": [],
+      "tags": [
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+      "image": "assets/dishes/pizza-bird-in-hand.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-018",
+      "name": "Popeye & Olive Oyl",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "description": "San Marzano Tomato, Mozzarella, Roasted Chicken, Spinach, Red Onion, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "non-veg",
+      "allergens": [],
+      "tags": [
+        "lactose-free-available",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+      "image": "assets/dishes/pizza-popeye-and-olive-oyl.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-019",
+      "name": "Smoked Chicken & Mushroom",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "description": "San Marzano Tomato, Basil, Mozzarella, Smoked Chicken Ham, Button Mushroom, Caramelised Onion, Bird's Eye Chilli, Garlic, Olive Oil",
+      "price_inr": 460,
+      "prices": {
+        "mini": 285,
+        "medium": 460,
+        "large": 695
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+      "image": "assets/dishes/pizza-smoked-chicken-mushroom.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-020",
+      "name": "BBQ Chicken",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "description": "San Marzano Tomato, Mozzarella, BBQ Chicken, Red Onion, Jalapeño, Garlic, Parmesan, Sour Cream, Parsley, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+      "image": "assets/dishes/pizza-bbq-chicken.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-021",
+      "name": "Ultra Marine",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "description": "San Marzano Tomato, Mozzarella, Prawns, Squid, Confit Cherry Tomato, Garlic, Basil, Parsley, Chilli Oil",
+      "price_inr": 480,
+      "prices": {
+        "mini": 300,
+        "medium": 480,
+        "large": 720
+      },
+      "dietary": "non-veg",
+      "allergens": [],
+      "tags": [
+        "lactose-free-available",
+        "seafood",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+      "image": "assets/dishes/pizza-ultra-marine.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-022",
+      "name": "Pepperoni",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "description": "San Marzano Tomato, Mozzarella, Pepperoni",
+      "price_inr": 535,
+      "prices": {
+        "mini": 330,
+        "medium": 535,
+        "large": 810
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": "Hot Honey",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+      "image": "assets/dishes/pizza-pepperoni.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-023",
+      "name": "Streaking Pigs",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "description": "San Marzano Tomato, Mozzarella, Crispy Bacon, Caramelised Onion",
+      "price_inr": 535,
+      "prices": {
+        "mini": 330,
+        "medium": 535,
+        "large": 810
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+      "image": "assets/dishes/pizza-streaking-pigs.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-024",
+      "name": "Oink! Oink!",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "description": "San Marzano Tomato, Mozzarella, Bacon, Pepperoni, Italian Sausage, Smoked Ham, Parsley",
+      "price_inr": 595,
+      "prices": {
+        "mini": 370,
+        "medium": 595,
+        "large": 895
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+      "image": "assets/dishes/pizza-oink-oink.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-025",
+      "name": "OG",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "description": "San Marzano Tomato, Mozzarella, Bacon, Pepperoni",
+      "price_inr": 575,
+      "prices": {
+        "mini": 355,
+        "medium": 575,
+        "large": 870
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+      "image": "assets/dishes/pizza-og.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-026",
+      "name": "Diavola (Non-Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "description": "San Marzano Tomato, Basil, Mozzarella, Pepperoni, Jalapeño, Red Onion, Bird's Eye Chilli, Garlic",
+      "price_inr": 575,
+      "prices": {
+        "mini": 355,
+        "medium": 575,
+        "large": 870
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "pork",
+        "chilli"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+      "image": "assets/dishes/pizza-diavola-nv.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-027",
+      "name": "Shrooms (Non-Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "description": "San Marzano Tomato, Mozzarella, Sautéed Mushroom, Arugula, Prosciutto Di Parma, Goat Cheese, Truffle Oil",
+      "price_inr": 575,
+      "prices": {
+        "mini": 355,
+        "medium": 575,
+        "large": 870
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "pork"
+      ],
+      "tags": [
+        "dine-in-exclusive",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+      "image": "assets/dishes/pizza-shrooms-nv.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "PIZ-028",
+      "name": "Chimi Toro",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "description": "San Marzano Tomato, Mozzarella, In-House Smoked Beef, Red Onion, Confit Cherry Tomato, Chimichurri, Chilli Garlic Oil",
+      "price_inr": 480,
+      "prices": {
+        "mini": 300,
+        "medium": 480,
+        "large": 720
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "beef",
+        "chilli"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+      "image": "assets/dishes/pizza-chimi-toro.jpg",
+      "category_image": "assets/gallery/brunch_05_margherita.jpeg"
+    },
+    {
+      "id": "CAL-001",
+      "name": "The Classic Calzone",
+      "category": "Calzones",
+      "subcategory": null,
+      "description": "Sourdough Stuffed With Ricotta, Fresh Mozzarella, Oregano. Topped With San Marzano Tomato, Mozzarella, Parmesan, Basil, Olive Oil. Served With Marinara And Mint Feta Dip.",
+      "price_inr": 700,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "oven-baked",
+        "folded-pizza"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_13.jpg",
+      "image": "assets/dishes/calzone-classic.jpg",
+      "category_image": "assets/dishes/calzone-classic.jpg"
+    },
+    {
+      "id": "CAL-002",
+      "name": "The Wingman Calzone",
+      "category": "Calzones",
+      "subcategory": null,
+      "description": "Sourdough Stuffed With Ricotta, Fresh Mozzarella, Smoked Chicken Ham, Hot Sauce, Garlic, Red Onion. Topped With San Marzano Tomato, Mozzarella, Parmesan, Red Paprika, Olive Oil, Parsley. Served With Ranch And Marinara.",
+      "price_inr": 875,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "chilli"
+      ],
+      "tags": [
+        "oven-baked",
+        "spicy",
+        "folded-pizza"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_13.jpg",
+      "image": "assets/dishes/calzone-wingman.jpg",
+      "category_image": "assets/dishes/calzone-classic.jpg"
+    },
+    {
+      "id": "VGN-001",
+      "name": "Vegan Smoked Beetroot Salad",
+      "category": "Vegan Salads",
+      "subcategory": null,
+      "description": "Spinach, Arugula, Lemon Dill Dressing, Smoked Beetroot, Red Onion, Vegan Feta, Walnut, Truffle Oil.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "vegan",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_16.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_12_tuscan_salad.jpeg"
+    },
+    {
+      "id": "VGN-002",
+      "name": "Vegan Smoked Vinaigrette Salad",
+      "category": "Vegan Salads",
+      "subcategory": null,
+      "description": "Lollo Rosso, Romaine, Smoked Vinaigrette, Confit Cherry Tomato, Bell Pepper, Red Onion, Vegan Feta, Walnut, Green Olive.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "vegan",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_16.jpg",
+      "image": null,
+      "category_image": "assets/gallery/brunch_12_tuscan_salad.jpeg"
+    },
+    {
+      "id": "VGN-003",
+      "name": "Vegan Garlic Bread",
+      "category": "Vegan Garlic Breads",
+      "subcategory": null,
+      "description": "Sourdough, Garlic, Smoked Olive Oil, Garlic Flakes, Oregano.",
+      "price_inr": 190,
+      "prices": null,
+      "dietary": "vegan",
+      "allergens": [],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_16.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_02_563a3574.jpg"
+    },
+    {
+      "id": "VGN-004",
+      "name": "Vegan Garlic Bread With Cheese",
+      "category": "Vegan Garlic Breads",
+      "subcategory": null,
+      "description": "Sourdough, Garlic, Vegan Mozzarella (cashew-based), Smoked Olive Oil, Garlic Flakes, Oregano.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "vegan",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_16.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_02_563a3574.jpg"
+    },
+    {
+      "id": "VGN-005",
+      "name": "Vegan Roasted Pepper, Basil And Feta Garlic Bread",
+      "category": "Vegan Garlic Breads",
+      "subcategory": null,
+      "description": "Sourdough, Garlic, Vegan Mozzarella, Roasted Pepper, Smoked Olive Oil, Vegan Feta, Garlic Flakes, Oregano, Basil.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "vegan",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_16.jpg",
+      "image": null,
+      "category_image": "assets/gallery/gallery_02_563a3574.jpg"
+    },
+    {
+      "id": "VGN-006",
+      "name": "Vegan Margherita",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "description": "San Marzano Tomato, Basil, Vegan Mozzarella (cashew-based), Olive Oil",
+      "price_inr": 365,
+      "prices": {
+        "mini": 225,
+        "medium": 365,
+        "large": 555
+      },
+      "dietary": "vegan",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+      "image": "assets/dishes/vegan-pizza-margherita.jpg",
+      "category_image": "assets/dishes/vegan-pizza-margherita.jpg"
+    },
+    {
+      "id": "VGN-007",
+      "name": "Vegan Red Cotta",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "description": "San Marzano Tomato, Vegan Mozzarella, Red Pepper, Garlic, Spinach, Vegan Feta, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "vegan",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+      "image": "assets/dishes/vegan-pizza-red-cotta.jpg",
+      "category_image": "assets/dishes/vegan-pizza-margherita.jpg"
+    },
+    {
+      "id": "VGN-008",
+      "name": "Vegan Marinara",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "description": "San Marzano Tomato, Garlic, Black Olive, Arugula, Olive Oil (No Mozzarella Pizza)",
+      "price_inr": 280,
+      "prices": {
+        "mini": 175,
+        "medium": 280,
+        "large": 425
+      },
+      "dietary": "vegan",
+      "allergens": [],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+      "image": "assets/dishes/vegan-pizza-marinara.jpg",
+      "category_image": "assets/dishes/vegan-pizza-margherita.jpg"
+    },
+    {
+      "id": "VGN-009",
+      "name": "Vegan Anna Pizza",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "description": "San Marzano Tomato, Vegan Mozzarella, Red Pepper, Jalapeño, Red Onion, Garlic, Sun-Dried Tomato, Vegan Feta, Olive Oil",
+      "price_inr": 465,
+      "prices": {
+        "mini": 290,
+        "medium": 465,
+        "large": 695
+      },
+      "dietary": "vegan",
+      "allergens": [
+        "nuts",
+        "chilli"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+      "image": "assets/dishes/vegan-pizza-anna.jpg",
+      "category_image": "assets/dishes/vegan-pizza-margherita.jpg"
+    },
+    {
+      "id": "VGN-010",
+      "name": "Vegan Massive Vibe",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "description": "San Marzano Tomato, Vegan Mozzarella, Spinach, Sun-Dried Tomato, Black Olive, Sautéed Mushroom, Olive Oil",
+      "price_inr": 440,
+      "prices": {
+        "mini": 275,
+        "medium": 440,
+        "large": 665
+      },
+      "dietary": "vegan",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+      "image": "assets/dishes/vegan-pizza-massive-vibe.jpg",
+      "category_image": "assets/dishes/vegan-pizza-margherita.jpg"
+    },
+    {
+      "id": "VGN-011",
+      "name": "Vegan Briks Farmhouse",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "description": "San Marzano Tomato, Basil, Vegan Mozzarella, Red Onion, Tomato, Garlic, Jalapeño, Black Olive, Red Pepper, Sautéed Mushroom, Olive Oil",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "vegan",
+      "allergens": [
+        "nuts",
+        "chilli"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "vegan",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+      "image": "assets/dishes/vegan-pizza-briks-farmhouse.jpg",
+      "category_image": "assets/dishes/vegan-pizza-margherita.jpg"
+    },
+    {
+      "id": "BEV-001",
+      "name": "Belgian Hot Chocolate",
+      "category": "Signature Hot Chocolates",
+      "subcategory": null,
+      "description": "Made with 54.5% Belgian Dark Chocolate (Callebaut Couverture).",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "signature",
+        "hot"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_18.jpg",
+      "image": "assets/dishes/bev-belgian-hot-chocolate.jpg",
+      "category_image": "assets/dishes/bev-belgian-hot-chocolate.jpg"
+    },
+    {
+      "id": "BEV-002",
+      "name": "Nutella Hot Chocolate",
+      "category": "Signature Hot Chocolates",
+      "subcategory": null,
+      "description": "Made with 54.5% Belgian Dark Chocolate and Nutella.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "signature",
+        "hot"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_18.jpg",
+      "image": "assets/dishes/bev-nutella-hot-chocolate.jpg",
+      "category_image": "assets/dishes/bev-belgian-hot-chocolate.jpg"
+    },
+    {
+      "id": "COF-001",
+      "name": "Espresso",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 170,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-espresso.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-002",
+      "name": "Café Latte",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 230,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-cafe-latte.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-003",
+      "name": "Long Black",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 210,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-long-black.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-004",
+      "name": "Cappuccino",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-cappuccino.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-005",
+      "name": "Mochaccino",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-mochaccino.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-006",
+      "name": "Macchiato",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 170,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-macchiato.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-007",
+      "name": "Cortado",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 200,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-cortado.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-008",
+      "name": "Affogato",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-affogato.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-009",
+      "name": "Iced Latte",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 230,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-iced-latte.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "COF-010",
+      "name": "Iced Cappuccino",
+      "category": "Coffees",
+      "subcategory": null,
+      "description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+      "image": "assets/dishes/coffee-iced-cappuccino.jpg",
+      "category_image": "assets/dishes/coffee-cafe-latte.jpg"
+    },
+    {
+      "id": "BEV-003",
+      "name": "Classic Cold Brew",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "description": "16-Hour Cold-Steeped. Tasting Notes: Dry Fruit, Shiraz, Caramel. Roast: Medium Dark.",
+      "price_inr": 240,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+      "image": "assets/dishes/bev-classic-cold-brew.jpg",
+      "category_image": "assets/dishes/bev-classic-cold-brew.jpg"
+    },
+    {
+      "id": "BEV-004",
+      "name": "Iced Matcha Latte",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "description": "Matcha, Honey, Milk.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+      "image": "assets/dishes/bev-iced-matcha-latte.jpg",
+      "category_image": "assets/dishes/bev-classic-cold-brew.jpg"
+    },
+    {
+      "id": "BEV-005",
+      "name": "Cold Brew Latte",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "description": "16-Hour Cold-Steeped Arabica Coffee, Milk.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+      "image": "assets/dishes/bev-cold-brew-latte.jpg",
+      "category_image": "assets/dishes/bev-classic-cold-brew.jpg"
+    },
+    {
+      "id": "BEV-006",
+      "name": "Vietnamese Iced Coffee",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "description": "Cold Brew, Condensed Milk, Rosemary.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+      "image": "assets/dishes/bev-vietnamese-iced-coffee.jpg",
+      "category_image": "assets/dishes/bev-classic-cold-brew.jpg"
+    },
+    {
+      "id": "BEV-007",
+      "name": "Ginger Cheong Cold Brew",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "description": "In-House Fermented Lime & Ginger Cheong, Cold Brew, Orange Juice.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+      "image": "assets/dishes/bev-ginger-cheong-cold-brew.jpg",
+      "category_image": "assets/dishes/bev-classic-cold-brew.jpg"
+    },
+    {
+      "id": "BEV-008",
+      "name": "Craft Lemonade",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "description": "Lemon Syrup, Lime Juice, Soda, Basil.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+      "image": "assets/dishes/bev-craft-lemonade.jpg",
+      "category_image": "assets/dishes/bev-craft-lemonade.jpg"
+    },
+    {
+      "id": "BEV-009",
+      "name": "Raspberry Lemonade",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "description": "Raspberry Coulis, Lemon Syrup, Lime Juice, Soda, Nata De Coco, Basil.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+      "image": "assets/dishes/bev-raspberry-lemonade.jpg",
+      "category_image": "assets/dishes/bev-craft-lemonade.jpg"
+    },
+    {
+      "id": "BEV-010",
+      "name": "Orange Soda",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "description": "Orange Syrup, Lime Juice, Soda, Basil.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+      "image": "assets/dishes/bev-orange-soda.jpg",
+      "category_image": "assets/dishes/bev-craft-lemonade.jpg"
+    },
+    {
+      "id": "BEV-011",
+      "name": "Dirty Cola",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "description": "Blueberry Coulis, Coke, Lime Salt.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+      "image": "assets/dishes/bev-dirty-cola.jpg",
+      "category_image": "assets/dishes/bev-craft-lemonade.jpg"
+    },
+    {
+      "id": "BEV-012",
+      "name": "Iced Tea",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "description": "Cold Brew Darjeeling Black, Lemon Syrup, Lime Juice, Rosemary.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+      "image": "assets/dishes/bev-iced-tea.jpg",
+      "category_image": "assets/dishes/bev-craft-lemonade.jpg"
+    },
+    {
+      "id": "SHK-001",
+      "name": "Cold Coffee Shake",
+      "category": "Shakes",
+      "subcategory": null,
+      "description": "Cold Brew Coffee, Ice Cream, Dark Chocolate, Chocolate Sauce, Whipped Cream.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/gallery/home_04_ram.png"
+    },
+    {
+      "id": "SHK-002",
+      "name": "Million Dollar Shake",
+      "category": "Shakes",
+      "subcategory": null,
+      "description": "Strawberry, Nutella, Ferrero Rocher, Ice Cream, Chocolate Sauce, Whipped Cream, Dark Chocolate.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/gallery/home_04_ram.png"
+    },
+    {
+      "id": "SHK-003",
+      "name": "Oreo-Licious",
+      "category": "Shakes",
+      "subcategory": null,
+      "description": "Vanilla Oreo, Chocolate Oreo, Ice Cream, Chocolate Sauce, Whipped Cream.",
+      "price_inr": 310,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/gallery/home_04_ram.png"
+    },
+    {
+      "id": "SHK-004",
+      "name": "High On Caramel",
+      "category": "Shakes",
+      "subcategory": null,
+      "description": "Dulce De Leche, Peanut Butter, Ice Cream, Caramel Sauce, Whipped Cream, Wafer.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/gallery/home_04_ram.png"
+    },
+    {
+      "id": "SHK-005",
+      "name": "Nutty But Nice",
+      "category": "Shakes",
+      "subcategory": null,
+      "description": "Peanut Butter, Vanilla Oreo, Chocolate Oreo, Ice Cream, Chocolate Sauce, Whipped Cream, Wafer.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/gallery/home_04_ram.png"
+    },
+    {
+      "id": "SHK-006",
+      "name": "The Big Bang Shake",
+      "category": "Shakes",
+      "subcategory": null,
+      "description": "Chocolate Brownie, Chocolate Fudge, Nutella, Ice Cream, Chocolate Sauce, Whipped Cream, Dark Chocolate.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg",
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/gallery/home_04_ram.png"
+    },
+    {
+      "id": "SHK-007",
+      "name": "Cookie Monster",
+      "category": "Shakes",
+      "subcategory": null,
+      "description": "Chocochip Cookie, Ice Cream, Chocolate Sauce, Whipped Cream, Cookie Crumbs.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/gallery/home_04_ram.png"
+    },
+    {
+      "id": "CLD-001",
+      "name": "Water 1L",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "description": "Packaged drinking water 1L.",
+      "price_inr": 95,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/dishes/bev-dirty-cola.jpg"
+    },
+    {
+      "id": "CLD-002",
+      "name": "Ginger Ale",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "description": "Chilled ginger ale.",
+      "price_inr": 160,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/dishes/bev-dirty-cola.jpg"
+    },
+    {
+      "id": "CLD-003",
+      "name": "Soft Drinks",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "description": "Coke, Sprite, Diet Coke, Thums Up.",
+      "price_inr": 120,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/dishes/bev-dirty-cola.jpg"
+    },
+    {
+      "id": "CLD-004",
+      "name": "Yuzu Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "description": "Chilled craft kombucha.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/dishes/bev-dirty-cola.jpg"
+    },
+    {
+      "id": "CLD-005",
+      "name": "Cola Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "description": "Chilled craft kombucha.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/dishes/bev-dirty-cola.jpg"
+    },
+    {
+      "id": "CLD-006",
+      "name": "Peach Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "description": "Chilled craft kombucha.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/dishes/bev-dirty-cola.jpg"
+    },
+    {
+      "id": "CLD-007",
+      "name": "Blueberry Lemonade Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "description": "Chilled craft kombucha.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_22.jpg",
+      "image": null,
+      "category_image": "assets/dishes/bev-dirty-cola.jpg"
+    },
+    {
+      "id": "DES-001",
+      "name": "Dark Chocolate Mousse",
+      "category": "Desserts",
+      "subcategory": null,
+      "description": "55% Dark Chocolate, Coconut Milk, Sea Salt.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "vegan",
+      "allergens": [],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+      "image": "assets/dishes/dessert-dark-chocolate-mousse.jpg",
+      "category_image": "assets/dishes/dessert-classic-tiramisu.jpg"
+    },
+    {
+      "id": "DES-002",
+      "name": "Classic Cheesecake",
+      "category": "Desserts",
+      "subcategory": null,
+      "description": "Buttery Biscuit Crust, Cream Cheese, Whipped Cream, Strawberry Compote.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+      "image": "assets/dishes/dessert-classic-cheesecake.jpg",
+      "category_image": "assets/dishes/dessert-classic-tiramisu.jpg"
+    },
+    {
+      "id": "DES-003",
+      "name": "Brik Oven Banoffee Pie",
+      "category": "Desserts",
+      "subcategory": null,
+      "description": "Buttery Biscuit Crust, Sliced Bananas, Dulce De Leche, Whipped Cream, Dark Chocolate.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+      "image": "assets/dishes/dessert-banoffee-pie.jpg",
+      "category_image": "assets/dishes/dessert-classic-tiramisu.jpg"
+    },
+    {
+      "id": "DES-004",
+      "name": "Lemon Ricotta Cake",
+      "category": "Desserts",
+      "subcategory": null,
+      "description": "Buttery Biscuit Crust, Ricotta, Lemon, Whipped Cream. Served With Lemon Curd.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+      "image": "assets/dishes/dessert-lemon-ricotta-cake.jpg",
+      "category_image": "assets/dishes/dessert-classic-tiramisu.jpg"
+    },
+    {
+      "id": "DES-005",
+      "name": "Classic Tiramisu",
+      "category": "Desserts",
+      "subcategory": null,
+      "description": "Coffee, Lady Finger Biscuit, Kahlua Liqueur, Mascarpone Cheese, Cocoa Dust.",
+      "price_inr": 420,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "signature",
+        "first-visit",
+        "contains-alcohol"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+      "image": "assets/dishes/dessert-classic-tiramisu.jpg",
+      "category_image": "assets/dishes/dessert-classic-tiramisu.jpg"
+    },
+    {
+      "id": "DES-006",
+      "name": "Brownie",
+      "category": "Desserts",
+      "subcategory": null,
+      "description": "Dark Chocolate, Walnuts, Sea Salt.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": "Ice Cream (Rs 50)",
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+      "image": "assets/dishes/dessert-brownie.jpg",
+      "category_image": "assets/dishes/dessert-classic-tiramisu.jpg"
+    },
+    {
+      "id": "SUN-001",
+      "name": "Caramello Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "description": "Vanilla Ice Cream, Biscuit Crumbs, Dulce De Leche, Banana, Caramel Sauce, Chocolate Wafer.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_24.jpg",
+      "image": null,
+      "category_image": "assets/dishes/dessert-brownie.jpg"
+    },
+    {
+      "id": "SUN-002",
+      "name": "BBC - Biscuit, Berry & Cheese Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "description": "Vanilla Ice Cream, Biscuit Crumbs, Cream Cheese, Berry Compote, Lotus Biscoff, Mint.",
+      "price_inr": 370,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_24.jpg",
+      "image": null,
+      "category_image": "assets/dishes/dessert-brownie.jpg"
+    },
+    {
+      "id": "SUN-003",
+      "name": "Café Kahlua Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "description": "Vanilla Ice Cream, Mascarpone, Coffee, Kahlua Liqueur, Lady Finger Biscuit, Cocoa Dust.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "contains-alcohol"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_24.jpg",
+      "image": null,
+      "category_image": "assets/dishes/dessert-brownie.jpg"
+    },
+    {
+      "id": "SUN-004",
+      "name": "Brownie Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "description": "Vanilla Ice Cream, Fudgy Walnut Brownie, Chocolate Sauce, Roasted Almond.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": "all",
+      "menu_section": "dine_in",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/page_24.jpg",
+      "image": null,
+      "category_image": "assets/dishes/dessert-brownie.jpg"
+    },
+    {
+      "id": "FOC-001",
+      "name": "Halloumi & Fig Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "description": "Olive Oil, Fig Preserve, Rucola, Smoked Vinaigrette, Halloumi, Balsamic Roasted Fig, Pomegranate Molasses, Pistachio.",
+      "price_inr": 445,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Prosciutto",
+      "nutrition": {
+        "energy_kcal": 837,
+        "protein_g": 29,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets": "all",
+      "menu_section": "focaccia_lunch",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+      "image": "assets/dishes/focaccia-halloumi-and-fig.jpg",
+      "category_image": "assets/dishes/focaccia-halloumi-and-fig.jpg"
+    },
+    {
+      "id": "FOC-002",
+      "name": "Paneer & Marinara Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "description": "Olive Oil, Rucola, Smoked Vinaigrette, Rosemary Lemon Paneer, Marinara, Buffalo Stracciatella, Basil.",
+      "price_inr": 445,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Rosemary Lemon Paneer",
+      "nutrition": {
+        "energy_kcal": 832,
+        "protein_g": 24,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets": "all",
+      "menu_section": "focaccia_lunch",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+      "image": "assets/dishes/focaccia-paneer-and-marinara.jpg",
+      "category_image": "assets/dishes/focaccia-halloumi-and-fig.jpg"
+    },
+    {
+      "id": "FOC-003",
+      "name": "Smoked Chicken & Roasted Pepper Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "description": "Olive Oil, Caramelised Onion Cream Cheese, Roasted Bell Peppers, Rucola, Smoked Vinaigrette, Smoked Chicken Ham, Buffalo Stracciatella, Balsamic Reduction.",
+      "price_inr": 545,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Bacon",
+      "nutrition": {
+        "energy_kcal": 953,
+        "protein_g": 36,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets": "all",
+      "menu_section": "focaccia_lunch",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+      "image": "assets/dishes/focaccia-smoked-chicken-roasted-pepper.jpg",
+      "category_image": "assets/dishes/focaccia-halloumi-and-fig.jpg"
+    },
+    {
+      "id": "FOC-004",
+      "name": "Chicken Parmigiana Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "description": "Olive Oil, Parmesan Cream, Fried Chicken, Marinara, Buffalo Stracciatella, Basil.",
+      "price_inr": 545,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Fried Chicken",
+      "nutrition": {
+        "energy_kcal": 1079,
+        "protein_g": 47,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets": "all",
+      "menu_section": "focaccia_lunch",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+      "image": "assets/dishes/focaccia-chicken-parmigiana.jpg",
+      "category_image": "assets/dishes/focaccia-halloumi-and-fig.jpg"
+    },
+    {
+      "id": "FOC-005",
+      "name": "Sausage & Mustard Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "description": "Olive Oil, Parmesan Cream, Smoked Salsiccia, Pickled Onion, Balsamic Reduction, Wholegrain Mustard, Parsley.",
+      "price_inr": 645,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "pork"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Smoked Salsiccia",
+      "nutrition": {
+        "energy_kcal": 1192,
+        "protein_g": 36,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets": "all",
+      "menu_section": "focaccia_lunch",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+      "image": "assets/dishes/focaccia-sausage-and-mustard.jpg",
+      "category_image": "assets/dishes/focaccia-halloumi-and-fig.jpg"
+    },
+    {
+      "id": "FOC-006",
+      "name": "Mortadella Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "description": "Olive Oil, Pesto Genovese, Parmesan, Mortadella, Buffalo Stracciatella, Wild Honey, Pistachio.",
+      "price_inr": 645,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "pork",
+        "nuts"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Mortadella",
+      "nutrition": {
+        "energy_kcal": 946,
+        "protein_g": 31,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets": "all",
+      "menu_section": "focaccia_lunch",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+      "image": "assets/dishes/focaccia-mortadella.jpg",
+      "category_image": "assets/dishes/focaccia-halloumi-and-fig.jpg"
+    },
+    {
+      "id": "BF-001",
+      "name": "Bread & Butter Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Brown Butter.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-bread-and-butter.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-002",
+      "name": "Burrata Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Burrata, Arugula, Smoked Vinaigrette, Confit Cherry Tomato, Smoked Olive Oil, Black Pepper.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-burrata.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-003",
+      "name": "Avocado Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Ricotta, Avocado, Lemon Dill Dressing, Honey, Dill, Olive Oil.",
+      "price_inr": 295,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": "Soft Egg",
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-avocado.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-004",
+      "name": "Wild Mushroom Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Parmesan Cream, Wild Mushroom, Bocconcini, Truffle Oil, Mesclun, Sea Salt.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-wild-mushroom.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-005",
+      "name": "Danish Blue Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Fig Jam, Blue Cheese, Roasted Fig, Walnut, Balsamic Glaze, Chives, Truffle Oil.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": "Prosciutto",
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-danish-blue.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-006",
+      "name": "Wild Mushroom Toastie Soft Egg",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Parmesan Cream, Wild Mushroom, Soft Boiled Eggs, Truffle Oil, Mesclun, Sea Salt.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-wild-mushroom-soft-egg.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-007",
+      "name": "Turkish Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Lemon Yogurt, Soft Boiled Eggs, Chilli Oil, Dill, Basil, Black Pepper.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg",
+        "chilli"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-turkish.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-008",
+      "name": "Smoked Beef Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "description": "Sourdough, Cream Cheese, Wholegrain Mustard, Pickled Onion, Smoked Beef.",
+      "price_inr": 380,
+      "prices": null,
+      "dietary": "non-veg",
+      "allergens": [
+        "beef"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_02.png",
+      "image": "assets/dishes/toastie-smoked-beef.jpg",
+      "category_image": "assets/dishes/toastie-burrata.jpg"
+    },
+    {
+      "id": "BF-009",
+      "name": "Caprese Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "description": "Sourdough, Fresh Mozzarella, Marinated Tomato, Pesto.",
+      "price_inr": 310,
+      "prices": {
+        "half": 205,
+        "full": 310
+      },
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_03.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_10_reuben_sandwich.jpeg"
+    },
+    {
+      "id": "BF-010",
+      "name": "Pepper Paneer Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "description": "Sourdough, Rosemary-Lemon Paneer, Roasted Pepper, Sun-Dried Tomato, Pickled Onion, Pesto, Parmesan, Cream Cheese.",
+      "price_inr": 495,
+      "prices": {
+        "half": 330,
+        "full": 495
+      },
+      "dietary": "veg",
+      "allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_03.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_10_reuben_sandwich.jpeg"
+    },
+    {
+      "id": "BF-011",
+      "name": "Fried Eggs, Bacon & Caramelised Onion Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "description": "Sourdough, Fried Eggs, Bacon, Caramelised Onion, Chimichurri, Provolone, Herb Aioli.",
+      "price_inr": 495,
+      "prices": {
+        "half": 330,
+        "full": 495
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "egg",
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_03.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_10_reuben_sandwich.jpeg"
+    },
+    {
+      "id": "BF-012",
+      "name": "Chicken Club Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "description": "Sourdough, Smoked Chicken Ham, Romaine, Marinated Tomato, Red Onion, Fried Eggs, Provolone, Parmesan, Cream Cheese.",
+      "price_inr": 470,
+      "prices": {
+        "half": 310,
+        "full": 470
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": "Hot Sauce",
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_03.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_10_reuben_sandwich.jpeg"
+    },
+    {
+      "id": "BF-013",
+      "name": "Ham & Cheese Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "description": "Sourdough, Smoked Ham, Mozzarella, Provolone, Arugula, Herb Aioli.",
+      "price_inr": 520,
+      "prices": {
+        "half": 345,
+        "full": 520
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "egg",
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_03.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_10_reuben_sandwich.jpeg"
+    },
+    {
+      "id": "BF-014",
+      "name": "Steak Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "description": "Sourdough, Smoked Beef, Sautéed Spinach, Grilled Onion, Provolone, Arugula, Chimichurri, Italian Dressing.",
+      "price_inr": 595,
+      "prices": {
+        "half": 395,
+        "full": 595
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "beef",
+        "egg"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_03.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_10_reuben_sandwich.jpeg"
+    },
+    {
+      "id": "BF-015",
+      "name": "Bagel & Cream Cheese",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "description": "Bagel, Cream Cheese. Choose Pretzel or Soft Bagel.",
+      "price_inr": 230,
+      "prices": {
+        "regular": 150,
+        "large": 230
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "BF-016",
+      "name": "Roasted Vegetables Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "description": "Bagel, Roasted Peppers, Marinated Tomato, Romaine, Confit Cherry Tomato, Red Onion, Arugula, Parmesan Cream, Chives.",
+      "price_inr": 400,
+      "prices": {
+        "regular": 265,
+        "large": 400
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "BF-017",
+      "name": "Egg Salad Sandwich (Bagel)",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "description": "Bagel, Creamy Egg Salad, Marinated Tomato, Romaine, American Cheese, Herb Aioli.",
+      "price_inr": 425,
+      "prices": {
+        "regular": 280,
+        "large": 425
+      },
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": "Bacon",
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "BF-018",
+      "name": "Fried Chicken Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "description": "Bagel, Buttermilk & Pickle Juice Brined Chicken, House-Fermented Banana Pepper, Blue Cheese Cream, Hot Sauce.",
+      "price_inr": 565,
+      "prices": {
+        "large": 565
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "chilli",
+        "egg"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "BF-019",
+      "name": "Smoked Salmon Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "description": "Bagel, Smoked Salmon, Pickled Onion, Cucumber Ribbon, Romaine, Caperberries, Cream Cheese, Lemon Zest, Dill.",
+      "price_inr": 595,
+      "prices": {
+        "regular": 395,
+        "large": 595
+      },
+      "dietary": "non-veg",
+      "allergens": [],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": "Avocado",
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "BF-020",
+      "name": "Smoked Ham Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "description": "Bagel, Smoked Ham, Roasted Peppers, Marinated Tomato, Arugula, Provolone, Italian Dressing.",
+      "price_inr": 490,
+      "prices": {
+        "regular": 325,
+        "large": 490
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "egg",
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "BF-021",
+      "name": "Prosciutto And Cream Cheese Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "description": "Bagel, Prosciutto Di Parma, Arugula, Cream Cheese, Truffle Oil.",
+      "price_inr": 550,
+      "prices": {
+        "regular": 365,
+        "large": 550
+      },
+      "dietary": "non-veg",
+      "allergens": [
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/dishes/deli-sesame-bagel.jpg"
+    },
+    {
+      "id": "BF-022",
+      "name": "Lemon Curd Beignet",
+      "category": "Breakfast - Beignets",
+      "subcategory": null,
+      "description": "Sweet, fluffy, buttery confection concealing a heart of lemon curd cream.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg"
+      ],
+      "tags": [
+        "breakfast",
+        "sweet"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_07_pistachio_cream_praline_maritozzi.jpeg"
+    },
+    {
+      "id": "BF-023",
+      "name": "Nutella Beignet",
+      "category": "Breakfast - Beignets",
+      "subcategory": null,
+      "description": "Sweet, fluffy, buttery confection concealing a heart of Nutella cream.",
+      "price_inr": 265,
+      "prices": null,
+      "dietary": "egg",
+      "allergens": [
+        "egg",
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sweet"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "menu_section": "breakfast",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/breakfast/page_04.png",
+      "image": null,
+      "category_image": "assets/gallery/brunch_07_pistachio_cream_praline_maritozzi.jpeg"
+    },
+    {
+      "id": "WIN-001",
+      "name": "Moonshine Apple Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_01.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_01.png"
+    },
+    {
+      "id": "WIN-002",
+      "name": "Moonshine Coffee Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_01.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_01.png"
+    },
+    {
+      "id": "WIN-003",
+      "name": "Moonshine Hopped Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_01.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_01.png"
+    },
+    {
+      "id": "WIN-004",
+      "name": "Moonshine Traditional Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_01.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_01.png"
+    },
+    {
+      "id": "WIN-005",
+      "name": "Moonshine Guava Chilli Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_01.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_01.png"
+    },
+    {
+      "id": "WIN-006",
+      "name": "Moonshine Grilled Pineapple Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_01.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_01.png"
+    },
+    {
+      "id": "WIN-007",
+      "name": "Sangria White",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "Sangria with our house white wine",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "pitcher": 1099
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-008",
+      "name": "Sangria Rose",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "Sangria with our house rose wine",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "pitcher": 1099
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-009",
+      "name": "Sangria Red",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "Sangria with our house red wine",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "pitcher": 1099
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-010",
+      "name": "Viola",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "House white, passion fruit, butterfly pea tea",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-011",
+      "name": "Mela",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "House white, green apple juice, earl grey, orange, rosemary, lime",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-012",
+      "name": "Marina",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "House white, triple sec, spiced blueberry compote, white pear, kafir lime",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-013",
+      "name": "Brulé (Mulled Wine)",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "House red, spice mix, maple syrup, orange, spiced black raisins",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-014",
+      "name": "Rossa",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "description": "House red, rosemary, orange, triple sec, spices",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-015",
+      "name": "Mimosa",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Sparkling",
+      "description": "Sparkling wine, mulled orange, orange juice",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599,
+        "pitcher": 1350
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-016",
+      "name": "Bellini",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Sparkling",
+      "description": "Sparkling wine, pear, peach juice",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599,
+        "pitcher": 1350
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_02.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_02.png"
+    },
+    {
+      "id": "WIN-017",
+      "name": "Hardys Chardonnay",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "description": "Chardonnay | Adelaide Hills, Australia",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-018",
+      "name": "El Volquete Verdejo",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "description": "Verdejo | Toro, Spain",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-019",
+      "name": "Sula Riesling",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "description": "Riesling | Nashik, India",
+      "price_inr": 375,
+      "prices": {
+        "glass": 375,
+        "bottle": 1700
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-020",
+      "name": "The Daily Dose Sauvignon Blanc",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "description": "Sauvignon Blanc | Nashik, India",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-021",
+      "name": "Hardys Shiraz",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "description": "Shiraz | Langhorne Creek, Australia",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-022",
+      "name": "El Volquete Tempranillo",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "description": "Tempranillo | Toro, Spain",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-023",
+      "name": "Sula Shiraz Cabernet",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "description": "Shiraz - Cabernet Sauvignon | Nashik, India",
+      "price_inr": 375,
+      "prices": {
+        "glass": 375,
+        "bottle": 1700
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-024",
+      "name": "The Daily Dose Cabernet Sauvignon",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "description": "Cabernet Sauvignon | Solapur, India",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-025",
+      "name": "The Wolftrap Rose",
+      "category": "Wine - House Wines",
+      "subcategory": "Rose",
+      "description": "Shiraz - Grenache - Cinsaut | Franschhoek, South Africa",
+      "price_inr": 650,
+      "prices": {
+        "glass": 650,
+        "bottle": 3200
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-026",
+      "name": "Grover Art Collection Rose",
+      "category": "Wine - House Wines",
+      "subcategory": "Rose",
+      "description": "Shiraz | Bangalore, India",
+      "price_inr": 375,
+      "prices": {
+        "glass": 375,
+        "bottle": 1700
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_03.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_03.png"
+    },
+    {
+      "id": "WIN-027",
+      "name": "KRSMA Sauvignon Blanc",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "description": "Sauvignon Blanc | Hampi Hills, India",
+      "price_inr": 3000,
+      "prices": {
+        "bottle": 3000
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-028",
+      "name": "Little James Basket Press Saint Cosme (White)",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "description": "Sauvignon Blanc - Viognier - Muscat of Alexandria | Pays d'Oc, France",
+      "price_inr": 4600,
+      "prices": {
+        "bottle": 4600
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-029",
+      "name": "Grover La Reserve Blanc",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "description": "Viognier | Bangalore, India",
+      "price_inr": 1900,
+      "prices": {
+        "bottle": 1900
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-030",
+      "name": "M.A.N Family Wines Padstal Chardonnay",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "description": "Chardonnay | Coastal Region, South Africa",
+      "price_inr": 3400,
+      "prices": {
+        "bottle": 3400
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-031",
+      "name": "Tenuta Sant Antonio Scaia Chardonnay",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "description": "Garganega - Chardonnay | Veneto, Italy",
+      "price_inr": 4800,
+      "prices": {
+        "bottle": 4800
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-032",
+      "name": "Little James Basket Press Saint Cosme (Red)",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "description": "Grenache | Vin de France, France",
+      "price_inr": 4600,
+      "prices": {
+        "bottle": 4600
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-033",
+      "name": "KRSMA Cabernet Sauvignon",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "description": "Cabernet Sauvignon | Bangalore, India",
+      "price_inr": 3700,
+      "prices": {
+        "bottle": 3700
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-034",
+      "name": "Tenuta Sant Antonio Scaia Corvina",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "description": "Corvina | Veneto, Italy",
+      "price_inr": 4800,
+      "prices": {
+        "bottle": 4800
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-035",
+      "name": "M.A.N Family Wines Bosstok Pinotage",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "description": "Pinotage | Coastal Region, South Africa",
+      "price_inr": 3400,
+      "prices": {
+        "bottle": 3400
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_04.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-036",
+      "name": "Saint Clair Marlborough Pinot Noir",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "description": "Pinot Noir | Marlborough, New Zealand",
+      "price_inr": 5000,
+      "prices": {
+        "bottle": 5000
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_05.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-037",
+      "name": "Querciabella Chianti Classico",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "description": "Sangiovese | Chianti, Italy",
+      "price_inr": 8500,
+      "prices": {
+        "bottle": 8500
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_05.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-038",
+      "name": "Collavini Il Grigio Prosecco",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Sparkling",
+      "description": "Pinot Gris - Pinot Grigio - Chardonnay | Friuli-Venezia Giulia, Italy",
+      "price_inr": 5000,
+      "prices": {
+        "bottle": 5000
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_05.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    },
+    {
+      "id": "WIN-039",
+      "name": "Chandon Brut",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Sparkling",
+      "description": "Pinot Meunier - Pinot Noir - Chardonnay | California, United States",
+      "price_inr": 3000,
+      "prices": {
+        "bottle": 3000
+      },
+      "dietary": "veg",
+      "allergens": [],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets": [
+        "indiranagar"
+      ],
+      "menu_section": "wine",
+      "tax_note": "exclusive_of_taxes",
+      "source_page": "assets/menu_pages/wine/wine_05.png",
+      "image": null,
+      "category_image": "assets/menu_pages/wine/wine_04.png"
+    }
+  ],
+  "add_ons": {
+    "pizza_dine_in": {
+      "source_page": "assets/menu_pages/dine_in/page_14.jpg",
+      "veg": [
+        {
+          "items": [
+            "Red Bellpepper",
+            "Bird's Eye Chilli",
+            "Onion",
+            "Corn",
+            "Jalapeño",
+            "Black Olive"
+          ],
+          "price_inr": 25
+        },
+        {
+          "items": [
+            "Caramelised Onion",
+            "Sun-dried Tomato",
+            "Arugula",
+            "Roasted Red Pepper",
+            "Confit Cherry Tomato",
+            "Sautéed Mushroom",
+            "Smoked Pineapple",
+            "Fermented Banana Pepper"
+          ],
+          "price_inr": 50
+        },
+        {
+          "items": [
+            "Rosemary Lemon Paneer"
+          ],
+          "price_inr": 100
+        },
+        {
+          "items": [
+            "Goat Cheese",
+            "Pizza Mozzarella",
+            "Fresh Mozzarella",
+            "Parmesan",
+            "Burrata",
+            "Blue Cheese",
+            "Feta",
+            "Ricotta"
+          ],
+          "price_inr": 100
+        }
+      ],
+      "non_veg": [
+        {
+          "items": [
+            "Smoked Chicken Ham",
+            "Roasted Chicken",
+            "BBQ Chicken",
+            "Prawn",
+            "Squid"
+          ],
+          "price_inr": 100
+        },
+        {
+          "items": [
+            "Pepperoni",
+            "Smoked Ham",
+            "Bacon",
+            "Italian Sausage",
+            "Prosciutto",
+            "Smoked Brisket",
+            "Smoked Salmon"
+          ],
+          "price_inr": 200
+        }
+      ]
+    },
+    "focaccia_lunch": {
+      "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+      "make_it_a_meal": [
+        {
+          "option": "Side Salad (Smoked Vinaigrette or Caesar with Chicken & Onion)",
+          "price_inr": 125
+        },
+        {
+          "option": "Craft Beverage (Orange Soda / Raspberry Lemonade / Dirty Cola)",
+          "price_inr": 150
+        }
+      ],
+      "add_ons": [
+        {
+          "items": [
+            "Rosemary Lemon Paneer",
+            "Halloumi",
+            "Buffalo Stracciatella"
+          ],
+          "price_inr": 100
+        },
+        {
+          "items": [
+            "Smoked Chicken Ham"
+          ],
+          "price_inr": 100
+        },
+        {
+          "items": [
+            "Fried Chicken",
+            "Bacon",
+            "Prosciutto",
+            "Smoked Salsiccia",
+            "Mortadella"
+          ],
+          "price_inr": 200
+        }
+      ]
+    },
+    "breakfast": {
+      "source_page": "assets/menu_pages/breakfast/page_09.png",
+      "veg": [
+        {
+          "items": [
+            "Onion",
+            "Marinated Tomato",
+            "Caperberries",
+            "Sautéed Spinach"
+          ],
+          "price_inr": 25
+        },
+        {
+          "items": [
+            "Roasted Bell Pepper",
+            "Confit Cherry Tomato",
+            "Wild Mushroom",
+            "Avocado"
+          ],
+          "price_inr": 50
+        },
+        {
+          "items": [
+            "Rosemary Lemon Paneer"
+          ],
+          "price_inr": 100
+        }
+      ],
+      "non_veg": [
+        {
+          "items": [
+            "Soft Boiled Egg",
+            "Fried Egg"
+          ],
+          "price_inr": 50
+        },
+        {
+          "items": [
+            "Smoked Chicken Ham"
+          ],
+          "price_inr": 100
+        },
+        {
+          "items": [
+            "Pork Ham",
+            "Bacon",
+            "Prosciutto",
+            "Smoked Brisket",
+            "Smoked Salmon"
+          ],
+          "price_inr": 200
+        }
+      ],
+      "cheese": [
+        {
+          "items": [
+            "Cream Cheese",
+            "Parmesan",
+            "Provolone",
+            "Ricotta",
+            "Fresh Mozzarella"
+          ],
+          "price_inr": 100
+        }
+      ],
+      "sauces_dips": [
+        {
+          "items": [
+            "Fig Jam",
+            "Truffle Oil",
+            "Marinara",
+            "Blue Cheese Dip",
+            "Parmesan Cream",
+            "Lemon Curd",
+            "Lemon Yogurt"
+          ],
+          "price_inr": 80
+        }
+      ]
+    },
+    "coffee": {
+      "oat_milk_inr": 60,
+      "source_page": "assets/menu_pages/dine_in/page_19.jpg"
+    }
+  }
+}

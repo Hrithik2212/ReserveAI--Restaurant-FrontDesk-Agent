@@ -1,0 +1,457 @@
+{
+  "users": [
+    {
+      "phone_or_handle": "+919845011111",
+      "channel": "imessage",
+      "name": "Aarav",
+      "embers_points": 650,
+      "promo_opt_in": true,
+      "preferred_language": "en",
+      "peer_card": {
+        "home_city": "Bengaluru",
+        "preferred_areas": [
+          "Indiranagar",
+          "Church Street"
+        ],
+        "dietary_summary": [
+          "vegetarian-friendly"
+        ],
+        "companions_diet": [
+          {
+            "name": "Rohan",
+            "restriction": "lactose-intolerant / dairy-free",
+            "severity": "moderate"
+          }
+        ],
+        "favorite_dishes": [
+          "The Anna",
+          "Classic Tiramisu",
+          "Margherita"
+        ],
+        "emoji_affinity": 0.6,
+        "rolling_summary": "Regular Bengaluru diner preferring quiet indoor corners at Indiranagar or Church Street. Often dines with Rohan who avoids dairy. Loves The Anna and Classic Tiramisu."
+      }
+    },
+    {
+      "phone_or_handle": "+919845022222",
+      "channel": "web",
+      "name": "Meera",
+      "embers_points": 320,
+      "promo_opt_in": true,
+      "preferred_language": "en",
+      "peer_card": {
+        "home_city": "Bengaluru",
+        "preferred_areas": [
+          "Koramangala",
+          "HSR Layout"
+        ],
+        "dietary_summary": [
+          "strict vegan"
+        ],
+        "companions_diet": [],
+        "favorite_dishes": [
+          "Vegan Margherita"
+        ],
+        "emoji_affinity": 0.45,
+        "rolling_summary": "Strict vegan diner (no dairy, eggs, or honey). Prefers outdoor tables."
+      }
+    },
+    {
+      "phone_or_handle": "+919845033333",
+      "channel": "imessage",
+      "name": "Kabir",
+      "embers_points": 180,
+      "promo_opt_in": true,
+      "preferred_language": "en",
+      "peer_card": {
+        "home_city": "Chennai",
+        "preferred_areas": [
+          "Nungambakkam",
+          "Adyar"
+        ],
+        "dietary_summary": [
+          "severe tree-nut allergy (anaphylactic)"
+        ],
+        "companions_diet": [],
+        "favorite_dishes": [
+          "Margherita"
+        ],
+        "emoji_affinity": 0.3,
+        "rolling_summary": "CRITICAL: severe tree-nut allergy (cashews, pine nuts, almonds). Always trigger kitchen relay note."
+      }
+    },
+    {
+      "phone_or_handle": "+919845044444",
+      "channel": "web",
+      "name": "Ananya",
+      "embers_points": 210,
+      "promo_opt_in": true,
+      "preferred_language": "en",
+      "peer_card": {
+        "home_city": "Hyderabad",
+        "preferred_areas": [
+          "Jubilee Hills",
+          "Banjara Hills"
+        ],
+        "dietary_summary": [
+          "celiac / strict gluten-free"
+        ],
+        "companions_diet": [],
+        "favorite_dishes": [],
+        "emoji_affinity": 0.35,
+        "rolling_summary": "Strict gluten-free due to celiac disease. Avoid sourdough crusts and shared flour surfaces."
+      }
+    },
+    {
+      "phone_or_handle": "+919845055555",
+      "channel": "imessage",
+      "name": "Vikram",
+      "embers_points": 920,
+      "promo_opt_in": true,
+      "preferred_language": "en",
+      "peer_card": {
+        "home_city": "Bengaluru",
+        "preferred_areas": [
+          "Whitefield",
+          "Bellandur"
+        ],
+        "dietary_summary": [],
+        "companions_diet": [],
+        "favorite_dishes": [
+          "BBQ Chicken",
+          "Garlic Bread"
+        ],
+        "emoji_affinity": 0.1,
+        "rolling_summary": "Formal business diner, prefers crisp replies with zero emojis. Lapsed 28 days since last positive visit."
+      }
+    },
+    {
+      "phone_or_handle": "+919845066666",
+      "channel": "web",
+      "name": "Divya",
+      "embers_points": 140,
+      "promo_opt_in": false,
+      "preferred_language": "en",
+      "peer_card": {
+        "home_city": "Bengaluru",
+        "preferred_areas": [
+          "Koramangala"
+        ],
+        "dietary_summary": [],
+        "companions_diet": [],
+        "favorite_dishes": [],
+        "emoji_affinity": 0.5,
+        "rolling_summary": "Had a recent 25-min wait delay at Koramangala; open high-severity ticket TK-2049."
+      }
+    }
+  ],
+  "memories": [
+    {
+      "user_phone": "+919845011111",
+      "subject": "self",
+      "category": "seating",
+      "content": "Prefers a quiet indoor corner table away from the main speaker.",
+      "confidence": 0.95
+    },
+    {
+      "user_phone": "+919845011111",
+      "subject": "Rohan",
+      "category": "dietary",
+      "content": "Friend Rohan is lactose-intolerant and cannot have cow milk, mozzarella, feta, butter, or parmesan.",
+      "confidence": 0.96
+    },
+    {
+      "user_phone": "+919845011111",
+      "subject": "self",
+      "category": "favorite_dish",
+      "content": "Loves The Anna sourdough pizza and Classic Tiramisu at Church Street.",
+      "confidence": 0.92
+    },
+    {
+      "user_phone": "+919845022222",
+      "subject": "self",
+      "category": "dietary",
+      "content": "Strict vegan — avoids dairy, eggs, honey, and animal rennet.",
+      "confidence": 0.99
+    },
+    {
+      "user_phone": "+919845033333",
+      "subject": "self",
+      "category": "allergy",
+      "content": "Severe anaphylactic tree-nut allergy (cashews, pine nuts, almonds). Vegan cashew cheese is UNSAFE.",
+      "confidence": 1.0
+    },
+    {
+      "user_phone": "+919845044444",
+      "subject": "self",
+      "category": "allergy",
+      "content": "Celiac disease — strictly gluten-free; cannot eat wheat sourdough crusts.",
+      "confidence": 0.99
+    },
+    {
+      "user_phone": "+919845055555",
+      "subject": "self",
+      "category": "tone",
+      "content": "Prefers concise formal messages with zero emojis.",
+      "confidence": 0.9
+    }
+  ],
+  "reservations": [
+    {
+      "booking_code": "GFH-IND-4821",
+      "user_phone": "+919845011111",
+      "venue_slug": "indiranagar",
+      "guest_name": "Aarav",
+      "booking_date": "2026-12-19",
+      "slot": "20:00",
+      "party_size": 4,
+      "status": "CONFIRMED",
+      "dietary_note": "1 dairy-free guest (Rohan)",
+      "occasion_note": "Friday dinner",
+      "preferred_zone": "indoor"
+    },
+    {
+      "booking_code": "GFH-CS-9914",
+      "user_phone": "+919845011111",
+      "venue_slug": "church-street",
+      "guest_name": "Aarav",
+      "booking_date": "2026-12-18",
+      "slot": "12:00",
+      "party_size": 2,
+      "status": "COMPLETED",
+      "dietary_note": null,
+      "occasion_note": "Lunch",
+      "preferred_zone": "indoor"
+    },
+    {
+      "booking_code": "GFH-WF-3012",
+      "user_phone": "+919845055555",
+      "venue_slug": "whitefield",
+      "guest_name": "Vikram",
+      "booking_date": "2026-11-21",
+      "slot": "13:00",
+      "party_size": 3,
+      "status": "COMPLETED",
+      "dietary_note": null,
+      "occasion_note": "Team lunch",
+      "preferred_zone": "indoor"
+    },
+    {
+      "booking_code": "GFH-KOR-2049",
+      "user_phone": "+919845066666",
+      "venue_slug": "koramangala",
+      "guest_name": "Divya",
+      "booking_date": "2026-12-19",
+      "slot": "19:30",
+      "party_size": 2,
+      "status": "COMPLETED",
+      "dietary_note": null,
+      "occasion_note": null,
+      "preferred_zone": "indoor"
+    }
+  ],
+  "receipts": [
+    {
+      "receipt_code": "CS-9914",
+      "booking_code": "GFH-CS-9914",
+      "user_phone": "+919845011111",
+      "venue_slug": "church-street",
+      "total_inr": 1310,
+      "embers_earned": 65,
+      "paid_at": "2026-12-18T12:48:00+05:30",
+      "items": [
+        {
+          "item_code": "PIZ-004",
+          "qty": 1,
+          "unit_price_inr": 420
+        },
+        {
+          "item_code": "PIZ-003",
+          "qty": 1,
+          "unit_price_inr": 280
+        },
+        {
+          "item_code": "APP-001",
+          "qty": 1,
+          "unit_price_inr": 190
+        },
+        {
+          "item_code": "DES-005",
+          "qty": 1,
+          "unit_price_inr": 420
+        }
+      ]
+    },
+    {
+      "receipt_code": "WF-3012",
+      "booking_code": "GFH-WF-3012",
+      "user_phone": "+919845055555",
+      "venue_slug": "whitefield",
+      "total_inr": 2190,
+      "embers_earned": 110,
+      "paid_at": "2026-11-21T14:10:00+05:30",
+      "items": [
+        {
+          "item_code": "APP-001",
+          "qty": 1,
+          "unit_price_inr": 190
+        }
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "thread_key": "thread-discover-book",
+      "user_phone": "+919845011111",
+      "title": "Indiranagar · Table for 4",
+      "subtitle": "Confirmed — dairy-free picks checked",
+      "scenario_key": "discover_book",
+      "mode": "concierge",
+      "badge": "Active",
+      "unread_count": 0,
+      "messages": [
+        {
+          "sender": "user",
+          "mode": "concierge",
+          "text": "Need a table for 4 in Indiranagar around 8 PM. One friend can't have dairy.",
+          "receipt_status": "read",
+          "sentiment": "neutral"
+        },
+        {
+          "sender": "agent",
+          "mode": "concierge",
+          "text": "Got you! Indiranagar has a quiet 4-top open at 8:00 PM. For your dairy-free friend, Vegan Margherita and Vegan Red Cotta clear dairy checks (heads up: Red Cotta uses cashew cheese). I'll ask the kitchen about Garlic Bread & Marinara.",
+          "sentiment": "positive"
+        },
+        {
+          "sender": "user",
+          "mode": "concierge",
+          "text": "Yes, go ahead!",
+          "receipt_status": "read",
+          "tapback": "❤️",
+          "sentiment": "positive"
+        }
+      ]
+    },
+    {
+      "thread_key": "thread-support-demo",
+      "user_phone": "+919845066666",
+      "title": "Support · Order Delay Follow-Up",
+      "subtitle": "Ticket escalated to outlet manager",
+      "scenario_key": "support_mode",
+      "mode": "support",
+      "badge": "Support",
+      "unread_count": 1,
+      "messages": [
+        {
+          "sender": "user",
+          "mode": "support",
+          "text": "Honestly disappointed tonight. Our pizza arrived lukewarm after waiting 25 minutes past the slot at Koramangala.",
+          "receipt_status": "read",
+          "sentiment": "negative"
+        },
+        {
+          "sender": "agent",
+          "mode": "support",
+          "text": "I'm really sorry about that wait and that the pizza wasn't hot. I've escalated ticket TK-2049 directly to the shift manager — they will reach out within 10 minutes.",
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "thread_key": "thread-formal-demo",
+      "user_phone": "+919845055555",
+      "title": "Whitefield · Team Lunch",
+      "subtitle": "Formal preference · zero emojis",
+      "scenario_key": "abandoned_winback",
+      "mode": "concierge",
+      "badge": null,
+      "unread_count": 0,
+      "messages": [
+        {
+          "sender": "user",
+          "mode": "concierge",
+          "text": "Confirming lunch for 3 at Whitefield next Thursday at 13:00.",
+          "receipt_status": "read",
+          "sentiment": "neutral"
+        }
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "user_phone": "+919845011111",
+      "code": "EMBER-GB24",
+      "tag": "EMBERS CIRCLE PERK",
+      "title": "Unlimited Pizza + Garlic Bread on us",
+      "perk_desc": "Complimentary Garlic Bread with Tue–Thu Unlimited Pizza (₹699 + 5% GST) at eligible GoodFood Hearth outlets.",
+      "discount_meta": {
+        "type": "free_item",
+        "item_code": "APP-001"
+      },
+      "expires_at": "2026-12-26T23:59:00+05:30"
+    }
+  ],
+  "support_tickets": [
+    {
+      "ticket_code": "TK-2049",
+      "user_phone": "+919845066666",
+      "venue_slug": "koramangala",
+      "booking_code": "GFH-KOR-2049",
+      "category": "wait_time_and_temperature",
+      "severity": "high",
+      "status": "ESCALATED",
+      "sla_minutes": 10,
+      "preferred_followup": "call",
+      "summary": "25-min wait past slot and lukewarm pizza served at table. Review prompt withheld.",
+      "assigned_to": "shift_manager"
+    }
+  ],
+  "feedback": [
+    {
+      "user_phone": "+919845011111",
+      "booking_code": "GFH-CS-9914",
+      "receipt_code": "CS-9914",
+      "venue_slug": "church-street",
+      "rating": 5,
+      "sentiment": "positive",
+      "comment": "Crust on The Anna was killer and the Tiramisu was honestly the best part. Super quick service too.",
+      "review_link_clicked": false,
+      "draft_snippet": "Stopped by GoodFood Hearth Church Street for lunch — sourdough crust on The Anna was spot on, service was quick, and Classic Tiramisu stole the show."
+    },
+    {
+      "user_phone": "+919845066666",
+      "booking_code": "GFH-KOR-2049",
+      "receipt_code": null,
+      "venue_slug": "koramangala",
+      "rating": 2,
+      "sentiment": "negative",
+      "comment": "25-minute wait past our slot and pizza arrived lukewarm.",
+      "review_link_clicked": false,
+      "draft_snippet": null
+    }
+  ],
+  "attribution_events": [
+    {
+      "user_phone": "+919845011111",
+      "booking_code": "GFH-CS-9914",
+      "source_trigger": "USER_MESSAGE",
+      "stage": "RECEIPT_INR",
+      "revenue_inr": 1310
+    },
+    {
+      "user_phone": "+919845011111",
+      "booking_code": "GFH-IND-4821",
+      "source_trigger": "USER_MESSAGE",
+      "stage": "CONFIRMED",
+      "revenue_inr": 0
+    },
+    {
+      "user_phone": "+919845055555",
+      "booking_code": "GFH-WF-3012",
+      "source_trigger": "ABANDONED_INTENT",
+      "stage": "RECEIPT_INR",
+      "revenue_inr": 2190
+    }
+  ]
+}

@@ -1,0 +1,5934 @@
+{
+  "brand": "GoodFood Hearth",
+  "count": 197,
+  "items": [
+    {
+      "item_code": "DEL-001",
+      "chunk_key": "deli_sourdough_breads",
+      "name": "Artisanal Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Artisanal naturally leavened sourdough loaf baked daily in our deck oven.",
+      "prep_and_kitchen_notes": "Contains wheat gluten. Vegan base dough; sliced on shared bakery station (trace dairy/sesame cross-contact possible).",
+      "price_inr": 110,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/deli_02_img_1965.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-002",
+      "chunk_key": "deli_sourdough_breads",
+      "name": "Whole Wheat Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Whole wheat naturally leavened sourdough loaf baked fresh daily.",
+      "prep_and_kitchen_notes": "Contains wheat gluten. Vegan base dough; shared bakery station.",
+      "price_inr": 110,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/deli_02_img_1965.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-003",
+      "chunk_key": "deli_sourdough_breads",
+      "name": "Rosemary & Cheddar Cheese Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Aromatic sourdough loaf folded with fresh rosemary and aged cheddar cheese.",
+      "prep_and_kitchen_notes": "CONTAINS DAIRY (aged cheddar cheese) and wheat gluten. Baked fresh daily in our deck oven.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/deli_02_img_1965.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-004",
+      "chunk_key": "deli_sourdough_breads",
+      "name": "Honey & Oats Sourdough",
+      "category": "Deli - Sourdough Breads",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Soft sourdough loaf lightly sweetened with natural honey and rolled oats.",
+      "prep_and_kitchen_notes": "Contains wheat gluten, oats, and honey (not suitable for strict vegans). Shared bakery station.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "deli",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/deli_02_img_1965.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-005",
+      "chunk_key": "deli_regular_breads",
+      "name": "Original Bagels (3 Pcs)",
+      "category": "Deli - Regular Breads",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Soft & chewy, sesame topping, 30% wholewheat.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: gluten. Confirm severe allergies with staff.",
+      "price_inr": 160,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "deli",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-006",
+      "chunk_key": "deli_regular_breads",
+      "name": "Pretzel Bagels (3 Pcs)",
+      "category": "Deli - Regular Breads",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Freshly baked pretzel-style bagels.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: gluten. Confirm severe allergies with staff.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "deli",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-007",
+      "chunk_key": "deli_cheeses",
+      "name": "Fresh Mozzarella (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "prep_and_kitchen_notes": "House-made daily from fresh local cow's milk (dairy).",
+      "price_inr": 240,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/deli-fresh-mozzarella.jpg",
+      "category_image_url": "/assets/brikoven/dishes/deli-fresh-mozzarella.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-008",
+      "chunk_key": "deli_cheeses",
+      "name": "Whey Ricotta (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "prep_and_kitchen_notes": "House-made daily from fresh local cow's milk (dairy).",
+      "price_inr": 180,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-fresh-mozzarella.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-009",
+      "chunk_key": "deli_cheeses",
+      "name": "Burrata (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "prep_and_kitchen_notes": "House-made daily from fresh local cow's milk (dairy).",
+      "price_inr": 125,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-fresh-mozzarella.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-010",
+      "chunk_key": "deli_cheeses",
+      "name": "Pizza Mozzarella (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "prep_and_kitchen_notes": "House-made daily from fresh local cow's milk (dairy).",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-fresh-mozzarella.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DEL-011",
+      "chunk_key": "deli_cheeses",
+      "name": "Sour Cream (200g)",
+      "category": "Deli - Cheeses",
+      "subcategory": null,
+      "menu_section": "deli",
+      "full_description": "Hand-made fresh cheese made everyday from local cow's milk.",
+      "prep_and_kitchen_notes": "House-made daily from fresh local cow's milk (dairy).",
+      "price_inr": 180,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "deli",
+        "cheese",
+        "in-house"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "inclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-fresh-mozzarella.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-001",
+      "chunk_key": "garlic_breads",
+      "name": "Garlic Bread",
+      "category": "Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Sourdough, Garlic, Garlic Butter, Garlic Flakes, Oregano. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter prior to baking; contains wheat gluten (sourdough). Served with marinara dip. Ask kitchen to confirm olive-oil-only brush for dairy-free guests (NEEDS_STAFF_CHECK).",
+      "price_inr": 190,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "first-visit",
+        "starter"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_02_563a3574.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-002",
+      "chunk_key": "garlic_breads",
+      "name": "Garlic Bread With Cheese",
+      "category": "Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Sourdough, Garlic, Mozzarella, Garlic Butter, Garlic Flakes, Oregano. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter before baking; request olive-oil-only brush for dairy-free checks.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "starter"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_02_563a3574.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-003",
+      "chunk_key": "garlic_breads",
+      "name": "Roasted Pepper, Basil, & Feta Garlic Bread",
+      "category": "Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Sourdough, Garlic, Mozzarella, Roasted Pepper, Garlic Butter, Feta, Garlic Flakes, Oregano, Basil. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter before baking; request olive-oil-only brush for dairy-free checks.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "starter"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_02_563a3574.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-004",
+      "chunk_key": "stuffed_garlic_breads",
+      "name": "Hot Honey Four Cheese Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Four Cheese Stuffed Sourdough, Mozzarella, Garlic, Hot Honey, Parsley. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter before baking; request olive-oil-only brush for dairy-free checks. Contains honey (not suitable for strict vegans).",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "spicy",
+        "stuffed",
+        "popular"
+      ],
+      "recommended_add_on": "Pepperoni",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_03_563a3716.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-005",
+      "chunk_key": "stuffed_garlic_breads",
+      "name": "Jalapeño Cream Cheese, Corn, & Chilli Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Jalapeño Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Corn, Bird's Eye Chilli, Parsley. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter before baking; request olive-oil-only brush for dairy-free checks.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "spicy",
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_03_563a3716.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-006",
+      "chunk_key": "stuffed_garlic_breads",
+      "name": "Caramelised Onion, Mushroom, & Basil Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Caramelised Onion, Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Mushroom, Black Olive, Oregano, Basil. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter before baking; request olive-oil-only brush for dairy-free checks.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_03_563a3716.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-007",
+      "chunk_key": "stuffed_garlic_breads",
+      "name": "Jalapeño Cream Cheese, Chicken, & Corn Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Jalapeño Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Roasted Chicken, Corn, Bird's Eye Chilli, Parsley. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter before baking; request olive-oil-only brush for dairy-free checks.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "spicy",
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_03_563a3716.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "APP-008",
+      "chunk_key": "stuffed_garlic_breads",
+      "name": "Caramelised Onion, Smoked Chicken, & Olives Stuffed Garlic Bread",
+      "category": "Stuffed Garlic Breads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Caramelised Onion Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Smoked Chicken Ham, Black Olive, Oregano, Basil. Served with marinara dip.",
+      "prep_and_kitchen_notes": "Brushed with dairy garlic butter before baking; request olive-oil-only brush for dairy-free checks.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "stuffed"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_03_563a3716.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SMB-001",
+      "chunk_key": "small_bites",
+      "name": "Salted French Fries",
+      "category": "Small Bites",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Classic salted crispy French fries.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen/fryer handling gluten and dairy.",
+      "price_inr": 310,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_06_patatas_el_rancho.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SMB-002",
+      "chunk_key": "small_bites",
+      "name": "Parmesan Garlic French Fries",
+      "category": "Small Bites",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Parmesan, Garlic, Italian Seasoning, Parsley.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen/fryer handling gluten and dairy.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_06_patatas_el_rancho.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SMB-003",
+      "chunk_key": "small_bites",
+      "name": "Burrata And Salsa Verde",
+      "category": "Small Bites",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Burrata, Sourdough Toast, Pesto, Walnuts, Chilli Oil.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen/fryer handling gluten and dairy.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "spicy",
+        "in-house-cheese"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_06_patatas_el_rancho.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SMB-004",
+      "chunk_key": "small_bites",
+      "name": "Mamma's Ricotta Bombs",
+      "category": "Small Bites",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Ricotta, Parmesan, Parsley, Basil, Marinara Dip.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen/fryer handling gluten and dairy.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_06_patatas_el_rancho.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SMB-005",
+      "chunk_key": "small_bites",
+      "name": "Mozzarella Fritta",
+      "category": "Small Bites",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Mozzarella, Panko, Parmesan, Parsley, Basil, Marinara Dip.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen/fryer handling gluten and dairy.",
+      "price_inr": 380,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_06_patatas_el_rancho.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SMB-006",
+      "chunk_key": "small_bites",
+      "name": "Chicken Wings (Marinara)",
+      "category": "Small Bites",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Marinara Sauce, Served With Sour Cream.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen/fryer handling gluten and dairy.",
+      "price_inr": 445,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_06_patatas_el_rancho.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SMB-007",
+      "chunk_key": "small_bites",
+      "name": "Chicken Wings (Hot Sauce)",
+      "category": "Small Bites",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Crispy chicken wings tossed in house fiery hot sauce, served with cool ranch dip.",
+      "prep_and_kitchen_notes": "Fried in a shared fryer. Side ranch dip contains dairy (buttermilk/sour cream) and egg mayo.",
+      "price_inr": 425,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "chilli"
+      ],
+      "tags": [
+        "spicy"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_06_patatas_el_rancho.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-001",
+      "chunk_key": "dips_dressings",
+      "name": "Hot Honey (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Sweet-spicy house hot honey drizzle infused with red chillies.",
+      "prep_and_kitchen_notes": "Contains honey (not vegan) and chilli. Naturally dairy-free and gluten-free.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-002",
+      "chunk_key": "dips_dressings",
+      "name": "Pesto (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Fresh basil pesto dip blended with olive oil, garlic, toasted nuts, and aged Parmesan.",
+      "prep_and_kitchen_notes": "CONTAINS TREE NUTS (pine nuts/cashews) AND DAIRY (Parmesan cheese). High allergen risk for nut or dairy allergies.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "nuts",
+        "dairy"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-003",
+      "chunk_key": "dips_dressings",
+      "name": "Marinara (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Slow-simmered San Marzano tomato marinara dipping sauce with garlic and basil.",
+      "prep_and_kitchen_notes": "Tomato-based sauce, naturally dairy-free and gluten-free (confirm kitchen scoop free of cheese garnish).",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-004",
+      "chunk_key": "dips_dressings",
+      "name": "Ranch (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Creamy herb ranch dipping sauce made with buttermilk, sour cream, mayo, and dill.",
+      "prep_and_kitchen_notes": "CONTAINS DAIRY (buttermilk, sour cream) and egg (mayonnaise).",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-005",
+      "chunk_key": "dips_dressings",
+      "name": "Blue Cheese Dip (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Rich crumbled blue cheese dipping sauce blended with cream and herbs.",
+      "prep_and_kitchen_notes": "CONTAINS DAIRY (blue cheese, cream).",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-006",
+      "chunk_key": "dips_dressings",
+      "name": "Hot Sauce (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Tangy house fermented chilli hot sauce side dip.",
+      "prep_and_kitchen_notes": "Vegan and dairy-free; contains chilli heat.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-007",
+      "chunk_key": "dips_dressings",
+      "name": "Mint Feta Dip (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Whipped fresh mint and Greek-style feta cheese dipping sauce.",
+      "prep_and_kitchen_notes": "CONTAINS DAIRY (feta cheese / yogurt base).",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-008",
+      "chunk_key": "dips_dressings",
+      "name": "Chilli Garlic Oil (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Extra-virgin olive oil infused with toasted garlic and red chilli flakes.",
+      "prep_and_kitchen_notes": "Vegan, dairy-free, nut-free, gluten-free. Mild-medium chilli heat.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DIP-009",
+      "chunk_key": "dips_dressings",
+      "name": "Smoked Oil (Side Dip)",
+      "category": "Dips & Dressings",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "House wood-smoked olive oil drizzle for crusts and salads.",
+      "prep_and_kitchen_notes": "Vegan, dairy-free, nut-free, gluten-free.",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_04_10760558112_563a3285.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SAL-001",
+      "chunk_key": "salads",
+      "name": "Smoked Beetroot Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Spinach, Arugula, Lemon Dill Dressing, Smoked Beetroot, Red Onion, Goat Cheese, Walnut, Truffle Oil.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, nuts. Confirm severe allergies with staff.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": "Burrata",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_11_smoked_beetroot_orange_salad.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SAL-002",
+      "chunk_key": "salads",
+      "name": "Smoked Vinaigrette Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Lollo Rosso, Romaine, Smoked Vinaigrette, Confit Cherry Tomato, Bell Pepper, Red Onion, Feta, Walnut, Green Olive, Parmesan.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, nuts. Confirm severe allergies with staff.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_11_smoked_beetroot_orange_salad.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SAL-003",
+      "chunk_key": "salads",
+      "name": "Panzanella",
+      "category": "Salads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Burrata, Arugula, Smoked Vinaigrette, Toasted Sourdough, Roasted Apple, Red Onion, Basil, Almond.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, gluten, nuts. Confirm severe allergies with staff.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_11_smoked_beetroot_orange_salad.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SAL-004",
+      "chunk_key": "salads",
+      "name": "Burrata & Fig Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Burrata, Fig, Arugula, Smoked Vinaigrette, Fig Jam, Red Paprika, Balsamic Glaze, Walnut, Basil, Chilli Oil, Sea Salt.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: chilli, dairy, nuts. Confirm severe allergies with staff.",
+      "price_inr": 395,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": "Prosciutto",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_11_smoked_beetroot_orange_salad.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SAL-005",
+      "chunk_key": "salads",
+      "name": "Caesar Salad (Classic)",
+      "category": "Salads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Romaine, Classic Caesar Dressing, Sun-dried Tomato, Black Olive, Parmesan, Croutons.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, egg. Confirm severe allergies with staff.",
+      "price_inr": 295,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": "Bacon",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_11_smoked_beetroot_orange_salad.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SAL-006",
+      "chunk_key": "salads",
+      "name": "Caesar Salad With Chicken & Onion",
+      "category": "Salads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Romaine, Classic Caesar Dressing, Roasted Chicken, Red Onion, Parmesan, Croutons.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, egg. Confirm severe allergies with staff.",
+      "price_inr": 360,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_11_smoked_beetroot_orange_salad.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SAL-007",
+      "chunk_key": "salads",
+      "name": "Smoked Salmon Salad",
+      "category": "Salads",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Romaine, Arugula, Avocado, Lemon Dill Dressing, Smoked Salmon, Confit Cherry Tomato, Red Onion, Red Paprika, Ricotta, Almond, Caperberries.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: chilli, dairy, nuts. Confirm severe allergies with staff.",
+      "price_inr": 490,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_11_smoked_beetroot_orange_salad.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-001",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Margherita",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Basil, Parmesan, Fresh Mozzarella, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 365,
+      "prices": {
+        "mini": 225,
+        "medium": 365,
+        "large": 555
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "signature",
+        "first-visit",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-margherita.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-002",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Margherita 2.0",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Fresh Mozzarella, Provolone, Parmesan, Bocconcini, Basil, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-margherita-2-0.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-003",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Marinara",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Black Olive, Garlic, Arugula, Parmesan, Sea Salt, Olive Oil (No Mozzarella Pizza)",
+      "prep_and_kitchen_notes": "CONTAINS PARMESAN (dairy) despite having no mozzarella! Also contains wheat gluten (72-hr sourdough crust). Baked in a shared wood-fired deck oven. Guests avoiding dairy can request omission of Parmesan — kitchen confirmation required before ordering.",
+      "price_inr": 280,
+      "prices": {
+        "mini": 175,
+        "medium": 280,
+        "large": 425
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "no-mozzarella",
+        "wood-fired",
+        "sourdough",
+        "contains-parmesan",
+        "kitchen-check-for-dairy-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-marinara.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-004",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "The Anna",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Red Onion, Red Pepper, Garlic, Jalapeño, Sun-Dried Tomato, Feta, Olive Oil",
+      "prep_and_kitchen_notes": "Contains mozzarella and feta (dairy), wheat gluten (72-hr sourdough crust), and spicy jalapeño. Baked in a shared deck oven. Cannot be made strictly dairy-free without substituting vegan cashew cheese (tree-nut allergen).",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "chilli"
+      ],
+      "tags": [
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough",
+        "house-favorite",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-the-anna.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-005",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Quattro Formaggi",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Provolone, Blue Cheese, Parmesan",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 435,
+      "prices": {
+        "mini": 270,
+        "medium": 435,
+        "large": 655
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "cheese-lovers",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-quattro-formaggi.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-006",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Smokey Marzano",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Sun-Dried Tomato, Garlic, Feta, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough",
+        "new-launch"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-smokey-marzano.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": true
+    },
+    {
+      "item_code": "PIZ-007",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Red-Cotta",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Spinach, Red Pepper, Garlic, Feta, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-red-cotta.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-008",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Hawaiian",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Smoked Pineapple, Red Onion, Jalapeño, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": "Bacon",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-hawaiian.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-009",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Farm House",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Basil, Mozzarella, Red Onion, Tomato, Red Pepper, Jalapeño, Black Olive, Sautéed Mushroom, Garlic, Parmesan, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "spicy",
+        "popular",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-farm-house.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-010",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Shrooms (Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Sautéed Mushroom, Arugula, Goat Cheese, Truffle Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 450,
+      "prices": {
+        "mini": 280,
+        "medium": 450,
+        "large": 680
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "dine-in-exclusive",
+        "signature",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-shrooms-veg.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-011",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Massive Vibe",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Spinach, Black Olive, Sun-Dried Tomato, Sautéed Mushroom, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 440,
+      "prices": {
+        "mini": 275,
+        "medium": 440,
+        "large": 665
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-massive-vibe.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-012",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Diavola (Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Basil, Mozzarella, Grilled Baby Eggplant, Sun-Dried Tomato, Bird's Eye Chilli, Green Chilli, Garlic, Feta, Olive Oil",
+      "prep_and_kitchen_notes": "Vegetarian (contains grilled baby eggplant — NO egg!). Contains mozzarella and feta (dairy), wheat gluten (sourdough crust), and bird's eye + green chilli. Shared deck oven.",
+      "price_inr": 465,
+      "prices": {
+        "mini": 285,
+        "medium": 465,
+        "large": 700
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "chilli"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-diavola-veg.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-013",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Stracciatello",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Confit Cherry Tomato, Pesto, Stracciatella",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "dine-in-exclusive",
+        "wood-fired",
+        "sourdough",
+        "new-launch"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-stracciatello.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": true
+    },
+    {
+      "item_code": "PIZ-014",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Paneer In A Mood",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Basil, Mozzarella, Rosemary Lemon Paneer, Blue Cheese, Red Onion, House-Fermented Banana Pepper, Garlic, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-paneer-in-a-mood.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-015",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Popeye's Paneer",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Spinach, Rosemary Lemon Paneer, Garlic Flakes, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": "Burrata",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-popeyes-paneer.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-016",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Cabo",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Vegetarian",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Corn, Red Paprika, Red Onion, Garlic Flakes, Chimichuri, Sour Cream, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-cabo.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-017",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Bird In Hand",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Roasted Chicken, Red Onion, Bird's Eye Chilli, Blue Cheese Cream, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-bird-in-hand.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-018",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Popeye & Olive Oyl",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Roasted Chicken, Spinach, Red Onion, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-popeye-and-olive-oyl.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-019",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Smoked Chicken & Mushroom",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Basil, Mozzarella, Smoked Chicken Ham, Button Mushroom, Caramelised Onion, Bird's Eye Chilli, Garlic, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 460,
+      "prices": {
+        "mini": 285,
+        "medium": 460,
+        "large": 695
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-smoked-chicken-mushroom.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-020",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "BBQ Chicken",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, BBQ Chicken, Red Onion, Jalapeño, Garlic, Parmesan, Sour Cream, Parsley, Olive Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "spicy",
+        "mini-eligible",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-bbq-chicken.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-021",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Ultra Marine",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Chicken & Seafood",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Prawns, Squid, Confit Cherry Tomato, Garlic, Basil, Parsley, Chilli Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 480,
+      "prices": {
+        "mini": 300,
+        "medium": 480,
+        "large": 720
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "seafood",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-ultra-marine.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-022",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Pepperoni",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Pepperoni",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 535,
+      "prices": {
+        "mini": 330,
+        "medium": 535,
+        "large": 810
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": "Hot Honey",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-pepperoni.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-023",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Streaking Pigs",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Crispy Bacon, Caramelised Onion",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 535,
+      "prices": {
+        "mini": 330,
+        "medium": 535,
+        "large": 810
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-streaking-pigs.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-024",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Oink! Oink!",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Bacon, Pepperoni, Italian Sausage, Smoked Ham, Parsley",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 595,
+      "prices": {
+        "mini": 370,
+        "medium": 595,
+        "large": 895
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-oink-oink.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-025",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "OG",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Bacon, Pepperoni",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 575,
+      "prices": {
+        "mini": 355,
+        "medium": 575,
+        "large": 870
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-og.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-026",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Diavola (Non-Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Basil, Mozzarella, Pepperoni, Jalapeño, Red Onion, Bird's Eye Chilli, Garlic",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 575,
+      "prices": {
+        "mini": 355,
+        "medium": 575,
+        "large": 870
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-diavola-nv.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-027",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Shrooms (Non-Veg)",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, Sautéed Mushroom, Arugula, Prosciutto Di Parma, Goat Cheese, Truffle Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 575,
+      "prices": {
+        "mini": 355,
+        "medium": 575,
+        "large": 870
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "dine-in-exclusive",
+        "signature",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-shrooms-nv.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "PIZ-028",
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "name": "Chimi Toro",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "subcategory": "Pork & Beef",
+      "menu_section": "dine_in",
+      "full_description": "San Marzano Tomato, Mozzarella, In-House Smoked Beef, Red Onion, Confit Cherry Tomato, Chimichurri, Chilli Garlic Oil",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 480,
+      "prices": {
+        "mini": 300,
+        "medium": 480,
+        "large": 720
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "beef",
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lactose-free-available",
+        "spicy",
+        "wood-fired",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/pizza-chimi-toro.jpg",
+      "category_image_url": "/assets/brikoven/gallery/brunch_05_margherita.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CAL-001",
+      "chunk_key": "calzones",
+      "name": "The Classic Calzone",
+      "category": "Calzones",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Sourdough Stuffed With Ricotta, Fresh Mozzarella, Oregano. Topped With San Marzano Tomato, Mozzarella, Parmesan, Basil, Olive Oil. Served With Marinara And Mint Feta Dip.",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 700,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "oven-baked",
+        "folded-pizza"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/calzone-classic.jpg",
+      "category_image_url": "/assets/brikoven/dishes/calzone-classic.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CAL-002",
+      "chunk_key": "calzones",
+      "name": "The Wingman Calzone",
+      "category": "Calzones",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Sourdough Stuffed With Ricotta, Fresh Mozzarella, Smoked Chicken Ham, Hot Sauce, Garlic, Red Onion. Topped With San Marzano Tomato, Mozzarella, Parmesan, Red Paprika, Olive Oil, Parsley. Served With Ranch And Marinara.",
+      "prep_and_kitchen_notes": "72-hr fermented wheat sourdough baked in a shared wood-fired deck oven.",
+      "price_inr": 875,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "oven-baked",
+        "spicy",
+        "folded-pizza"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/calzone-wingman.jpg",
+      "category_image_url": "/assets/brikoven/dishes/calzone-classic.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-001",
+      "chunk_key": "vegan_salads",
+      "name": "Vegan Smoked Beetroot Salad",
+      "category": "Vegan Salads",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "Spinach, Arugula, Lemon Dill Dressing, Smoked Beetroot, Red Onion, Vegan Feta, Walnut, Truffle Oil.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: nuts. Confirm severe allergies with staff.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_12_tuscan_salad.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-002",
+      "chunk_key": "vegan_salads",
+      "name": "Vegan Smoked Vinaigrette Salad",
+      "category": "Vegan Salads",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "Lollo Rosso, Romaine, Smoked Vinaigrette, Confit Cherry Tomato, Bell Pepper, Red Onion, Vegan Feta, Walnut, Green Olive.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: nuts. Confirm severe allergies with staff.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_12_tuscan_salad.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-003",
+      "chunk_key": "vegan_garlic_breads",
+      "name": "Vegan Garlic Bread",
+      "category": "Vegan Garlic Breads",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "Sourdough, Garlic, Smoked Olive Oil, Garlic Flakes, Oregano.",
+      "prep_and_kitchen_notes": "Olive-oil herb brush with plant-based toppings; shared deck oven and bakery prep.",
+      "price_inr": 190,
+      "prices": null,
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_02_563a3574.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-004",
+      "chunk_key": "vegan_garlic_breads",
+      "name": "Vegan Garlic Bread With Cheese",
+      "category": "Vegan Garlic Breads",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "Sourdough, Garlic, Vegan Mozzarella (cashew-based), Smoked Olive Oil, Garlic Flakes, Oregano.",
+      "prep_and_kitchen_notes": "Olive-oil herb brush with plant-based toppings; shared deck oven and bakery prep.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_02_563a3574.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-005",
+      "chunk_key": "vegan_garlic_breads",
+      "name": "Vegan Roasted Pepper, Basil And Feta Garlic Bread",
+      "category": "Vegan Garlic Breads",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "Sourdough, Garlic, Vegan Mozzarella, Roasted Pepper, Smoked Olive Oil, Vegan Feta, Garlic Flakes, Oregano, Basil.",
+      "prep_and_kitchen_notes": "Olive-oil herb brush with plant-based toppings; shared deck oven and bakery prep.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/gallery_02_563a3574.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-006",
+      "chunk_key": "vegan_pizzas",
+      "name": "Vegan Margherita",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "San Marzano Tomato, Basil, Vegan Mozzarella (cashew-based), Olive Oil",
+      "prep_and_kitchen_notes": "Plant-based cashew mozzarella/feta (dairy-free, CONTAINS TREE NUTS). Baked in a shared wood-fired deck oven handling dairy.",
+      "price_inr": 365,
+      "prices": {
+        "mini": 225,
+        "medium": 365,
+        "large": 555
+      },
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired",
+        "new-launch"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/vegan-pizza-margherita.jpg",
+      "category_image_url": "/assets/brikoven/dishes/vegan-pizza-margherita.jpg",
+      "is_new_launch": true
+    },
+    {
+      "item_code": "VGN-007",
+      "chunk_key": "vegan_pizzas",
+      "name": "Vegan Red Cotta",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "San Marzano Tomato, Vegan Mozzarella, Red Pepper, Garlic, Spinach, Vegan Feta, Olive Oil",
+      "prep_and_kitchen_notes": "100% dairy-free & vegan: cashew-based vegan mozzarella and vegan feta. CONTAINS TREE NUTS (cashews). Contains wheat gluten (72-hr sourdough crust). Baked in a shared wood-fired deck oven that handles dairy cheeses.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "nuts",
+        "gluten"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/vegan-pizza-red-cotta.jpg",
+      "category_image_url": "/assets/brikoven/dishes/vegan-pizza-margherita.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-008",
+      "chunk_key": "vegan_pizzas",
+      "name": "Vegan Marinara",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "San Marzano Tomato, Garlic, Black Olive, Arugula, Olive Oil (No Mozzarella Pizza)",
+      "prep_and_kitchen_notes": "Plant-based cashew mozzarella/feta (dairy-free, CONTAINS TREE NUTS). Baked in a shared wood-fired deck oven handling dairy.",
+      "price_inr": 280,
+      "prices": {
+        "mini": 175,
+        "medium": 280,
+        "large": 425
+      },
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/vegan-pizza-marinara.jpg",
+      "category_image_url": "/assets/brikoven/dishes/vegan-pizza-margherita.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-009",
+      "chunk_key": "vegan_pizzas",
+      "name": "Vegan Anna Pizza",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "San Marzano Tomato, Vegan Mozzarella, Red Pepper, Jalapeño, Red Onion, Garlic, Sun-Dried Tomato, Vegan Feta, Olive Oil",
+      "prep_and_kitchen_notes": "Plant-based cashew mozzarella/feta (dairy-free, CONTAINS TREE NUTS). Baked in a shared wood-fired deck oven handling dairy.",
+      "price_inr": 465,
+      "prices": {
+        "mini": 290,
+        "medium": 465,
+        "large": 695
+      },
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "chilli",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/vegan-pizza-anna.jpg",
+      "category_image_url": "/assets/brikoven/dishes/vegan-pizza-margherita.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-010",
+      "chunk_key": "vegan_pizzas",
+      "name": "Vegan Massive Vibe",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "San Marzano Tomato, Vegan Mozzarella, Spinach, Sun-Dried Tomato, Black Olive, Sautéed Mushroom, Olive Oil",
+      "prep_and_kitchen_notes": "Plant-based cashew mozzarella/feta (dairy-free, CONTAINS TREE NUTS). Baked in a shared wood-fired deck oven handling dairy.",
+      "price_inr": 440,
+      "prices": {
+        "mini": 275,
+        "medium": 440,
+        "large": 665
+      },
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/vegan-pizza-massive-vibe.jpg",
+      "category_image_url": "/assets/brikoven/dishes/vegan-pizza-margherita.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "VGN-011",
+      "chunk_key": "vegan_pizzas",
+      "name": "Vegan Briks Farmhouse",
+      "category": "Vegan Pizzas",
+      "subcategory": null,
+      "menu_section": "vegan",
+      "full_description": "San Marzano Tomato, Basil, Vegan Mozzarella, Red Onion, Tomato, Garlic, Jalapeño, Black Olive, Red Pepper, Sautéed Mushroom, Olive Oil",
+      "prep_and_kitchen_notes": "Plant-based cashew mozzarella/feta (dairy-free, CONTAINS TREE NUTS). Baked in a shared wood-fired deck oven handling dairy.",
+      "price_inr": 420,
+      "prices": {
+        "mini": 260,
+        "medium": 420,
+        "large": 635
+      },
+      "dietary": "vegan",
+      "metadata_allergens": [
+        "chilli",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegan",
+        "lactose-free",
+        "wood-fired"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/vegan-pizza-briks-farmhouse.jpg",
+      "category_image_url": "/assets/brikoven/dishes/vegan-pizza-margherita.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-001",
+      "chunk_key": "signature_hot_chocolates",
+      "name": "Belgian Hot Chocolate",
+      "category": "Signature Hot Chocolates",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Made with 54.5% Belgian Dark Chocolate (Callebaut Couverture).",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "signature",
+        "hot"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-belgian-hot-chocolate.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-belgian-hot-chocolate.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-002",
+      "chunk_key": "signature_hot_chocolates",
+      "name": "Nutella Hot Chocolate",
+      "category": "Signature Hot Chocolates",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Made with 54.5% Belgian Dark Chocolate and Nutella.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 390,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "tags": [
+        "signature",
+        "hot"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-nutella-hot-chocolate.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-belgian-hot-chocolate.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-001",
+      "chunk_key": "coffees",
+      "name": "Espresso",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, gluten. Confirm severe allergies with staff.",
+      "price_inr": 170,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-espresso.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-002",
+      "chunk_key": "coffees",
+      "name": "Café Latte",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Prepared with cow's milk by default; confirm plant-milk alternative with barista.",
+      "price_inr": 230,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-003",
+      "chunk_key": "coffees",
+      "name": "Long Black",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, gluten. Confirm severe allergies with staff.",
+      "price_inr": 210,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-long-black.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-004",
+      "chunk_key": "coffees",
+      "name": "Cappuccino",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Prepared with cow's milk by default; confirm plant-milk alternative with barista.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-cappuccino.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-005",
+      "chunk_key": "coffees",
+      "name": "Mochaccino",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Prepared with cow's milk by default; confirm plant-milk alternative with barista.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-mochaccino.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-006",
+      "chunk_key": "coffees",
+      "name": "Macchiato",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Prepared with cow's milk by default; confirm plant-milk alternative with barista.",
+      "price_inr": 170,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-macchiato.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-007",
+      "chunk_key": "coffees",
+      "name": "Cortado",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Prepared with cow's milk by default; confirm plant-milk alternative with barista.",
+      "price_inr": 200,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-cortado.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-008",
+      "chunk_key": "coffees",
+      "name": "Affogato",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, egg, gluten. Confirm severe allergies with staff.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-affogato.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-009",
+      "chunk_key": "coffees",
+      "name": "Iced Latte",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Prepared with cow's milk by default; confirm plant-milk alternative with barista.",
+      "price_inr": 230,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-iced-latte.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "COF-010",
+      "chunk_key": "coffees",
+      "name": "Iced Cappuccino",
+      "category": "Coffees",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "prep_and_kitchen_notes": "Prepared with cow's milk by default; confirm plant-milk alternative with barista.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "coffee"
+      ],
+      "recommended_add_on": "Oat Milk (Rs 60)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/coffee-iced-cappuccino.jpg",
+      "category_image_url": "/assets/brikoven/dishes/coffee-cafe-latte.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-003",
+      "chunk_key": "cold_brews_matcha",
+      "name": "Classic Cold Brew",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "16-Hour Cold-Steeped. Tasting Notes: Dry Fruit, Shiraz, Caramel. Roast: Medium Dark.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 240,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-classic-cold-brew.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-classic-cold-brew.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-004",
+      "chunk_key": "cold_brews_matcha",
+      "name": "Iced Matcha Latte",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Ceremonial iced matcha latte whisked with chilled cow's milk and natural honey.",
+      "prep_and_kitchen_notes": "CONTAINS DAIRY (milk) and honey (not vegan). Ask staff for plant-milk swap if needed.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-iced-matcha-latte.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-classic-cold-brew.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-005",
+      "chunk_key": "cold_brews_matcha",
+      "name": "Cold Brew Latte",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "16-Hour Cold-Steeped Arabica Coffee, Milk.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy. Confirm severe allergies with staff.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-cold-brew-latte.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-classic-cold-brew.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-006",
+      "chunk_key": "cold_brews_matcha",
+      "name": "Vietnamese Iced Coffee",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Cold Brew, Condensed Milk, Rosemary.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy. Confirm severe allergies with staff.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-vietnamese-iced-coffee.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-classic-cold-brew.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-007",
+      "chunk_key": "cold_brews_matcha",
+      "name": "Ginger Cheong Cold Brew",
+      "category": "Cold Brews & Matcha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "In-House Fermented Lime & Ginger Cheong, Cold Brew, Orange Juice.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-ginger-cheong-cold-brew.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-classic-cold-brew.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-008",
+      "chunk_key": "craft_beverages",
+      "name": "Craft Lemonade",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Lemon Syrup, Lime Juice, Soda, Basil.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-craft-lemonade.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-craft-lemonade.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-009",
+      "chunk_key": "craft_beverages",
+      "name": "Raspberry Lemonade",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Raspberry Coulis, Lemon Syrup, Lime Juice, Soda, Nata De Coco, Basil.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-raspberry-lemonade.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-craft-lemonade.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-010",
+      "chunk_key": "craft_beverages",
+      "name": "Orange Soda",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Orange Syrup, Lime Juice, Soda, Basil.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-orange-soda.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-craft-lemonade.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-011",
+      "chunk_key": "craft_beverages",
+      "name": "Dirty Cola",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Blueberry Coulis, Coke, Lime Salt.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-craft-lemonade.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BEV-012",
+      "chunk_key": "craft_beverages",
+      "name": "Iced Tea",
+      "category": "Craft Beverages",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Cold Brew Darjeeling Black, Lemon Syrup, Lime Juice, Rosemary.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "craft-beverage",
+        "cold-beverage"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/bev-iced-tea.jpg",
+      "category_image_url": "/assets/brikoven/dishes/bev-craft-lemonade.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SHK-001",
+      "chunk_key": "shakes",
+      "name": "Cold Coffee Shake",
+      "category": "Shakes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Cold Brew Coffee, Ice Cream, Dark Chocolate, Chocolate Sauce, Whipped Cream.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/home_04_ram.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SHK-002",
+      "chunk_key": "shakes",
+      "name": "Million Dollar Shake",
+      "category": "Shakes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Strawberry, Nutella, Ferrero Rocher, Ice Cream, Chocolate Sauce, Whipped Cream, Dark Chocolate.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/home_04_ram.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SHK-003",
+      "chunk_key": "shakes",
+      "name": "Oreo-Licious",
+      "category": "Shakes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Vanilla Oreo, Chocolate Oreo, Ice Cream, Chocolate Sauce, Whipped Cream.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 310,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/home_04_ram.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SHK-004",
+      "chunk_key": "shakes",
+      "name": "High On Caramel",
+      "category": "Shakes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Dulce De Leche, Peanut Butter, Ice Cream, Caramel Sauce, Whipped Cream, Wafer.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/home_04_ram.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SHK-005",
+      "chunk_key": "shakes",
+      "name": "Nutty But Nice",
+      "category": "Shakes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Peanut Butter, Vanilla Oreo, Chocolate Oreo, Ice Cream, Chocolate Sauce, Whipped Cream, Wafer.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/home_04_ram.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SHK-006",
+      "chunk_key": "shakes",
+      "name": "The Big Bang Shake",
+      "category": "Shakes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Chocolate Brownie, Chocolate Fudge, Nutella, Ice Cream, Chocolate Sauce, Whipped Cream, Dark Chocolate.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/home_04_ram.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SHK-007",
+      "chunk_key": "shakes",
+      "name": "Cookie Monster",
+      "category": "Shakes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Chocochip Cookie, Ice Cream, Chocolate Sauce, Whipped Cream, Cookie Crumbs.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "shake",
+        "signature"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/home_04_ram.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CLD-001",
+      "chunk_key": "cold_drinks_kombucha",
+      "name": "Water 1L",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Packaged drinking water 1L.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 95,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CLD-002",
+      "chunk_key": "cold_drinks_kombucha",
+      "name": "Ginger Ale",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Chilled ginger ale.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 160,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CLD-003",
+      "chunk_key": "cold_drinks_kombucha",
+      "name": "Soft Drinks",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Coke, Sprite, Diet Coke, Thums Up.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 120,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CLD-004",
+      "chunk_key": "cold_drinks_kombucha",
+      "name": "Yuzu Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Chilled craft kombucha.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CLD-005",
+      "chunk_key": "cold_drinks_kombucha",
+      "name": "Cola Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Chilled craft kombucha.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CLD-006",
+      "chunk_key": "cold_drinks_kombucha",
+      "name": "Peach Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Chilled craft kombucha.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "CLD-007",
+      "chunk_key": "cold_drinks_kombucha",
+      "name": "Blueberry Lemonade Kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Chilled craft kombucha.",
+      "prep_and_kitchen_notes": "Prepared in a shared kitchen; confirm severe allergies with outlet staff.",
+      "price_inr": 260,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [],
+      "tags": [
+        "kombucha"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/bev-dirty-cola.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DES-001",
+      "chunk_key": "desserts",
+      "name": "Dark Chocolate Mousse",
+      "category": "Desserts",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "55% Dark Chocolate, Coconut Milk, Sea Salt.",
+      "prep_and_kitchen_notes": "Prepared in a shared pastry station handling dairy, eggs, nuts, and wheat gluten.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "vegan",
+      "metadata_allergens": [],
+      "tags": [
+        "vegan",
+        "lactose-free"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/dessert-dark-chocolate-mousse.jpg",
+      "category_image_url": "/assets/brikoven/dishes/dessert-classic-tiramisu.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DES-002",
+      "chunk_key": "desserts",
+      "name": "Classic Cheesecake",
+      "category": "Desserts",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Buttery Biscuit Crust, Cream Cheese, Whipped Cream, Strawberry Compote.",
+      "prep_and_kitchen_notes": "Contains cream cheese (dairy), wheat crust (gluten), and may include egg/gelatin.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/dessert-classic-cheesecake.jpg",
+      "category_image_url": "/assets/brikoven/dishes/dessert-classic-tiramisu.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DES-003",
+      "chunk_key": "desserts",
+      "name": "Brik Oven Banoffee Pie",
+      "category": "Desserts",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Buttery Biscuit Crust, Sliced Bananas, Dulce De Leche, Whipped Cream, Dark Chocolate.",
+      "prep_and_kitchen_notes": "Prepared in a shared pastry station handling dairy, eggs, nuts, and wheat gluten.",
+      "price_inr": 400,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/dessert-banoffee-pie.jpg",
+      "category_image_url": "/assets/brikoven/dishes/dessert-classic-tiramisu.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DES-004",
+      "chunk_key": "desserts",
+      "name": "Lemon Ricotta Cake",
+      "category": "Desserts",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Buttery Biscuit Crust, Ricotta, Lemon, Whipped Cream. Served With Lemon Curd.",
+      "prep_and_kitchen_notes": "Prepared in a shared pastry station handling dairy, eggs, nuts, and wheat gluten.",
+      "price_inr": 280,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/dessert-lemon-ricotta-cake.jpg",
+      "category_image_url": "/assets/brikoven/dishes/dessert-classic-tiramisu.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "DES-005",
+      "chunk_key": "desserts",
+      "name": "Classic Tiramisu",
+      "category": "Desserts",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Coffee, Lady Finger Biscuit, Kahlua Liqueur, Mascarpone Cheese, Cocoa Dust.",
+      "prep_and_kitchen_notes": "Contains mascarpone cheese (dairy), raw/pasteurized egg, espresso, and wheat ladyfingers (gluten).",
+      "price_inr": 420,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "signature",
+        "first-visit",
+        "contains-alcohol",
+        "new-launch"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/dessert-classic-tiramisu.jpg",
+      "category_image_url": "/assets/brikoven/dishes/dessert-classic-tiramisu.jpg",
+      "is_new_launch": true
+    },
+    {
+      "item_code": "DES-006",
+      "chunk_key": "desserts",
+      "name": "Brownie",
+      "category": "Desserts",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Dark Chocolate, Walnuts, Sea Salt.",
+      "prep_and_kitchen_notes": "Prepared in a shared pastry station handling dairy, eggs, nuts, and wheat gluten.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "egg",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": "Ice Cream (Rs 50)",
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/dessert-brownie.jpg",
+      "category_image_url": "/assets/brikoven/dishes/dessert-classic-tiramisu.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SUN-001",
+      "chunk_key": "sundaes",
+      "name": "Caramello Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Vanilla Ice Cream, Biscuit Crumbs, Dulce De Leche, Banana, Caramel Sauce, Chocolate Wafer.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/dessert-brownie.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SUN-002",
+      "chunk_key": "sundaes",
+      "name": "BBC - Biscuit, Berry & Cheese Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Vanilla Ice Cream, Biscuit Crumbs, Cream Cheese, Berry Compote, Lotus Biscoff, Mint.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 370,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/dessert-brownie.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SUN-003",
+      "chunk_key": "sundaes",
+      "name": "Café Kahlua Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Vanilla Ice Cream, Mascarpone, Coffee, Kahlua Liqueur, Lady Finger Biscuit, Cocoa Dust.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 300,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "contains-alcohol"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/dessert-brownie.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "SUN-004",
+      "chunk_key": "sundaes",
+      "name": "Brownie Sundae",
+      "category": "Sundaes",
+      "subcategory": null,
+      "menu_section": "dine_in",
+      "full_description": "Vanilla Ice Cream, Fudgy Walnut Brownie, Chocolate Sauce, Roasted Almond.",
+      "prep_and_kitchen_notes": "Dairy-based beverage/dessert made with cow's milk and/or cream.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/dessert-brownie.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "FOC-001",
+      "chunk_key": "focaccia_sandwiches",
+      "name": "Halloumi & Fig Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "menu_section": "focaccia_lunch",
+      "full_description": "Olive Oil, Fig Preserve, Rucola, Smoked Vinaigrette, Halloumi, Balsamic Roasted Fig, Pomegranate Molasses, Pistachio.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: gluten, nuts. Confirm severe allergies with staff.",
+      "price_inr": 445,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Prosciutto",
+      "nutrition": {
+        "energy_kcal": 837,
+        "protein_g": 29,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/focaccia-halloumi-and-fig.jpg",
+      "category_image_url": "/assets/brikoven/dishes/focaccia-halloumi-and-fig.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "FOC-002",
+      "chunk_key": "focaccia_sandwiches",
+      "name": "Paneer & Marinara Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "menu_section": "focaccia_lunch",
+      "full_description": "Olive Oil, Rucola, Smoked Vinaigrette, Rosemary Lemon Paneer, Marinara, Buffalo Stracciatella, Basil.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, gluten. Confirm severe allergies with staff.",
+      "price_inr": 445,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Rosemary Lemon Paneer",
+      "nutrition": {
+        "energy_kcal": 832,
+        "protein_g": 24,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/focaccia-paneer-and-marinara.jpg",
+      "category_image_url": "/assets/brikoven/dishes/focaccia-halloumi-and-fig.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "FOC-003",
+      "chunk_key": "focaccia_sandwiches",
+      "name": "Smoked Chicken & Roasted Pepper Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "menu_section": "focaccia_lunch",
+      "full_description": "Olive Oil, Caramelised Onion Cream Cheese, Roasted Bell Peppers, Rucola, Smoked Vinaigrette, Smoked Chicken Ham, Buffalo Stracciatella, Balsamic Reduction.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, gluten. Confirm severe allergies with staff.",
+      "price_inr": 545,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Bacon",
+      "nutrition": {
+        "energy_kcal": 953,
+        "protein_g": 36,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/focaccia-smoked-chicken-roasted-pepper.jpg",
+      "category_image_url": "/assets/brikoven/dishes/focaccia-halloumi-and-fig.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "FOC-004",
+      "chunk_key": "focaccia_sandwiches",
+      "name": "Chicken Parmigiana Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "menu_section": "focaccia_lunch",
+      "full_description": "Olive Oil, Parmesan Cream, Fried Chicken, Marinara, Buffalo Stracciatella, Basil.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, egg, gluten. Confirm severe allergies with staff.",
+      "price_inr": 545,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Fried Chicken",
+      "nutrition": {
+        "energy_kcal": 1079,
+        "protein_g": 47,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/focaccia-chicken-parmigiana.jpg",
+      "category_image_url": "/assets/brikoven/dishes/focaccia-halloumi-and-fig.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "FOC-005",
+      "chunk_key": "focaccia_sandwiches",
+      "name": "Sausage & Mustard Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "menu_section": "focaccia_lunch",
+      "full_description": "Olive Oil, Parmesan Cream, Smoked Salsiccia, Pickled Onion, Balsamic Reduction, Wholegrain Mustard, Parsley.",
+      "prep_and_kitchen_notes": "Kitchen metadata notes: dairy, gluten, pork. Confirm severe allergies with staff.",
+      "price_inr": 645,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Smoked Salsiccia",
+      "nutrition": {
+        "energy_kcal": 1192,
+        "protein_g": 36,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/focaccia-sausage-and-mustard.jpg",
+      "category_image_url": "/assets/brikoven/dishes/focaccia-halloumi-and-fig.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "FOC-006",
+      "chunk_key": "focaccia_sandwiches",
+      "name": "Mortadella Focaccia",
+      "category": "Focaccia Sandwiches",
+      "subcategory": null,
+      "menu_section": "focaccia_lunch",
+      "full_description": "Olive Oil, Pesto Genovese, Parmesan, Mortadella, Buffalo Stracciatella, Wild Honey, Pistachio.",
+      "prep_and_kitchen_notes": "Contains honey (not suitable for strict vegans).",
+      "price_inr": 645,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "nuts",
+        "pork"
+      ],
+      "tags": [
+        "lunch-12-to-4",
+        "focaccia"
+      ],
+      "recommended_add_on": "Mortadella",
+      "nutrition": {
+        "energy_kcal": 946,
+        "protein_g": 31,
+        "note": "Approximate values per sandwich"
+      },
+      "outlets_scope": "all",
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/focaccia-mortadella.jpg",
+      "category_image_url": "/assets/brikoven/dishes/focaccia-halloumi-and-fig.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-001",
+      "chunk_key": "breakfast_toasties",
+      "name": "Bread & Butter Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Thick-cut house sourdough toastie griddled with nutty browned butter.",
+      "prep_and_kitchen_notes": "CONTAINS DAIRY (brown butter) and wheat gluten (sourdough).",
+      "price_inr": 80,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-bread-and-butter.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-002",
+      "chunk_key": "breakfast_toasties",
+      "name": "Burrata Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Burrata, Arugula, Smoked Vinaigrette, Confit Cherry Tomato, Smoked Olive Oil, Black Pepper.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-003",
+      "chunk_key": "breakfast_toasties",
+      "name": "Avocado Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Ricotta, Avocado, Lemon Dill Dressing, Honey, Dill, Olive Oil.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough. Contains honey (not suitable for strict vegans).",
+      "price_inr": 295,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": "Soft Egg",
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-avocado.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-004",
+      "chunk_key": "breakfast_toasties",
+      "name": "Wild Mushroom Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Parmesan Cream, Wild Mushroom, Bocconcini, Truffle Oil, Mesclun, Sea Salt.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-wild-mushroom.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-005",
+      "chunk_key": "breakfast_toasties",
+      "name": "Danish Blue Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Fig Jam, Blue Cheese, Roasted Fig, Walnut, Balsamic Glaze, Chives, Truffle Oil.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 320,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": "Prosciutto",
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-danish-blue.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-006",
+      "chunk_key": "breakfast_toasties",
+      "name": "Wild Mushroom Toastie Soft Egg",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Parmesan Cream, Wild Mushroom, Soft Boiled Eggs, Truffle Oil, Mesclun, Sea Salt.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 340,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-wild-mushroom-soft-egg.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-007",
+      "chunk_key": "breakfast_toasties",
+      "name": "Turkish Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Lemon Yogurt, Soft Boiled Eggs, Chilli Oil, Dill, Basil, Black Pepper.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 250,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-turkish.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-008",
+      "chunk_key": "breakfast_toasties",
+      "name": "Smoked Beef Toastie",
+      "category": "Breakfast - Toasties",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Cream Cheese, Wholegrain Mustard, Pickled Onion, Smoked Beef.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 380,
+      "prices": null,
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "beef",
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": "/assets/brikoven/dishes/toastie-smoked-beef.jpg",
+      "category_image_url": "/assets/brikoven/dishes/toastie-burrata.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-009",
+      "chunk_key": "breakfast_sourdough_sandwiches",
+      "name": "Caprese Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Fresh Mozzarella, Marinated Tomato, Pesto.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 310,
+      "prices": {
+        "half": 205,
+        "full": 310
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_10_reuben_sandwich.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-010",
+      "chunk_key": "breakfast_sourdough_sandwiches",
+      "name": "Pepper Paneer Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Rosemary-Lemon Paneer, Roasted Pepper, Sun-Dried Tomato, Pickled Onion, Pesto, Parmesan, Cream Cheese.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 495,
+      "prices": {
+        "half": 330,
+        "full": 495
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_10_reuben_sandwich.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-011",
+      "chunk_key": "breakfast_sourdough_sandwiches",
+      "name": "Fried Eggs, Bacon & Caramelised Onion Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Fried Eggs, Bacon, Caramelised Onion, Chimichurri, Provolone, Herb Aioli.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 495,
+      "prices": {
+        "half": 330,
+        "full": 495
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_10_reuben_sandwich.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-012",
+      "chunk_key": "breakfast_sourdough_sandwiches",
+      "name": "Chicken Club Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Smoked Chicken Ham, Romaine, Marinated Tomato, Red Onion, Fried Eggs, Provolone, Parmesan, Cream Cheese.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 470,
+      "prices": {
+        "half": 310,
+        "full": 470
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": "Hot Sauce",
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_10_reuben_sandwich.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-013",
+      "chunk_key": "breakfast_sourdough_sandwiches",
+      "name": "Ham & Cheese Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Smoked Ham, Mozzarella, Provolone, Arugula, Herb Aioli.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 520,
+      "prices": {
+        "half": 345,
+        "full": 520
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_10_reuben_sandwich.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-014",
+      "chunk_key": "breakfast_sourdough_sandwiches",
+      "name": "Steak Sandwich",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sourdough, Smoked Beef, Sautéed Spinach, Grilled Onion, Provolone, Arugula, Chimichurri, Italian Dressing.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 595,
+      "prices": {
+        "half": 395,
+        "full": 595
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "beef",
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_10_reuben_sandwich.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-015",
+      "chunk_key": "breakfast_bagel_bar",
+      "name": "Bagel & Cream Cheese",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Bagel, Cream Cheese. Choose Pretzel or Soft Bagel.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 230,
+      "prices": {
+        "regular": 150,
+        "large": 230
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-016",
+      "chunk_key": "breakfast_bagel_bar",
+      "name": "Roasted Vegetables Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Bagel, Roasted Peppers, Marinated Tomato, Romaine, Confit Cherry Tomato, Red Onion, Arugula, Parmesan Cream, Chives.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 400,
+      "prices": {
+        "regular": 265,
+        "large": 400
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-017",
+      "chunk_key": "breakfast_bagel_bar",
+      "name": "Egg Salad Sandwich (Bagel)",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Bagel, Creamy Egg Salad, Marinated Tomato, Romaine, American Cheese, Herb Aioli.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 425,
+      "prices": {
+        "regular": 280,
+        "large": 425
+      },
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": "Bacon",
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-018",
+      "chunk_key": "breakfast_bagel_bar",
+      "name": "Fried Chicken Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Bagel, Buttermilk & Pickle Juice Brined Chicken, House-Fermented Banana Pepper, Blue Cheese Cream, Hot Sauce.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 565,
+      "prices": {
+        "large": 565
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "chilli",
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-019",
+      "chunk_key": "breakfast_bagel_bar",
+      "name": "Smoked Salmon Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Bagel, Smoked Salmon, Pickled Onion, Cucumber Ribbon, Romaine, Caperberries, Cream Cheese, Lemon Zest, Dill.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 595,
+      "prices": {
+        "regular": 395,
+        "large": 595
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": "Avocado",
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-020",
+      "chunk_key": "breakfast_bagel_bar",
+      "name": "Smoked Ham Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Bagel, Smoked Ham, Roasted Peppers, Marinated Tomato, Arugula, Provolone, Italian Dressing.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 490,
+      "prices": {
+        "regular": 325,
+        "large": 490
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-021",
+      "chunk_key": "breakfast_bagel_bar",
+      "name": "Prosciutto And Cream Cheese Bagel",
+      "category": "Breakfast - Bagel Bar",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Bagel, Prosciutto Di Parma, Arugula, Cream Cheese, Truffle Oil.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 550,
+      "prices": {
+        "regular": 365,
+        "large": 550
+      },
+      "dietary": "non-veg",
+      "metadata_allergens": [
+        "dairy",
+        "gluten",
+        "pork"
+      ],
+      "tags": [
+        "breakfast",
+        "bagel"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/dishes/deli-sesame-bagel.jpg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-022",
+      "chunk_key": "breakfast_beignets",
+      "name": "Lemon Curd Beignet",
+      "category": "Breakfast - Beignets",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sweet, fluffy, buttery confection concealing a heart of lemon curd cream.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 220,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "breakfast",
+        "sweet"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_07_pistachio_cream_praline_maritozzi.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "BF-023",
+      "chunk_key": "breakfast_beignets",
+      "name": "Nutella Beignet",
+      "category": "Breakfast - Beignets",
+      "subcategory": null,
+      "menu_section": "breakfast",
+      "full_description": "Sweet, fluffy, buttery confection concealing a heart of Nutella cream.",
+      "prep_and_kitchen_notes": "Shared morning griddle/toaster handling dairy butter, eggs, and wheat sourdough.",
+      "price_inr": 265,
+      "prices": null,
+      "dietary": "egg",
+      "metadata_allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "breakfast",
+        "sweet"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar",
+        "koramangala",
+        "hsr",
+        "palace-road"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/gallery/brunch_07_pistachio_cream_praline_maritozzi.jpeg",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-001",
+      "chunk_key": "wine_moonshine_meads",
+      "name": "Moonshine Apple Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "menu_section": "wine",
+      "full_description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_01.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-002",
+      "chunk_key": "wine_moonshine_meads",
+      "name": "Moonshine Coffee Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "menu_section": "wine",
+      "full_description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_01.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-003",
+      "chunk_key": "wine_moonshine_meads",
+      "name": "Moonshine Hopped Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "menu_section": "wine",
+      "full_description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_01.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-004",
+      "chunk_key": "wine_moonshine_meads",
+      "name": "Moonshine Traditional Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "menu_section": "wine",
+      "full_description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_01.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-005",
+      "chunk_key": "wine_moonshine_meads",
+      "name": "Moonshine Guava Chilli Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "menu_section": "wine",
+      "full_description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "chilli",
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_01.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-006",
+      "chunk_key": "wine_moonshine_meads",
+      "name": "Moonshine Grilled Pineapple Mead",
+      "category": "Wine - Moonshine Meads",
+      "subcategory": null,
+      "menu_section": "wine",
+      "full_description": "Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 350,
+      "prices": null,
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_01.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-007",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Sangria White",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "Sangria with our house white wine",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "pitcher": 1099
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-008",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Sangria Rose",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "Sangria with our house rose wine",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "pitcher": 1099
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-009",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Sangria Red",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "Sangria with our house red wine",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "pitcher": 1099
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-010",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Viola",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "House white, passion fruit, butterfly pea tea",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-011",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Mela",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "House white, green apple juice, earl grey, orange, rosemary, lime",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-012",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Marina",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "House white, triple sec, spiced blueberry compote, white pear, kafir lime",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-013",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Brulé (Mulled Wine)",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "House red, spice mix, maple syrup, orange, spiced black raisins",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-014",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Rossa",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Red/White/Rose",
+      "menu_section": "wine",
+      "full_description": "House red, rosemary, orange, triple sec, spices",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-015",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Mimosa",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Sparkling",
+      "menu_section": "wine",
+      "full_description": "Sparkling wine, mulled orange, orange juice",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599,
+        "pitcher": 1350
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-016",
+      "chunk_key": "wine_cocktails_sparkling",
+      "name": "Bellini",
+      "category": "Wine - Cocktails & Sparkling",
+      "subcategory": "Sparkling",
+      "menu_section": "wine",
+      "full_description": "Sparkling wine, pear, peach juice",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 599,
+      "prices": {
+        "glass": 599,
+        "pitcher": 1350
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_02.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-017",
+      "chunk_key": "wine_house_wines",
+      "name": "Hardys Chardonnay",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Chardonnay | Adelaide Hills, Australia",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-018",
+      "chunk_key": "wine_house_wines",
+      "name": "El Volquete Verdejo",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Verdejo | Toro, Spain",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-019",
+      "chunk_key": "wine_house_wines",
+      "name": "Sula Riesling",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Riesling | Nashik, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 375,
+      "prices": {
+        "glass": 375,
+        "bottle": 1700
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-020",
+      "chunk_key": "wine_house_wines",
+      "name": "The Daily Dose Sauvignon Blanc",
+      "category": "Wine - House Wines",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Sauvignon Blanc | Nashik, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-021",
+      "chunk_key": "wine_house_wines",
+      "name": "Hardys Shiraz",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Shiraz | Langhorne Creek, Australia",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-022",
+      "chunk_key": "wine_house_wines",
+      "name": "El Volquete Tempranillo",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Tempranillo | Toro, Spain",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-023",
+      "chunk_key": "wine_house_wines",
+      "name": "Sula Shiraz Cabernet",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Shiraz - Cabernet Sauvignon | Nashik, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 375,
+      "prices": {
+        "glass": 375,
+        "bottle": 1700
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-024",
+      "chunk_key": "wine_house_wines",
+      "name": "The Daily Dose Cabernet Sauvignon",
+      "category": "Wine - House Wines",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Cabernet Sauvignon | Solapur, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 450,
+      "prices": {
+        "glass": 450,
+        "bottle": 2100
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-025",
+      "chunk_key": "wine_house_wines",
+      "name": "The Wolftrap Rose",
+      "category": "Wine - House Wines",
+      "subcategory": "Rose",
+      "menu_section": "wine",
+      "full_description": "Shiraz - Grenache - Cinsaut | Franschhoek, South Africa",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 650,
+      "prices": {
+        "glass": 650,
+        "bottle": 3200
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-026",
+      "chunk_key": "wine_house_wines",
+      "name": "Grover Art Collection Rose",
+      "category": "Wine - House Wines",
+      "subcategory": "Rose",
+      "menu_section": "wine",
+      "full_description": "Shiraz | Bangalore, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 375,
+      "prices": {
+        "glass": 375,
+        "bottle": 1700
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_03.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-027",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "KRSMA Sauvignon Blanc",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Sauvignon Blanc | Hampi Hills, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 3000,
+      "prices": {
+        "bottle": 3000
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-028",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Little James Basket Press Saint Cosme (White)",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Sauvignon Blanc - Viognier - Muscat of Alexandria | Pays d'Oc, France",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 4600,
+      "prices": {
+        "bottle": 4600
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-029",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Grover La Reserve Blanc",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Viognier | Bangalore, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 1900,
+      "prices": {
+        "bottle": 1900
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-030",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "M.A.N Family Wines Padstal Chardonnay",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Chardonnay | Coastal Region, South Africa",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 3400,
+      "prices": {
+        "bottle": 3400
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-031",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Tenuta Sant Antonio Scaia Chardonnay",
+      "category": "Wine - By The Bottle",
+      "subcategory": "White",
+      "menu_section": "wine",
+      "full_description": "Garganega - Chardonnay | Veneto, Italy",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 4800,
+      "prices": {
+        "bottle": 4800
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-032",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Little James Basket Press Saint Cosme (Red)",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Grenache | Vin de France, France",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 4600,
+      "prices": {
+        "bottle": 4600
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-033",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "KRSMA Cabernet Sauvignon",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Cabernet Sauvignon | Bangalore, India",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 3700,
+      "prices": {
+        "bottle": 3700
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-034",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Tenuta Sant Antonio Scaia Corvina",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Corvina | Veneto, Italy",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 4800,
+      "prices": {
+        "bottle": 4800
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-035",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "M.A.N Family Wines Bosstok Pinotage",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Pinotage | Coastal Region, South Africa",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 3400,
+      "prices": {
+        "bottle": 3400
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-036",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Saint Clair Marlborough Pinot Noir",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Pinot Noir | Marlborough, New Zealand",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 5000,
+      "prices": {
+        "bottle": 5000
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-037",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Querciabella Chianti Classico",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Red",
+      "menu_section": "wine",
+      "full_description": "Sangiovese | Chianti, Italy",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 8500,
+      "prices": {
+        "bottle": 8500
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-038",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Collavini Il Grigio Prosecco",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Sparkling",
+      "menu_section": "wine",
+      "full_description": "Pinot Gris - Pinot Grigio - Chardonnay | Friuli-Venezia Giulia, Italy",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 5000,
+      "prices": {
+        "bottle": 5000
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    },
+    {
+      "item_code": "WIN-039",
+      "chunk_key": "wine_by_the_bottle",
+      "name": "Chandon Brut",
+      "category": "Wine - By The Bottle",
+      "subcategory": "Sparkling",
+      "menu_section": "wine",
+      "full_description": "Pinot Meunier - Pinot Noir - Chardonnay | California, United States",
+      "prep_and_kitchen_notes": "Indiranagar wine bar only. Served strictly to guests aged 21+. Contains sulfites.",
+      "price_inr": 3000,
+      "prices": {
+        "bottle": 3000
+      },
+      "dietary": "veg",
+      "metadata_allergens": [
+        "sulfites"
+      ],
+      "tags": [
+        "alcohol",
+        "21+",
+        "indiranagar-only"
+      ],
+      "recommended_add_on": null,
+      "nutrition": null,
+      "outlets_scope": [
+        "indiranagar"
+      ],
+      "tax_note": "exclusive_of_taxes",
+      "image_url": null,
+      "category_image_url": "/assets/brikoven/menu_pages/wine/wine_04.png",
+      "is_new_launch": false
+    }
+  ]
+}

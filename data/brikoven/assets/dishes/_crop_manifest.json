@@ -1,0 +1,1042 @@
+[
+  {
+    "slug": "deli-fresh-mozzarella",
+    "path": "assets/dishes/deli-fresh-mozzarella.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+    "crop_box_norm": [
+      0.58,
+      0.5,
+      0.9,
+      0.65
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "deli-sesame-bagel",
+    "path": "assets/dishes/deli-sesame-bagel.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_02.jpg",
+    "crop_box_norm": [
+      0.11,
+      0.76,
+      0.33,
+      0.92
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-margherita",
+    "path": "assets/dishes/pizza-margherita.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.16,
+      0.32,
+      0.34
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-margherita-2-0",
+    "path": "assets/dishes/pizza-margherita-2-0.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.16,
+      0.64,
+      0.34
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-marinara",
+    "path": "assets/dishes/pizza-marinara.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.16,
+      0.96,
+      0.323
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-the-anna",
+    "path": "assets/dishes/pizza-the-anna.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.512,
+      0.282,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-quattro-formaggi",
+    "path": "assets/dishes/pizza-quattro-formaggi.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_08.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.52,
+      0.96,
+      0.68
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-smokey-marzano",
+    "path": "assets/dishes/pizza-smokey-marzano.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.15,
+      0.32,
+      0.33
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-red-cotta",
+    "path": "assets/dishes/pizza-red-cotta.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.15,
+      0.64,
+      0.33
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-hawaiian",
+    "path": "assets/dishes/pizza-hawaiian.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.165,
+      0.912,
+      0.33
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-farm-house",
+    "path": "assets/dishes/pizza-farm-house.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.5,
+      0.32,
+      0.66
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-shrooms-veg",
+    "path": "assets/dishes/pizza-shrooms-veg.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.5,
+      0.64,
+      0.66
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-massive-vibe",
+    "path": "assets/dishes/pizza-massive-vibe.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_09.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.5,
+      0.96,
+      0.66
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-diavola-veg",
+    "path": "assets/dishes/pizza-diavola-veg.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.17,
+      0.32,
+      0.34
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-stracciatello",
+    "path": "assets/dishes/pizza-stracciatello.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.17,
+      0.64,
+      0.34
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-paneer-in-a-mood",
+    "path": "assets/dishes/pizza-paneer-in-a-mood.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.17,
+      0.96,
+      0.322
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-popeyes-paneer",
+    "path": "assets/dishes/pizza-popeyes-paneer.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.525,
+      0.32,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-cabo",
+    "path": "assets/dishes/pizza-cabo.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_10.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.5,
+      0.96,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-bird-in-hand",
+    "path": "assets/dishes/pizza-bird-in-hand.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.17,
+      0.32,
+      0.33
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-popeye-and-olive-oyl",
+    "path": "assets/dishes/pizza-popeye-and-olive-oyl.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.17,
+      0.64,
+      0.33
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-smoked-chicken-mushroom",
+    "path": "assets/dishes/pizza-smoked-chicken-mushroom.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.17,
+      0.96,
+      0.33
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-bbq-chicken",
+    "path": "assets/dishes/pizza-bbq-chicken.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.5,
+      0.32,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-ultra-marine",
+    "path": "assets/dishes/pizza-ultra-marine.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.5,
+      0.64,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-pepperoni",
+    "path": "assets/dishes/pizza-pepperoni.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_11.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.515,
+      0.912,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-streaking-pigs",
+    "path": "assets/dishes/pizza-streaking-pigs.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.17,
+      0.32,
+      0.34
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-oink-oink",
+    "path": "assets/dishes/pizza-oink-oink.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.17,
+      0.64,
+      0.34
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-og",
+    "path": "assets/dishes/pizza-og.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.17,
+      0.96,
+      0.34
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-diavola-nv",
+    "path": "assets/dishes/pizza-diavola-nv.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.52,
+      0.28,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-shrooms-nv",
+    "path": "assets/dishes/pizza-shrooms-nv.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.5,
+      0.64,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "pizza-chimi-toro",
+    "path": "assets/dishes/pizza-chimi-toro.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_12.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.52,
+      0.912,
+      0.67
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "calzone-classic",
+    "path": "assets/dishes/calzone-classic.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_13.jpg",
+    "crop_box_norm": [
+      0.31,
+      0.27,
+      0.69,
+      0.42
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "calzone-wingman",
+    "path": "assets/dishes/calzone-wingman.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_13.jpg",
+    "crop_box_norm": [
+      0.31,
+      0.6,
+      0.69,
+      0.76
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "vegan-pizza-margherita",
+    "path": "assets/dishes/vegan-pizza-margherita.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.2,
+      0.32,
+      0.38
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "vegan-pizza-red-cotta",
+    "path": "assets/dishes/vegan-pizza-red-cotta.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.2,
+      0.64,
+      0.38
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "vegan-pizza-marinara",
+    "path": "assets/dishes/vegan-pizza-marinara.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.2,
+      0.96,
+      0.38
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "vegan-pizza-anna",
+    "path": "assets/dishes/vegan-pizza-anna.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.555,
+      0.28,
+      0.71
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "vegan-pizza-massive-vibe",
+    "path": "assets/dishes/vegan-pizza-massive-vibe.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.54,
+      0.64,
+      0.71
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "vegan-pizza-briks-farmhouse",
+    "path": "assets/dishes/vegan-pizza-briks-farmhouse.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_17.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.555,
+      0.912,
+      0.71
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-belgian-hot-chocolate",
+    "path": "assets/dishes/bev-belgian-hot-chocolate.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_18.jpg",
+    "crop_box_norm": [
+      0.13,
+      0.68,
+      0.39,
+      0.81
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-nutella-hot-chocolate",
+    "path": "assets/dishes/bev-nutella-hot-chocolate.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_18.jpg",
+    "crop_box_norm": [
+      0.6,
+      0.68,
+      0.86,
+      0.81
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-espresso",
+    "path": "assets/dishes/coffee-espresso.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.05,
+      0.53,
+      0.2,
+      0.62
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-cafe-latte",
+    "path": "assets/dishes/coffee-cafe-latte.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.24,
+      0.53,
+      0.39,
+      0.62
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-long-black",
+    "path": "assets/dishes/coffee-long-black.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.43,
+      0.53,
+      0.58,
+      0.62
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-cappuccino",
+    "path": "assets/dishes/coffee-cappuccino.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.62,
+      0.53,
+      0.77,
+      0.62
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-mochaccino",
+    "path": "assets/dishes/coffee-mochaccino.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.81,
+      0.53,
+      0.96,
+      0.62
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-macchiato",
+    "path": "assets/dishes/coffee-macchiato.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.05,
+      0.7,
+      0.2,
+      0.79
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-cortado",
+    "path": "assets/dishes/coffee-cortado.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.24,
+      0.7,
+      0.39,
+      0.79
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-affogato",
+    "path": "assets/dishes/coffee-affogato.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.43,
+      0.7,
+      0.58,
+      0.79
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-iced-latte",
+    "path": "assets/dishes/coffee-iced-latte.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.62,
+      0.7,
+      0.77,
+      0.79
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "coffee-iced-cappuccino",
+    "path": "assets/dishes/coffee-iced-cappuccino.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_19.jpg",
+    "crop_box_norm": [
+      0.81,
+      0.7,
+      0.96,
+      0.79
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-classic-cold-brew",
+    "path": "assets/dishes/bev-classic-cold-brew.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+    "crop_box_norm": [
+      0.06,
+      0.27,
+      0.3,
+      0.41
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-iced-matcha-latte",
+    "path": "assets/dishes/bev-iced-matcha-latte.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+    "crop_box_norm": [
+      0.38,
+      0.27,
+      0.62,
+      0.41
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-cold-brew-latte",
+    "path": "assets/dishes/bev-cold-brew-latte.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+    "crop_box_norm": [
+      0.7,
+      0.27,
+      0.94,
+      0.41
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-vietnamese-iced-coffee",
+    "path": "assets/dishes/bev-vietnamese-iced-coffee.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+    "crop_box_norm": [
+      0.06,
+      0.62,
+      0.3,
+      0.77
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-ginger-cheong-cold-brew",
+    "path": "assets/dishes/bev-ginger-cheong-cold-brew.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_20.jpg",
+    "crop_box_norm": [
+      0.7,
+      0.62,
+      0.94,
+      0.77
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-craft-lemonade",
+    "path": "assets/dishes/bev-craft-lemonade.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+    "crop_box_norm": [
+      0.06,
+      0.26,
+      0.3,
+      0.43
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-raspberry-lemonade",
+    "path": "assets/dishes/bev-raspberry-lemonade.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+    "crop_box_norm": [
+      0.38,
+      0.26,
+      0.62,
+      0.43
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-orange-soda",
+    "path": "assets/dishes/bev-orange-soda.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+    "crop_box_norm": [
+      0.7,
+      0.26,
+      0.94,
+      0.43
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-dirty-cola",
+    "path": "assets/dishes/bev-dirty-cola.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+    "crop_box_norm": [
+      0.06,
+      0.6,
+      0.3,
+      0.76
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "bev-iced-tea",
+    "path": "assets/dishes/bev-iced-tea.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_21.jpg",
+    "crop_box_norm": [
+      0.7,
+      0.6,
+      0.94,
+      0.76
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "dessert-dark-chocolate-mousse",
+    "path": "assets/dishes/dessert-dark-chocolate-mousse.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+    "crop_box_norm": [
+      0.05,
+      0.28,
+      0.31,
+      0.42
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "dessert-classic-cheesecake",
+    "path": "assets/dishes/dessert-classic-cheesecake.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+    "crop_box_norm": [
+      0.37,
+      0.28,
+      0.63,
+      0.42
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "dessert-banoffee-pie",
+    "path": "assets/dishes/dessert-banoffee-pie.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+    "crop_box_norm": [
+      0.69,
+      0.28,
+      0.95,
+      0.42
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "dessert-lemon-ricotta-cake",
+    "path": "assets/dishes/dessert-lemon-ricotta-cake.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+    "crop_box_norm": [
+      0.05,
+      0.63,
+      0.31,
+      0.75
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "dessert-classic-tiramisu",
+    "path": "assets/dishes/dessert-classic-tiramisu.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+    "crop_box_norm": [
+      0.37,
+      0.63,
+      0.63,
+      0.75
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "dessert-brownie",
+    "path": "assets/dishes/dessert-brownie.jpg",
+    "source_page": "assets/menu_pages/dine_in/page_23.jpg",
+    "crop_box_norm": [
+      0.69,
+      0.63,
+      0.95,
+      0.75
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "focaccia-halloumi-and-fig",
+    "path": "assets/dishes/focaccia-halloumi-and-fig.jpg",
+    "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.13,
+      0.32,
+      0.24
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "focaccia-paneer-and-marinara",
+    "path": "assets/dishes/focaccia-paneer-and-marinara.jpg",
+    "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.13,
+      0.64,
+      0.24
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "focaccia-smoked-chicken-roasted-pepper",
+    "path": "assets/dishes/focaccia-smoked-chicken-roasted-pepper.jpg",
+    "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.13,
+      0.96,
+      0.24
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "focaccia-chicken-parmigiana",
+    "path": "assets/dishes/focaccia-chicken-parmigiana.jpg",
+    "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+    "crop_box_norm": [
+      0.04,
+      0.47,
+      0.32,
+      0.58
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "focaccia-sausage-and-mustard",
+    "path": "assets/dishes/focaccia-sausage-and-mustard.jpg",
+    "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+    "crop_box_norm": [
+      0.36,
+      0.47,
+      0.64,
+      0.58
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "focaccia-mortadella",
+    "path": "assets/dishes/focaccia-mortadella.jpg",
+    "source_page": "assets/menu_pages/dine_in/promo_02.jpg",
+    "crop_box_norm": [
+      0.68,
+      0.47,
+      0.96,
+      0.58
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-bread-and-butter",
+    "path": "assets/dishes/toastie-bread-and-butter.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.04,
+      0.19,
+      0.32,
+      0.33
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-burrata",
+    "path": "assets/dishes/toastie-burrata.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.36,
+      0.19,
+      0.64,
+      0.32
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-avocado",
+    "path": "assets/dishes/toastie-avocado.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.68,
+      0.19,
+      0.96,
+      0.32
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-wild-mushroom",
+    "path": "assets/dishes/toastie-wild-mushroom.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.04,
+      0.46,
+      0.32,
+      0.57
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-danish-blue",
+    "path": "assets/dishes/toastie-danish-blue.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.68,
+      0.46,
+      0.96,
+      0.56
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-wild-mushroom-soft-egg",
+    "path": "assets/dishes/toastie-wild-mushroom-soft-egg.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.04,
+      0.72,
+      0.32,
+      0.85
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-turkish",
+    "path": "assets/dishes/toastie-turkish.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.36,
+      0.72,
+      0.64,
+      0.85
+    ],
+    "width": 512,
+    "height": 512
+  },
+  {
+    "slug": "toastie-smoked-beef",
+    "path": "assets/dishes/toastie-smoked-beef.jpg",
+    "source_page": "assets/menu_pages/breakfast/page_02.png",
+    "crop_box_norm": [
+      0.68,
+      0.72,
+      0.96,
+      0.85
+    ],
+    "width": 512,
+    "height": 512
+  }
+]

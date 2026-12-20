@@ -1,0 +1,184 @@
+{
+  "brand": "GoodFood Hearth",
+  "count": 8,
+  "promotions": [
+    {
+      "promo_code": "OFF-UNLIMITED",
+      "kind": "offer",
+      "title": "Unlimited Pizza",
+      "tagline": "We'll keep them coming. You keep up.",
+      "price_inr": 699,
+      "price_note": "Rs 699 + 5% GST",
+      "schedule": "Tuesday to Thursday, 12:00 PM to 6:00 PM",
+      "terms": [
+        "5% GST levied extra.",
+        "Not applicable on public holidays.",
+        "Valid for dine-in only at participating outlets."
+      ],
+      "details": {},
+      "eligible_outlet_slugs": [
+        "aecs",
+        "bellandur",
+        "btm-layout",
+        "chn-chromepet",
+        "chn-omr",
+        "chn-perungudi",
+        "chn-porur",
+        "chn-sholinganallur",
+        "chn-velachery",
+        "hebbal",
+        "hyd-financial-district",
+        "hyd-gachibowli",
+        "hyd-hitech-city",
+        "hyd-kokapet",
+        "hyd-kompally",
+        "hyd-kondapur",
+        "hyd-kukatpally",
+        "marathahalli",
+        "palace-road",
+        "rajajinagar",
+        "sarjapur",
+        "vidyaranyapura",
+        "whitefield",
+        "yelahanka"
+      ]
+    },
+    {
+      "promo_code": "OFF-FOCACCIA",
+      "kind": "offer",
+      "title": "Focaccia Sandwiches",
+      "tagline": "Good bread. Great things in between. Lunch ends at four. The pizza doesn't.",
+      "price_inr": null,
+      "price_note": "Made from scratch in our own kitchen; see dine-in menu for individual prices.",
+      "schedule": "Daily, 12:00 PM to 4:00 PM",
+      "terms": [
+        "Available at all 62 GoodFood Hearth outlets."
+      ],
+      "details": {},
+      "eligible_outlet_slugs": "all"
+    },
+    {
+      "promo_code": "OFF-MINI",
+      "kind": "offer",
+      "title": "Mini Pizzas (Box of 2 or 4)",
+      "tagline": "Four minis. Four moods. One box.",
+      "price_inr": null,
+      "price_note": "",
+      "schedule": "Available daily (dine-in & Swiggy/Zomato)",
+      "terms": [],
+      "details": {
+        "pricing_tiers": [
+          {
+            "option": "Box of 2",
+            "price_inr": 399,
+            "copy": "For when you're being reasonable."
+          },
+          {
+            "option": "Box of 4",
+            "price_inr": 699,
+            "copy": "For when you're not."
+          },
+          {
+            "option": "Single mini",
+            "price_inr_from": 175,
+            "copy": "Mini pizzas from Rs 175."
+          }
+        ],
+        "flavors_count": 12,
+        "flavors": [
+          "Margherita",
+          "Smokey Marzano",
+          "Red Cotta",
+          "Shrooms (Veg)",
+          "Quattro Formaggi",
+          "The Anna",
+          "Hawaiian",
+          "Diavola (Veg)",
+          "Bird In Hand",
+          "Popeye & Olive Oyl",
+          "Smoked Chicken & Mushroom",
+          "BBQ Chicken"
+        ]
+      },
+      "eligible_outlet_slugs": "all"
+    },
+    {
+      "promo_code": "PRG-BREAKFAST",
+      "kind": "program",
+      "title": "Breakfast Menu",
+      "tagline": "Sourdough toasts, bagels, and morning plates featuring in-house fermented bread and bakery items.",
+      "price_inr": null,
+      "price_note": "",
+      "schedule": "",
+      "terms": [],
+      "details": {},
+      "eligible_outlet_slugs": "all"
+    },
+    {
+      "promo_code": "PRG-DELI",
+      "kind": "program",
+      "title": "Hand-Made Fresh Mozzarella Deli",
+      "tagline": "Made every morning with the freshest cow's milk from a local farm on the outskirts of Bengaluru. Available across outlets and via Dunzo, Swiggy & Zomato. Bulk/B2B quotations available.",
+      "price_inr": null,
+      "price_note": "",
+      "schedule": "",
+      "terms": [],
+      "details": {},
+      "eligible_outlet_slugs": "all"
+    },
+    {
+      "promo_code": "PRG-WINE",
+      "kind": "program",
+      "title": "Wine Menu (Indiranagar)",
+      "tagline": "Curated wine selection featured at GoodFood Hearth Indiranagar.",
+      "price_inr": null,
+      "price_note": "",
+      "schedule": "",
+      "terms": [],
+      "details": {},
+      "eligible_outlet_slugs": [
+        "indiranagar"
+      ]
+    },
+    {
+      "promo_code": "PRG-BRUNCH",
+      "kind": "program",
+      "title": "Sunday Chandon Brunch",
+      "tagline": "Bottomless food & beverage Sunday brunch with salads, Naples-style personal pizzas, sandwiches, appetizers, outdoor seating, and lively music.",
+      "price_inr": null,
+      "price_note": "Seasonal/event-based program listed on goodfoodhearth.in; verify current Sunday availability before promising seats.",
+      "schedule": "Session 1: 10:00 AM to 1:00 PM, Session 2: 2:00 PM to 5:00 PM",
+      "terms": [],
+      "details": {},
+      "eligible_outlet_slugs": "all"
+    },
+    {
+      "promo_code": "PRG-WORKSHOP",
+      "kind": "program",
+      "title": "Pizza Making Workshops",
+      "tagline": "Hands-on session with trained GoodFood Hearth pizzaiolos: learn dough science, hand-tossing, saucing, topping with handmade artisanal mozzarella, and live wood-fired baking.",
+      "price_inr": null,
+      "price_note": "",
+      "schedule": "All days of the week (restricted timings on weekends and public holidays)",
+      "terms": [
+        "Guided making of a full 12-inch pizza with all ingredients",
+        "Passaround salads and appetizers",
+        "One beverage per person (shakes not included)"
+      ],
+      "details": {
+        "perfect_for": [
+          "Groups of friends",
+          "Families",
+          "Corporate team day out / team building"
+        ],
+        "min_age_years": 8,
+        "optional_add_ons": [
+          "Wine (where available)",
+          "Shakes",
+          "Desserts"
+        ]
+      },
+      "eligible_outlet_slugs": "all"
+    }
+  ]
+}

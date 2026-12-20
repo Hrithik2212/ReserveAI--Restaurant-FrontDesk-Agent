@@ -1,0 +1,41 @@
+{
+  "source": "https://www.brikoven.com/catering",
+  "service_name": "Brik Oven's BrikMobile",
+  "tagline": "We bring the food, you bring the party. Deal?",
+  "description": "Authentic portable wood-fired oven catering with trained pizzaiolos tossing live pizzas on site. Uses the same 72-hour fermented dough and in-house mozzarella made fresh from local cow's milk.",
+  "minimum_pizzas": 30,
+  "additional_items_allowed": true,
+  "event_types": [
+    "House parties & private pizza nights",
+    "Weddings & receptions",
+    "Corporate events & offsites",
+    "Flea markets, concerts & festivals"
+  ],
+  "oven_setups": [
+    {
+      "name": "BrikMobile Wood-Fired Oven",
+      "weight_note": "Over 2,000 kg — built by the same ovenmasters who built the restaurant ovens; towed in by a vehicle.",
+      "access_requirement": "Motorable road/path and well-ventilated or open space.",
+      "best_for": "Large events, weddings, corporate gatherings, concerts, flea markets, festivals."
+    },
+    {
+      "name": "Ooni Gas-Powered Tabletop Ovens",
+      "weight_note": "Compact, award-winning tabletop ovens.",
+      "access_requirement": "Well-ventilated space (kitchen, balcony, or terrace).",
+      "best_for": "Smaller house parties and intimate gatherings."
+    }
+  ],
+  "other_equipment": "Additional catering equipment (e.g., fryers and blenders) available based on event menu.",
+  "process": [
+    "Initial inquiry with date, guest/pizza count, and venue location",
+    "Site recce by the Brik Oven team to verify oven feasibility and ventilation",
+    "Menu customization discussion with Brik Oven chefs",
+    "Final confirmation & booking"
+  ],
+  "safety_note": "Both wood-fired and gas ovens are fully contained, reviewed for safe usage, and operated strictly by trained Brik Oven chefs in open or well-ventilated spaces.",
+  "contact": {
+    "name": "Raj",
+    "phone": "+91 78921 20714",
+    "email": "theteam@brikoven.com"
+  }
+}

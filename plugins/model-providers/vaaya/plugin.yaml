@@ -1,0 +1,4 @@
+name: vaaya-provider
+kind: model-provider
+version: 1.0.0
+description: Vaaya OpenAI-compatible multi-model LLM API (default google/gemma-4-26b-a4b-it:free)

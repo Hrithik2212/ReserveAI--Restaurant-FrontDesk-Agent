@@ -1,0 +1,164 @@
+{
+  "brand_name": "Brik Oven",
+  "legal_positioning": "Wood-fired sourdough Neapolitan pizzeria chain in Bengaluru",
+  "founded_year": 2016,
+  "founding_outlet": "Church Street, Bengaluru",
+  "city": "Bengaluru",
+  "outlet_count": 14,
+  "website": "https://www.brikoven.com/",
+  "site_title": "Brik Oven - Crafting More Than Pizza - Building a Community Around Fresh, Local Goodness",
+  "taglines": {
+    "primary": "Wood-fired sourdough. Since 2016. Est. Church Street.",
+    "hero_subline": "Fourteen ovens. Bengaluru. Open every day till late.",
+    "promise": "Neapolitan Pizzas with Real Cheese Made In-House and Sourced Locally",
+    "craft": "We'd simply rather make things ourselves.",
+    "dine_in": "Straight from the oven to your table.",
+    "delivery": "Same oven. Your sofa.",
+    "lunch": "Good bread. Great things in between. Lunch ends at four. The pizza doesn't."
+  },
+  "craft_pillars": [
+    {
+      "title": "The dough",
+      "description": "From the same starter we began with in 2016. Flour, water, salt and time. Fermented for 72 hours before it is cooked."
+    },
+    {
+      "title": "The mozzarella",
+      "description": "Made each morning from fresh cow's milk sourced from a local farm just outside Bengaluru, and delivered to every outlet the same day."
+    },
+    {
+      "title": "The sauce",
+      "description": "Made in our own kitchen, like everything else that goes into the oven."
+    },
+    {
+      "title": "In-house mozzarella & rennet",
+      "description": "100% plant-based rennet and a slow 4–6 hour curd-stretching process. Free from preservatives and emulsifiers."
+    },
+    {
+      "title": "Vegan mozzarella",
+      "description": "Cashew-based vegan mozzarella with a clean, buttery flavour and mildly refreshing tang that melts smoothly."
+    },
+    {
+      "title": "Smoked meats",
+      "description": "Our first meat smoker was improvised from a barrel drum on Ram's terrace, a minute from the Church Street outlet."
+    }
+  ],
+  "embers_circle_loyalty": {
+    "name": "Embers Circle",
+    "summary": "Earn Embers (points) on every purchase to redeem on future visits.",
+    "point_value_inr": 1,
+    "min_bill_to_redeem_inr": 299,
+    "expiry_note": "Embers have an expiration date.",
+    "joining_bonus_points": 200,
+    "tiers": [
+      { "tier": "Bronze", "reward_rate_pct": 5, "criteria": "Joining tier (200 bonus points on first purchase)" },
+      { "tier": "Silver", "reward_rate_pct": 7, "criteria": "Visit twice and spend Rs 2,000" },
+      { "tier": "Gold", "reward_rate_pct": 10, "criteria": "Third visit and total spend of Rs 4,000" }
+    ],
+    "source_page": "assets/menu_pages/dine_in/page_01.jpg"
+  },
+  "first_visit_ritual": {
+    "title": "Your first visit",
+    "subtitle": "If it's your first time, start here.",
+    "items": [
+      { "item": "1 Garlic bread", "note": "To start." },
+      { "item": "1 Margherita", "note": "To taste everything at once." },
+      { "item": "1 Tiramisu", "note": "Leave room." }
+    ],
+    "tip": "Ask to see the oven."
+  },
+  "founders": [
+    {
+      "name": "Anirudh Nopany",
+      "role": "Co-Founder & Chef",
+      "bio": "Chef Anirudh, trained in Le Cordon Bleu London, is a master at European food. Having studied French cuisine, he understands the technical as well as the artistic elements that go into preparing a perfect dish."
+    },
+    {
+      "name": "Sreeram Anvesh",
+      "role": "Co-Founder",
+      "bio": "Sreeram Anvesh's craving for creamy delicious shakes from his days abroad led him to leave his corporate job to bring gooey, ice-creamy shakes crafted like a pro."
+    }
+  ],
+  "guest_quotes": [
+    {
+      "quote": "Okay I am not exaggerating when I say that this place serves the best pizzas in the city.",
+      "author": "Poornima",
+      "source": "Zomato"
+    },
+    {
+      "quote": "Hands down the best pizza and garlic bread I've had in a long long time.",
+      "author": "Tanisha Pratap",
+      "source": "Website / Reservations page"
+    }
+  ],
+  "press_features": [
+    { "publication": "The New Indian Express", "title": "Recipe of survival: Bengaluru restaurants divulge trade secrets to tide over losses." },
+    { "publication": "NDTV Food", "title": "Unlock: 10 Of The Best Home Delivery Options In Bengaluru." },
+    { "publication": "Bangalore Mirror", "title": "Featured coverage" },
+    { "publication": "Times of India", "title": "Featured coverage" }
+  ],
+  "theme": {
+    "source": "Extracted directly from https://www.brikoven.com/reservation inline CSS & home CSS",
+    "colors": {
+      "dough": "#FAFAFA",
+      "surface_alt": "#F3EFEA",
+      "white": "#FFFFFF",
+      "charcoal": "#232323",
+      "brick": "#823419",
+      "brick_bg": "#843B1E",
+      "muted": "#5A5B5D",
+      "oven_dark": "#2A1D17"
+    },
+    "typography": {
+      "display": {
+        "brand_font": "Pitch Sans",
+        "css_stack": "\"Pitch Sans\", \"Helvetica Neue\", Arial, sans-serif",
+        "google_fallback": "Space Grotesk",
+        "style_notes": "Uppercase, font-weight 600, letter-spacing 0.08em to 0.14em"
+      },
+      "serif": {
+        "brand_font": "Aesthet Nova",
+        "secondary_site_font": "Alice",
+        "css_stack": "\"Aesthet Nova\", \"Alice\", Georgia, \"Times New Roman\", serif",
+        "google_fallback": "Alice",
+        "style_notes": "Used for editorial subheads, taglines, and storytelling quotes"
+      },
+      "body": {
+        "brand_font": "Uncut Sans",
+        "css_stack": "\"Uncut Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+        "google_fallback": "Inter",
+        "style_notes": "17px base, line-height 1.6, clean editorial readability"
+      }
+    }
+  },
+  "tone_of_voice": {
+    "traits": ["warm", "grounded", "confident", "craft-proud", "concise", "unpretentious"],
+    "examples": [
+      "Choose an outlet, a date and a time. We'll keep a seat warm.",
+      "Straight from the oven to your table.",
+      "We'll keep them coming. You keep up.",
+      "Ask to see the oven."
+    ],
+    "avoid": ["corporate jargon", "overly hypey exclamation spam", "making up prices/availability/offers"]
+  },
+  "contact_and_links": {
+    "email": "theteam@brikoven.com",
+    "whatsapp": "https://api.whatsapp.com/send?phone=919845982915",
+    "whatsapp_number": "+91 98459 82915",
+    "catering_contact_name": "Raj",
+    "catering_phone": "+91 78921 20714",
+    "instagram": "https://www.instagram.com/brikovenblr/",
+    "facebook": "https://www.facebook.com/brikoven/",
+    "twitter_x": "https://x.com/BrikOven",
+    "linktree": "https://linktr.ee/BrikOven.Blr",
+    "swiggy_direct": "https://www.swiggy.com/direct/brand/488952?source=swiggy-direct&subSource=instagram",
+    "zomato_share": "https://link.zomato.com/xqzv/rshare?id=5005819130563413",
+    "reservego_widget": "https://widget.reservego.co/reserveBrands/66cade0f1227d23900d9c9c7?source=9",
+    "careers": "https://brikoven.keka.com/careers",
+    "equal_opportunities_pdf": "https://www.brikoven.com/s/Brik-Oven-Equal-Opportunities-Policy.pdf"
+  },
+  "assets": {
+    "logo": "assets/brand/logo.png",
+    "icon_stamp": "assets/brand/icon_stamp.png",
+    "favicon": "assets/brand/favicon.ico"
+  }
+}

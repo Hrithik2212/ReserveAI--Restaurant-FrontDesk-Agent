@@ -1,0 +1,120 @@
+{
+  "source": "https://www.brikoven.com/reservation, /deli, /sundaybrunch, /experiences",
+  "offers": [
+    {
+      "id": "OFF-UNLIMITED",
+      "slug": "unlimited-pizza",
+      "title": "Unlimited Pizza",
+      "tagline": "We'll keep them coming. You keep up.",
+      "price_inr": 699,
+      "price_note": "Rs 699 + 5% GST",
+      "schedule": "Tuesday to Thursday, 12:00 PM to 6:00 PM",
+      "terms": [
+        "5% GST levied extra.",
+        "Not applicable on public holidays.",
+        "Valid for dine-in only at participating outlets."
+      ],
+      "eligible_outlet_slugs": [
+        "sarjapur",
+        "aecs",
+        "vidyaranyapura",
+        "bellandur",
+        "palace-road",
+        "whitefield"
+      ]
+    },
+    {
+      "id": "OFF-FOCACCIA",
+      "slug": "focaccia-lunch",
+      "title": "Focaccia Sandwiches",
+      "tagline": "Good bread. Great things in between. Lunch ends at four. The pizza doesn't.",
+      "price_inr": null,
+      "price_note": "Made from scratch in our own kitchen; see dine-in menu for individual prices.",
+      "schedule": "Daily, 12:00 PM to 4:00 PM",
+      "terms": ["Available at all 14 Brik Oven Bengaluru outlets."],
+      "eligible_outlet_slugs": "all"
+    },
+    {
+      "id": "OFF-MINI",
+      "slug": "mini-pizzas",
+      "title": "Mini Pizzas (Box of 2 or 4)",
+      "tagline": "Four minis. Four moods. One box.",
+      "pricing_tiers": [
+        { "option": "Box of 2", "price_inr": 399, "copy": "For when you're being reasonable." },
+        { "option": "Box of 4", "price_inr": 699, "copy": "For when you're not." },
+        { "option": "Single mini", "price_inr_from": 175, "copy": "Mini pizzas from Rs 175." }
+      ],
+      "schedule": "Available daily (dine-in & Swiggy/Zomato)",
+      "flavors_count": 12,
+      "flavors": [
+        "Margherita",
+        "Smokey Marzano",
+        "Red Cotta",
+        "Shrooms (Veg)",
+        "Quattro Formaggi",
+        "The Anna",
+        "Hawaiian",
+        "Diavola (Veg)",
+        "Bird In Hand",
+        "Popeye & Olive Oyl",
+        "Smoked Chicken & Mushroom",
+        "BBQ Chicken"
+      ],
+      "eligible_outlet_slugs": "all"
+    }
+  ],
+  "programs": [
+    {
+      "id": "PRG-BREAKFAST",
+      "slug": "breakfast",
+      "title": "Breakfast Menu",
+      "summary": "Sourdough toasts, bagels, and morning plates featuring in-house fermented bread and bakery items.",
+      "source_url": "https://www.brikoven.com/breakfastmenu",
+      "menu_pages_dir": "assets/menu_pages/breakfast"
+    },
+    {
+      "id": "PRG-DELI",
+      "slug": "deli",
+      "title": "Hand-Made Fresh Mozzarella Deli",
+      "summary": "Made every morning with the freshest cow's milk from a local farm on the outskirts of Bengaluru. Available across outlets and via Dunzo, Swiggy & Zomato. Bulk/B2B quotations available.",
+      "source_url": "https://www.brikoven.com/deli"
+    },
+    {
+      "id": "PRG-WINE",
+      "slug": "wine",
+      "title": "Wine Menu (Indiranagar)",
+      "summary": "Curated wine selection featured at Brik Oven Indiranagar.",
+      "eligible_outlet_slugs": ["indiranagar"],
+      "source_url": "https://www.brikoven.com/wine-menu-indiranagar",
+      "menu_pages_dir": "assets/menu_pages/wine"
+    },
+    {
+      "id": "PRG-BRUNCH",
+      "slug": "sunday-brunch",
+      "title": "Sunday Chandon Brunch",
+      "summary": "Bottomless food & beverage Sunday brunch with salads, Naples-style personal pizzas, sandwiches, appetizers, outdoor seating, and lively music.",
+      "sessions": [
+        "Session 1: 10:00 AM to 1:00 PM",
+        "Session 2: 2:00 PM to 5:00 PM"
+      ],
+      "source_url": "https://www.brikoven.com/sundaybrunch",
+      "note": "Seasonal/event-based program listed on brikoven.com; verify current Sunday availability before promising seats."
+    },
+    {
+      "id": "PRG-WORKSHOP",
+      "slug": "pizza-workshop",
+      "title": "Pizza Making Workshops",
+      "summary": "Hands-on session with trained Brik Oven pizzaiolos: learn dough science, hand-tossing, saucing, topping with handmade artisanal mozzarella, and live wood-fired baking.",
+      "perfect_for": ["Groups of friends", "Families", "Corporate team day out / team building"],
+      "days": "All days of the week (restricted timings on weekends and public holidays)",
+      "min_age_years": 8,
+      "includes": [
+        "Guided making of a full 12-inch pizza with all ingredients",
+        "Passaround salads and appetizers",
+        "One beverage per person (shakes not included)"
+      ],
+      "optional_add_ons": ["Wine (where available)", "Shakes", "Desserts"],
+      "source_url": "https://www.brikoven.com/experiences"
+    }
+  ]
+}

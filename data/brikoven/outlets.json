@@ -1,0 +1,1981 @@
+{
+  "brand": "Brik Oven",
+  "seed": 2016,
+  "count": 14,
+  "outlets": [
+    {
+      "id": "BO-01",
+      "slug": "church-street",
+      "name": "Brik Oven — Church Street",
+      "area": "Church Street",
+      "address": "#19, Church St, Bangalore 560001",
+      "pincode": "560001",
+      "phone": "+91 9148100119",
+      "format": "flagship",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.5,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "flagship",
+        "est-2016",
+        "date-night",
+        "central",
+        "groups"
+      ],
+      "notes": "Original 2016 flagship outlet.",
+      "unlimited_pizza": false,
+      "total_tables": 14,
+      "total_seats": 48,
+      "capacity": 48,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 6,
+        "4_top": 6,
+        "6_top": 2
+      },
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-02",
+      "slug": "indiranagar",
+      "name": "Brik Oven — Indiranagar",
+      "area": "Indiranagar",
+      "address": "872/A, HAL 2nd Stage, 80 Ft Road, Bangalore 560038",
+      "pincode": "560038",
+      "phone": "+91 6364938519",
+      "format": "flagship",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.6,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "wine",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "flagship",
+        "wine",
+        "breakfast",
+        "outdoor",
+        "date-night",
+        "groups"
+      ],
+      "notes": "Features curated wine menu and breakfast service.",
+      "unlimited_pizza": false,
+      "total_tables": 20,
+      "total_seats": 76,
+      "capacity": 76,
+      "max_single_table": 8,
+      "table_summary": {
+        "2_top": 6,
+        "4_top": 11,
+        "6_top": 2,
+        "8_top": 1
+      },
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T19",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T20",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-03",
+      "slug": "koramangala",
+      "name": "Brik Oven — Koramangala",
+      "area": "Koramangala",
+      "address": "Prem Chambers, Jyoti Nivas College Rd, Koramangala Industrial Layout, Bengaluru 560034",
+      "pincode": "560034",
+      "phone": "080-40998032",
+      "format": "flagship",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.5,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "flagship",
+        "outdoor",
+        "groups",
+        "students",
+        "date-night"
+      ],
+      "notes": "",
+      "unlimited_pizza": false,
+      "total_tables": 17,
+      "total_seats": 60,
+      "capacity": 60,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 6,
+        "4_top": 9,
+        "6_top": 2
+      },
+      "zones": [
+        "indoor",
+        "outdoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-04",
+      "slug": "whitefield",
+      "name": "Brik Oven — Whitefield",
+      "area": "Whitefield",
+      "address": "20-A3, Ground Floor, Santosh Tower, 3rd Road, EPIP Zone, Whitefield, Bengaluru 560066",
+      "pincode": "560066",
+      "phone": "080-48145609",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "groups",
+        "parking",
+        "family"
+      ],
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST).",
+      "unlimited_pizza": true,
+      "total_tables": 17,
+      "total_seats": 66,
+      "capacity": 66,
+      "max_single_table": 8,
+      "table_summary": {
+        "2_top": 6,
+        "4_top": 7,
+        "6_top": 3,
+        "8_top": 1
+      },
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-05",
+      "slug": "hsr",
+      "name": "Brik Oven — HSR Layout",
+      "area": "HSR Layout",
+      "address": "1791, 19th Main Rd, Vanganahalli, 1st Sector, HSR Layout, Bengaluru 560102",
+      "pincode": "560102",
+      "phone": "+91 9972307487",
+      "format": "neighborhood",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.5,
+      "outdoor": true,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli"
+      ],
+      "tags": [
+        "family",
+        "groups",
+        "outdoor",
+        "neighborhood",
+        "work-friendly"
+      ],
+      "notes": "",
+      "unlimited_pizza": false,
+      "total_tables": 14,
+      "total_seats": 54,
+      "capacity": 54,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 3,
+        "4_top": 9,
+        "6_top": 2
+      },
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-06",
+      "slug": "bellandur",
+      "name": "Brik Oven — Bellandur (RMZ Ecoworld)",
+      "area": "Bellandur",
+      "address": "Shop No. 17, First Floor, RMZ Ecoworld 30, Bhoganahalli Village, Varthur Hobli, Bellandur, Bengaluru 560103",
+      "pincode": "560103",
+      "phone": "+91 7760295454",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.4,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups"
+      ],
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST).",
+      "unlimited_pizza": true,
+      "total_tables": 15,
+      "total_seats": 62,
+      "capacity": 62,
+      "max_single_table": 8,
+      "table_summary": {
+        "2_top": 3,
+        "4_top": 9,
+        "6_top": 2,
+        "8_top": 1
+      },
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T15",
+          "seats": 8,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-07",
+      "slug": "palace-road",
+      "name": "Brik Oven — Palace Road",
+      "area": "Palace Road",
+      "address": "Prestige Trade Towers, Palace Rd, High Grounds, Sampangi Rama Nagar, Bengaluru 560001",
+      "pincode": "560001",
+      "phone": "+91 8884700088",
+      "format": "flagship",
+      "open_hours": "08:00-23:00",
+      "avg_cost_for_two_inr": 1400,
+      "rating": 4.6,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "breakfast",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "breakfast",
+        "outdoor",
+        "corporate",
+        "parking",
+        "date-night"
+      ],
+      "notes": "Al-fresco breakfast-ready space; Unlimited Pizza Tue-Thu 12-6 PM.",
+      "unlimited_pizza": true,
+      "total_tables": 17,
+      "total_seats": 70,
+      "capacity": 70,
+      "max_single_table": 8,
+      "table_summary": {
+        "2_top": 3,
+        "4_top": 11,
+        "6_top": 2,
+        "8_top": 1
+      },
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-08",
+      "slug": "sarjapur",
+      "name": "Brik Oven — Sarjapur",
+      "area": "Sarjapur",
+      "address": "Street 1522, Carmelaram Rd, Hadosiddapura, Chikkakannalli, Bengaluru 560035",
+      "pincode": "560035",
+      "phone": "+91 9741323435",
+      "format": "flagship",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1300,
+      "rating": 4.5,
+      "outdoor": true,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli",
+        "pizza-workshop"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "family",
+        "groups",
+        "outdoor",
+        "parking"
+      ],
+      "notes": "Featured Unlimited Pizza outlet on brikoven.com (Tue-Thu 12-6 PM).",
+      "unlimited_pizza": true,
+      "total_tables": 18,
+      "total_seats": 72,
+      "capacity": 72,
+      "max_single_table": 8,
+      "table_summary": {
+        "2_top": 4,
+        "4_top": 11,
+        "6_top": 2,
+        "8_top": 1
+      },
+      "zones": [
+        "indoor",
+        "outdoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T13",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T14",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T15",
+          "seats": 4,
+          "zone": "outdoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T16",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T17",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T18",
+          "seats": 8,
+          "zone": "outdoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-09",
+      "slug": "manyata",
+      "name": "Brik Oven — Manyata Business Park",
+      "area": "Manyata",
+      "address": "Shop No. 25, Ground Floor, Embassy Manyata Business Park, Nagawara, Outer Ring Road, Bangalore 560045",
+      "pincode": "560045",
+      "phone": "+91 6364938518",
+      "format": "tech-park",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "corporate",
+        "tech-park",
+        "parking",
+        "groups",
+        "lunch"
+      ],
+      "notes": "",
+      "unlimited_pizza": false,
+      "total_tables": 14,
+      "total_seats": 50,
+      "capacity": 50,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 5,
+        "4_top": 7,
+        "6_top": 2
+      },
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-10",
+      "slug": "kanakapura",
+      "name": "Brik Oven — Kanakapura Road (Forum Falcon City)",
+      "area": "Kanakapura Road",
+      "address": "Unit No. 3F-307, 3rd Floor, Forum Falcon City, Kanakapura Rd, Konanakunte Cross Metro Station, Bengaluru 560062",
+      "pincode": "560062",
+      "phone": "+91 6364924325",
+      "format": "mall",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "mall",
+        "family",
+        "parking",
+        "metro-adjacent",
+        "groups"
+      ],
+      "notes": "Inside Forum Falcon City mall.",
+      "unlimited_pizza": false,
+      "total_tables": 14,
+      "total_seats": 54,
+      "capacity": 54,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 4,
+        "4_top": 7,
+        "6_top": 3
+      },
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T14",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_brikoven_site",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-11",
+      "slug": "jp-nagar",
+      "name": "Brik Oven — JP Nagar",
+      "area": "JP Nagar",
+      "address": "15th Cross Rd, JP Nagar, Bengaluru 560078",
+      "pincode": "560078",
+      "phone": null,
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1250,
+      "rating": 4.5,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "neighborhood",
+        "family",
+        "groups",
+        "south-bengaluru"
+      ],
+      "notes": "Listed on /reservation outlet selector; exact street number verified at locality level.",
+      "unlimited_pizza": false,
+      "total_tables": 13,
+      "total_seats": 46,
+      "capacity": 46,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 5,
+        "4_top": 6,
+        "6_top": 2
+      },
+      "zones": [
+        "indoor",
+        "oven-counter"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        },
+        {
+          "table_id": "T13",
+          "seats": 2,
+          "zone": "oven-counter",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_public_listing",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-12",
+      "slug": "aecs",
+      "name": "Brik Oven — AECS Layout",
+      "area": "AECS Layout",
+      "address": "No. 299, 60 Feet Road, Block A, AECS Layout, Brookefield, Bengaluru 560037",
+      "pincode": "560037",
+      "phone": null,
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "east-bengaluru"
+      ],
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST).",
+      "unlimited_pizza": true,
+      "total_tables": 12,
+      "total_seats": 44,
+      "capacity": 44,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 4,
+        "4_top": 6,
+        "6_top": 2
+      },
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T12",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_public_listing",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-13",
+      "slug": "vidyaranyapura",
+      "name": "Brik Oven — Vidyaranyapura",
+      "area": "Vidyaranyapura",
+      "address": "Ground Floor, 1238, BEL Layout 1st Block, HMT Layout, Vidyaranyapura, Bengaluru 560097",
+      "pincode": "560097",
+      "phone": null,
+      "format": "neighborhood",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.4,
+      "outdoor": false,
+      "parking": true,
+      "wheelchair_accessible": true,
+      "programs": [
+        "unlimited-pizza",
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "unlimited-pizza",
+        "neighborhood",
+        "family",
+        "north-bengaluru"
+      ],
+      "notes": "Unlimited Pizza Tue-Thu 12-6 PM (Rs 699 + 5% GST).",
+      "unlimited_pizza": true,
+      "total_tables": 11,
+      "total_seats": 42,
+      "capacity": 42,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 3,
+        "4_top": 6,
+        "6_top": 2
+      },
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T10",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        },
+        {
+          "table_id": "T11",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_public_listing",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    },
+    {
+      "id": "BO-14",
+      "slug": "akshay-nagar",
+      "name": "Brik Oven — Akshay Nagar",
+      "area": "Akshay Nagar",
+      "address": "Akshay Nagar, Begur Road area, Bengaluru 560068",
+      "pincode": "560068",
+      "phone": null,
+      "format": "compact",
+      "open_hours": "11:00-23:00",
+      "avg_cost_for_two_inr": 1200,
+      "rating": 4.3,
+      "outdoor": false,
+      "parking": false,
+      "wheelchair_accessible": false,
+      "programs": [
+        "focaccia-lunch",
+        "mini-pizzas",
+        "deli"
+      ],
+      "tags": [
+        "compact",
+        "neighborhood",
+        "south-bengaluru"
+      ],
+      "notes": "Listed on /reservation outlet selector; exact street number not published on brikoven.com.",
+      "unlimited_pizza": false,
+      "total_tables": 9,
+      "total_seats": 32,
+      "capacity": 32,
+      "max_single_table": 6,
+      "table_summary": {
+        "2_top": 3,
+        "4_top": 5,
+        "6_top": 1
+      },
+      "zones": [
+        "indoor"
+      ],
+      "tables": [
+        {
+          "table_id": "T01",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T02",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T03",
+          "seats": 2,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T04",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T05",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T06",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T07",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T08",
+          "seats": 4,
+          "zone": "indoor",
+          "combinable": true
+        },
+        {
+          "table_id": "T09",
+          "seats": 6,
+          "zone": "indoor",
+          "combinable": false
+        }
+      ],
+      "data_provenance": {
+        "name_slug_area": "verified_brikoven_site",
+        "unlimited_pizza_and_programs": "verified_brikoven_site",
+        "address_phone": "verified_public_listing",
+        "open_hours_cost_rating_amenities": "estimated_from_public_listings",
+        "tables_and_seats": "generated_realistic_seed_2016"
+      }
+    }
+  ]
+}

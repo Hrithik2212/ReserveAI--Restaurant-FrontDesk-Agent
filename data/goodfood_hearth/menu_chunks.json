@@ -1,0 +1,503 @@
+{
+  "brand": "GoodFood Hearth",
+  "count": 30,
+  "chunks": [
+    {
+      "chunk_key": "breakfast_bagel_bar",
+      "category": "Breakfast - Bagel Bar",
+      "menu_section": "breakfast",
+      "title": "Breakfast - Bagel Bar",
+      "chunk_text": "GoodFood Hearth Menu Category: Breakfast - Bagel Bar (section: breakfast). Contains 7 items. Dietary options: egg, non-veg, veg. Common allergens noted: chilli, dairy, egg, gluten, pork.\n- Bagel & Cream Cheese (veg, INR 230): Bagel, Cream Cheese. Choose Pretzel or Soft Bagel.\n- Roasted Vegetables Bagel (veg, INR 400): Bagel, Roasted Peppers, Marinated Tomato, Romaine, Confit Cherry Tomato, Red Onion, Arugula, Parmesan Cream, Chives.\n- Egg Salad Sandwich (Bagel) (egg, INR 425): Bagel, Creamy Egg Salad, Marinated Tomato, Romaine, American Cheese, Herb Aioli.\n- Fried Chicken Bagel (non-veg, INR 565): Bagel, Buttermilk & Pickle Juice Brined Chicken, House-Fermented Banana Pepper, Blue Cheese Cream, Hot Sauce.\n- Smoked Salmon Bagel (non-veg, INR 595): Bagel, Smoked Salmon, Pickled Onion, Cucumber Ribbon, Romaine, Caperberries, Cream Cheese, Lemon Zest, Dill.\n- Smoked Ham Bagel (non-veg, INR 490): Bagel, Smoked Ham, Roasted Peppers, Marinated Tomato, Arugula, Provolone, Italian Dressing.\n- Prosciutto And Cream Cheese Bagel (non-veg, INR 550): Bagel, Prosciutto Di Parma, Arugula, Cream Cheese, Truffle Oil.",
+      "item_ids": [
+        "BF-015",
+        "BF-016",
+        "BF-017",
+        "BF-018",
+        "BF-019",
+        "BF-020",
+        "BF-021"
+      ],
+      "item_count": 7
+    },
+    {
+      "chunk_key": "breakfast_beignets",
+      "category": "Breakfast - Beignets",
+      "menu_section": "breakfast",
+      "title": "Breakfast - Beignets",
+      "chunk_text": "GoodFood Hearth Menu Category: Breakfast - Beignets (section: breakfast). Contains 2 items. Dietary options: egg. Common allergens noted: dairy, egg, gluten, nuts.\n- Lemon Curd Beignet (egg, INR 220): Sweet, fluffy, buttery confection concealing a heart of lemon curd cream.\n- Nutella Beignet (egg, INR 265): Sweet, fluffy, buttery confection concealing a heart of Nutella cream.",
+      "item_ids": [
+        "BF-022",
+        "BF-023"
+      ],
+      "item_count": 2
+    },
+    {
+      "chunk_key": "breakfast_sourdough_sandwiches",
+      "category": "Breakfast - Sourdough Sandwiches",
+      "menu_section": "breakfast",
+      "title": "Breakfast - Sourdough Sandwiches",
+      "chunk_text": "GoodFood Hearth Menu Category: Breakfast - Sourdough Sandwiches (section: breakfast). Contains 6 items. Dietary options: non-veg, veg. Common allergens noted: beef, dairy, egg, gluten, nuts, pork.\n- Caprese Sandwich (veg, INR 310): Sourdough, Fresh Mozzarella, Marinated Tomato, Pesto.\n- Pepper Paneer Sandwich (veg, INR 495): Sourdough, Rosemary-Lemon Paneer, Roasted Pepper, Sun-Dried Tomato, Pickled Onion, Pesto, Parmesan, Cream Cheese.\n- Fried Eggs, Bacon & Caramelised Onion Sandwich (non-veg, INR 495): Sourdough, Fried Eggs, Bacon, Caramelised Onion, Chimichurri, Provolone, Herb Aioli.\n- Chicken Club Sandwich (non-veg, INR 470): Sourdough, Smoked Chicken Ham, Romaine, Marinated Tomato, Red Onion, Fried Eggs, Provolone, Parmesan, Cream Cheese.\n- Ham & Cheese Sandwich (non-veg, INR 520): Sourdough, Smoked Ham, Mozzarella, Provolone, Arugula, Herb Aioli.\n- Steak Sandwich (non-veg, INR 595): Sourdough, Smoked Beef, Sautéed Spinach, Grilled Onion, Provolone, Arugula, Chimichurri, Italian Dressing.",
+      "item_ids": [
+        "BF-009",
+        "BF-010",
+        "BF-011",
+        "BF-012",
+        "BF-013",
+        "BF-014"
+      ],
+      "item_count": 6
+    },
+    {
+      "chunk_key": "breakfast_toasties",
+      "category": "Breakfast - Toasties",
+      "menu_section": "breakfast",
+      "title": "Breakfast - Toasties",
+      "chunk_text": "GoodFood Hearth Menu Category: Breakfast - Toasties (section: breakfast). Contains 8 items. Dietary options: egg, non-veg, veg. Common allergens noted: beef, chilli, dairy, egg, gluten, nuts.\n- Bread & Butter Toastie (veg, INR 80): Thick-cut house sourdough toastie griddled with nutty browned butter.\n- Burrata Toastie (veg, INR 320): Sourdough, Burrata, Arugula, Smoked Vinaigrette, Confit Cherry Tomato, Smoked Olive Oil, Black Pepper.\n- Avocado Toastie (veg, INR 295): Sourdough, Ricotta, Avocado, Lemon Dill Dressing, Honey, Dill, Olive Oil.\n- Wild Mushroom Toastie (veg, INR 340): Sourdough, Parmesan Cream, Wild Mushroom, Bocconcini, Truffle Oil, Mesclun, Sea Salt.\n- Danish Blue Toastie (veg, INR 320): Sourdough, Fig Jam, Blue Cheese, Roasted Fig, Walnut, Balsamic Glaze, Chives, Truffle Oil.\n- Wild Mushroom Toastie Soft Egg (egg, INR 340): Sourdough, Parmesan Cream, Wild Mushroom, Soft Boiled Eggs, Truffle Oil, Mesclun, Sea Salt.\n- Turkish Toastie (egg, INR 250): Sourdough, Lemon Yogurt, Soft Boiled Eggs, Chilli Oil, Dill, Basil, Black Pepper.\n- Smoked Beef Toastie (non-veg, INR 380): Sourdough, Cream Cheese, Wholegrain Mustard, Pickled Onion, Smoked Beef.",
+      "item_ids": [
+        "BF-001",
+        "BF-002",
+        "BF-003",
+        "BF-004",
+        "BF-005",
+        "BF-006",
+        "BF-007",
+        "BF-008"
+      ],
+      "item_count": 8
+    },
+    {
+      "chunk_key": "calzones",
+      "category": "Calzones",
+      "menu_section": "dine_in",
+      "title": "Calzones",
+      "chunk_text": "GoodFood Hearth Menu Category: Calzones (section: dine_in). Contains 2 items. Dietary options: non-veg, veg. Common allergens noted: chilli, dairy, gluten.\n- The Classic Calzone (veg, INR 700): Sourdough Stuffed With Ricotta, Fresh Mozzarella, Oregano. Topped With San Marzano Tomato, Mozzarella, Parmesan, Basil, Olive Oil. Served With Marinara And Mint Feta Dip.\n- The Wingman Calzone (non-veg, INR 875): Sourdough Stuffed With Ricotta, Fresh Mozzarella, Smoked Chicken Ham, Hot Sauce, Garlic, Red Onion. Topped With San Marzano Tomato, Mozzarella, Parmesan, Red Paprika, Olive Oil, Parsley. Served With Ranch And Marinara.",
+      "item_ids": [
+        "CAL-001",
+        "CAL-002"
+      ],
+      "item_count": 2
+    },
+    {
+      "chunk_key": "coffees",
+      "category": "Coffees",
+      "menu_section": "dine_in",
+      "title": "Coffees",
+      "chunk_text": "GoodFood Hearth Menu Category: Coffees (section: dine_in). Contains 10 items. Dietary options: egg, veg. Common allergens noted: dairy, egg, gluten.\n- Espresso (veg, INR 170): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Café Latte (veg, INR 230): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Long Black (veg, INR 210): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Cappuccino (veg, INR 220): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Mochaccino (veg, INR 280): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Macchiato (veg, INR 170): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Cortado (veg, INR 200): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Affogato (egg, INR 220): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Iced Latte (veg, INR 230): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.\n- Iced Cappuccino (veg, INR 220): 100% arabica beans, brewed to pair with sourdough. Add Oat Milk +Rs 60.",
+      "item_ids": [
+        "COF-001",
+        "COF-002",
+        "COF-003",
+        "COF-004",
+        "COF-005",
+        "COF-006",
+        "COF-007",
+        "COF-008",
+        "COF-009",
+        "COF-010"
+      ],
+      "item_count": 10
+    },
+    {
+      "chunk_key": "cold_brews_matcha",
+      "category": "Cold Brews & Matcha",
+      "menu_section": "dine_in",
+      "title": "Cold Brews & Matcha",
+      "chunk_text": "GoodFood Hearth Menu Category: Cold Brews & Matcha (section: dine_in). Contains 5 items. Dietary options: veg. Common allergens noted: dairy.\n- Classic Cold Brew (veg, INR 240): 16-Hour Cold-Steeped. Tasting Notes: Dry Fruit, Shiraz, Caramel. Roast: Medium Dark.\n- Iced Matcha Latte (veg, INR 260): Ceremonial iced matcha latte whisked with chilled cow's milk and natural honey.\n- Cold Brew Latte (veg, INR 260): 16-Hour Cold-Steeped Arabica Coffee, Milk.\n- Vietnamese Iced Coffee (veg, INR 280): Cold Brew, Condensed Milk, Rosemary.\n- Ginger Cheong Cold Brew (veg, INR 280): In-House Fermented Lime & Ginger Cheong, Cold Brew, Orange Juice.",
+      "item_ids": [
+        "BEV-003",
+        "BEV-004",
+        "BEV-005",
+        "BEV-006",
+        "BEV-007"
+      ],
+      "item_count": 5
+    },
+    {
+      "chunk_key": "cold_drinks_kombucha",
+      "category": "Cold Drinks & Kombucha",
+      "menu_section": "dine_in",
+      "title": "Cold Drinks & Kombucha",
+      "chunk_text": "GoodFood Hearth Menu Category: Cold Drinks & Kombucha (section: dine_in). Contains 7 items. Dietary options: veg. Common allergens noted: none listed.\n- Water 1L (veg, INR 95): Packaged drinking water 1L.\n- Ginger Ale (veg, INR 160): Chilled ginger ale.\n- Soft Drinks (veg, INR 120): Coke, Sprite, Diet Coke, Thums Up.\n- Yuzu Kombucha (veg, INR 260): Chilled craft kombucha.\n- Cola Kombucha (veg, INR 260): Chilled craft kombucha.\n- Peach Kombucha (veg, INR 260): Chilled craft kombucha.\n- Blueberry Lemonade Kombucha (veg, INR 260): Chilled craft kombucha.",
+      "item_ids": [
+        "CLD-001",
+        "CLD-002",
+        "CLD-003",
+        "CLD-004",
+        "CLD-005",
+        "CLD-006",
+        "CLD-007"
+      ],
+      "item_count": 7
+    },
+    {
+      "chunk_key": "craft_beverages",
+      "category": "Craft Beverages",
+      "menu_section": "dine_in",
+      "title": "Craft Beverages",
+      "chunk_text": "GoodFood Hearth Menu Category: Craft Beverages (section: dine_in). Contains 5 items. Dietary options: veg. Common allergens noted: none listed.\n- Craft Lemonade (veg, INR 220): Lemon Syrup, Lime Juice, Soda, Basil.\n- Raspberry Lemonade (veg, INR 260): Raspberry Coulis, Lemon Syrup, Lime Juice, Soda, Nata De Coco, Basil.\n- Orange Soda (veg, INR 220): Orange Syrup, Lime Juice, Soda, Basil.\n- Dirty Cola (veg, INR 260): Blueberry Coulis, Coke, Lime Salt.\n- Iced Tea (veg, INR 220): Cold Brew Darjeeling Black, Lemon Syrup, Lime Juice, Rosemary.",
+      "item_ids": [
+        "BEV-008",
+        "BEV-009",
+        "BEV-010",
+        "BEV-011",
+        "BEV-012"
+      ],
+      "item_count": 5
+    },
+    {
+      "chunk_key": "deli_cheeses",
+      "category": "Deli - Cheeses",
+      "menu_section": "deli",
+      "title": "Deli - Cheeses",
+      "chunk_text": "GoodFood Hearth Menu Category: Deli - Cheeses (section: deli). Contains 5 items. Dietary options: veg. Common allergens noted: dairy.\n- Fresh Mozzarella (200g) (veg, INR 240): Hand-made fresh cheese made everyday from local cow's milk.\n- Whey Ricotta (200g) (veg, INR 180): Hand-made fresh cheese made everyday from local cow's milk.\n- Burrata (200g) (veg, INR 125): Hand-made fresh cheese made everyday from local cow's milk.\n- Pizza Mozzarella (200g) (veg, INR 250): Hand-made fresh cheese made everyday from local cow's milk.\n- Sour Cream (200g) (veg, INR 180): Hand-made fresh cheese made everyday from local cow's milk.",
+      "item_ids": [
+        "DEL-007",
+        "DEL-008",
+        "DEL-009",
+        "DEL-010",
+        "DEL-011"
+      ],
+      "item_count": 5
+    },
+    {
+      "chunk_key": "deli_regular_breads",
+      "category": "Deli - Regular Breads",
+      "menu_section": "deli",
+      "title": "Deli - Regular Breads",
+      "chunk_text": "GoodFood Hearth Menu Category: Deli - Regular Breads (section: deli). Contains 2 items. Dietary options: veg. Common allergens noted: gluten.\n- Original Bagels (3 Pcs) (veg, INR 160): Soft & chewy, sesame topping, 30% wholewheat.\n- Pretzel Bagels (3 Pcs) (veg, INR 80): Freshly baked pretzel-style bagels.",
+      "item_ids": [
+        "DEL-005",
+        "DEL-006"
+      ],
+      "item_count": 2
+    },
+    {
+      "chunk_key": "deli_sourdough_breads",
+      "category": "Deli - Sourdough Breads",
+      "menu_section": "deli",
+      "title": "Deli - Sourdough Breads",
+      "chunk_text": "GoodFood Hearth Menu Category: Deli - Sourdough Breads (section: deli). Contains 4 items. Dietary options: veg. Common allergens noted: dairy, gluten.\n- Artisanal Sourdough (veg, INR 110): Artisanal naturally leavened sourdough loaf baked daily in our deck oven.\n- Whole Wheat Sourdough (veg, INR 110): Whole wheat naturally leavened sourdough loaf baked fresh daily.\n- Rosemary & Cheddar Cheese Sourdough (veg, INR 80): Aromatic sourdough loaf folded with fresh rosemary and aged cheddar cheese.\n- Honey & Oats Sourdough (veg, INR 80): Soft sourdough loaf lightly sweetened with natural honey and rolled oats.",
+      "item_ids": [
+        "DEL-001",
+        "DEL-002",
+        "DEL-003",
+        "DEL-004"
+      ],
+      "item_count": 4
+    },
+    {
+      "chunk_key": "desserts",
+      "category": "Desserts",
+      "menu_section": "dine_in",
+      "title": "Desserts",
+      "chunk_text": "GoodFood Hearth Menu Category: Desserts (section: dine_in). Contains 6 items. Dietary options: egg, veg, vegan. Common allergens noted: dairy, egg, gluten, nuts.\n- Dark Chocolate Mousse (vegan, INR 400): 55% Dark Chocolate, Coconut Milk, Sea Salt.\n- Classic Cheesecake (veg, INR 400): Buttery Biscuit Crust, Cream Cheese, Whipped Cream, Strawberry Compote.\n- Brik Oven Banoffee Pie (veg, INR 400): Buttery Biscuit Crust, Sliced Bananas, Dulce De Leche, Whipped Cream, Dark Chocolate.\n- Lemon Ricotta Cake (egg, INR 280): Buttery Biscuit Crust, Ricotta, Lemon, Whipped Cream. Served With Lemon Curd.\n- Classic Tiramisu (egg, INR 420): Coffee, Lady Finger Biscuit, Kahlua Liqueur, Mascarpone Cheese, Cocoa Dust.\n- Brownie (egg, INR 250): Dark Chocolate, Walnuts, Sea Salt.",
+      "item_ids": [
+        "DES-001",
+        "DES-002",
+        "DES-003",
+        "DES-004",
+        "DES-005",
+        "DES-006"
+      ],
+      "item_count": 6
+    },
+    {
+      "chunk_key": "dips_dressings",
+      "category": "Dips & Dressings",
+      "menu_section": "dine_in",
+      "title": "Dips & Dressings",
+      "chunk_text": "GoodFood Hearth Menu Category: Dips & Dressings (section: dine_in). Contains 9 items. Dietary options: veg. Common allergens noted: chilli, dairy, egg, nuts.\n- Hot Honey (Side Dip) (veg, INR 80): Sweet-spicy house hot honey drizzle infused with red chillies.\n- Pesto (Side Dip) (veg, INR 80): Fresh basil pesto dip blended with olive oil, garlic, toasted nuts, and aged Parmesan.\n- Marinara (Side Dip) (veg, INR 80): Slow-simmered San Marzano tomato marinara dipping sauce with garlic and basil.\n- Ranch (Side Dip) (veg, INR 80): Creamy herb ranch dipping sauce made with buttermilk, sour cream, mayo, and dill.\n- Blue Cheese Dip (Side Dip) (veg, INR 80): Rich crumbled blue cheese dipping sauce blended with cream and herbs.\n- Hot Sauce (Side Dip) (veg, INR 80): Tangy house fermented chilli hot sauce side dip.\n- Mint Feta Dip (Side Dip) (veg, INR 80): Whipped fresh mint and Greek-style feta cheese dipping sauce.\n- Chilli Garlic Oil (Side Dip) (veg, INR 80): Extra-virgin olive oil infused with toasted garlic and red chilli flakes.\n- Smoked Oil (Side Dip) (veg, INR 80): House wood-smoked olive oil drizzle for crusts and salads.",
+      "item_ids": [
+        "DIP-001",
+        "DIP-002",
+        "DIP-003",
+        "DIP-004",
+        "DIP-005",
+        "DIP-006",
+        "DIP-007",
+        "DIP-008",
+        "DIP-009"
+      ],
+      "item_count": 9
+    },
+    {
+      "chunk_key": "focaccia_sandwiches",
+      "category": "Focaccia Sandwiches",
+      "menu_section": "focaccia_lunch",
+      "title": "Focaccia Sandwiches",
+      "chunk_text": "GoodFood Hearth Menu Category: Focaccia Sandwiches (section: focaccia_lunch). Contains 6 items. Dietary options: non-veg, veg. Common allergens noted: dairy, egg, gluten, nuts, pork.\n- Halloumi & Fig Focaccia (veg, INR 445): Olive Oil, Fig Preserve, Rucola, Smoked Vinaigrette, Halloumi, Balsamic Roasted Fig, Pomegranate Molasses, Pistachio.\n- Paneer & Marinara Focaccia (veg, INR 445): Olive Oil, Rucola, Smoked Vinaigrette, Rosemary Lemon Paneer, Marinara, Buffalo Stracciatella, Basil.\n- Smoked Chicken & Roasted Pepper Focaccia (non-veg, INR 545): Olive Oil, Caramelised Onion Cream Cheese, Roasted Bell Peppers, Rucola, Smoked Vinaigrette, Smoked Chicken Ham, Buffalo Stracciatella, Balsamic Reduction.\n- Chicken Parmigiana Focaccia (non-veg, INR 545): Olive Oil, Parmesan Cream, Fried Chicken, Marinara, Buffalo Stracciatella, Basil.\n- Sausage & Mustard Focaccia (non-veg, INR 645): Olive Oil, Parmesan Cream, Smoked Salsiccia, Pickled Onion, Balsamic Reduction, Wholegrain Mustard, Parsley.\n- Mortadella Focaccia (non-veg, INR 645): Olive Oil, Pesto Genovese, Parmesan, Mortadella, Buffalo Stracciatella, Wild Honey, Pistachio.",
+      "item_ids": [
+        "FOC-001",
+        "FOC-002",
+        "FOC-003",
+        "FOC-004",
+        "FOC-005",
+        "FOC-006"
+      ],
+      "item_count": 6
+    },
+    {
+      "chunk_key": "garlic_breads",
+      "category": "Garlic Breads",
+      "menu_section": "dine_in",
+      "title": "Garlic Breads",
+      "chunk_text": "GoodFood Hearth Menu Category: Garlic Breads (section: dine_in). Contains 3 items. Dietary options: veg. Common allergens noted: dairy, gluten.\n- Garlic Bread (veg, INR 190): Sourdough, Garlic, Garlic Butter, Garlic Flakes, Oregano. Served with marinara dip.\n- Garlic Bread With Cheese (veg, INR 250): Sourdough, Garlic, Mozzarella, Garlic Butter, Garlic Flakes, Oregano. Served with marinara dip.\n- Roasted Pepper, Basil, & Feta Garlic Bread (veg, INR 320): Sourdough, Garlic, Mozzarella, Roasted Pepper, Garlic Butter, Feta, Garlic Flakes, Oregano, Basil. Served with marinara dip.",
+      "item_ids": [
+        "APP-001",
+        "APP-002",
+        "APP-003"
+      ],
+      "item_count": 3
+    },
+    {
+      "chunk_key": "salads",
+      "category": "Salads",
+      "menu_section": "dine_in",
+      "title": "Salads",
+      "chunk_text": "GoodFood Hearth Menu Category: Salads (section: dine_in). Contains 7 items. Dietary options: egg, non-veg, veg. Common allergens noted: chilli, dairy, egg, gluten, nuts.\n- Smoked Beetroot Salad (veg, INR 390): Spinach, Arugula, Lemon Dill Dressing, Smoked Beetroot, Red Onion, Goat Cheese, Walnut, Truffle Oil.\n- Smoked Vinaigrette Salad (veg, INR 350): Lollo Rosso, Romaine, Smoked Vinaigrette, Confit Cherry Tomato, Bell Pepper, Red Onion, Feta, Walnut, Green Olive, Parmesan.\n- Panzanella (veg, INR 400): Burrata, Arugula, Smoked Vinaigrette, Toasted Sourdough, Roasted Apple, Red Onion, Basil, Almond.\n- Burrata & Fig Salad (veg, INR 395): Burrata, Fig, Arugula, Smoked Vinaigrette, Fig Jam, Red Paprika, Balsamic Glaze, Walnut, Basil, Chilli Oil, Sea Salt.\n- Caesar Salad (Classic) (egg, INR 295): Romaine, Classic Caesar Dressing, Sun-dried Tomato, Black Olive, Parmesan, Croutons.\n- Caesar Salad With Chicken & Onion (non-veg, INR 360): Romaine, Classic Caesar Dressing, Roasted Chicken, Red Onion, Parmesan, Croutons.\n- Smoked Salmon Salad (non-veg, INR 490): Romaine, Arugula, Avocado, Lemon Dill Dressing, Smoked Salmon, Confit Cherry Tomato, Red Onion, Red Paprika, Ricotta, Almond, Caperberries.",
+      "item_ids": [
+        "SAL-001",
+        "SAL-002",
+        "SAL-003",
+        "SAL-004",
+        "SAL-005",
+        "SAL-006",
+        "SAL-007"
+      ],
+      "item_count": 7
+    },
+    {
+      "chunk_key": "shakes",
+      "category": "Shakes",
+      "menu_section": "dine_in",
+      "title": "Shakes",
+      "chunk_text": "GoodFood Hearth Menu Category: Shakes (section: dine_in). Contains 7 items. Dietary options: egg, veg. Common allergens noted: dairy, egg, gluten, nuts.\n- Cold Coffee Shake (veg, INR 300): Cold Brew Coffee, Ice Cream, Dark Chocolate, Chocolate Sauce, Whipped Cream.\n- Million Dollar Shake (veg, INR 340): Strawberry, Nutella, Ferrero Rocher, Ice Cream, Chocolate Sauce, Whipped Cream, Dark Chocolate.\n- Oreo-Licious (veg, INR 310): Vanilla Oreo, Chocolate Oreo, Ice Cream, Chocolate Sauce, Whipped Cream.\n- High On Caramel (veg, INR 320): Dulce De Leche, Peanut Butter, Ice Cream, Caramel Sauce, Whipped Cream, Wafer.\n- Nutty But Nice (veg, INR 320): Peanut Butter, Vanilla Oreo, Chocolate Oreo, Ice Cream, Chocolate Sauce, Whipped Cream, Wafer.\n- The Big Bang Shake (egg, INR 340): Chocolate Brownie, Chocolate Fudge, Nutella, Ice Cream, Chocolate Sauce, Whipped Cream, Dark Chocolate.\n- Cookie Monster (egg, INR 300): Chocochip Cookie, Ice Cream, Chocolate Sauce, Whipped Cream, Cookie Crumbs.",
+      "item_ids": [
+        "SHK-001",
+        "SHK-002",
+        "SHK-003",
+        "SHK-004",
+        "SHK-005",
+        "SHK-006",
+        "SHK-007"
+      ],
+      "item_count": 7
+    },
+    {
+      "chunk_key": "signature_hot_chocolates",
+      "category": "Signature Hot Chocolates",
+      "menu_section": "dine_in",
+      "title": "Signature Hot Chocolates",
+      "chunk_text": "GoodFood Hearth Menu Category: Signature Hot Chocolates (section: dine_in). Contains 2 items. Dietary options: veg. Common allergens noted: dairy, nuts.\n- Belgian Hot Chocolate (veg, INR 350): Made with 54.5% Belgian Dark Chocolate (Callebaut Couverture).\n- Nutella Hot Chocolate (veg, INR 390): Made with 54.5% Belgian Dark Chocolate and Nutella.",
+      "item_ids": [
+        "BEV-001",
+        "BEV-002"
+      ],
+      "item_count": 2
+    },
+    {
+      "chunk_key": "small_bites",
+      "category": "Small Bites",
+      "menu_section": "dine_in",
+      "title": "Small Bites",
+      "chunk_text": "GoodFood Hearth Menu Category: Small Bites (section: dine_in). Contains 7 items. Dietary options: egg, non-veg, veg. Common allergens noted: chilli, dairy, egg, gluten, nuts.\n- Salted French Fries (veg, INR 310): Classic salted crispy French fries.\n- Parmesan Garlic French Fries (veg, INR 350): Parmesan, Garlic, Italian Seasoning, Parsley.\n- Burrata And Salsa Verde (veg, INR 300): Burrata, Sourdough Toast, Pesto, Walnuts, Chilli Oil.\n- Mamma's Ricotta Bombs (veg, INR 350): Ricotta, Parmesan, Parsley, Basil, Marinara Dip.\n- Mozzarella Fritta (egg, INR 380): Mozzarella, Panko, Parmesan, Parsley, Basil, Marinara Dip.\n- Chicken Wings (Marinara) (non-veg, INR 445): Marinara Sauce, Served With Sour Cream.\n- Chicken Wings (Hot Sauce) (non-veg, INR 425): Crispy chicken wings tossed in house fiery hot sauce, served with cool ranch dip.",
+      "item_ids": [
+        "SMB-001",
+        "SMB-002",
+        "SMB-003",
+        "SMB-004",
+        "SMB-005",
+        "SMB-006",
+        "SMB-007"
+      ],
+      "item_count": 7
+    },
+    {
+      "chunk_key": "stuffed_garlic_breads",
+      "category": "Stuffed Garlic Breads",
+      "menu_section": "dine_in",
+      "title": "Stuffed Garlic Breads",
+      "chunk_text": "GoodFood Hearth Menu Category: Stuffed Garlic Breads (section: dine_in). Contains 5 items. Dietary options: non-veg, veg. Common allergens noted: chilli, dairy, gluten.\n- Hot Honey Four Cheese Stuffed Garlic Bread (veg, INR 350): Four Cheese Stuffed Sourdough, Mozzarella, Garlic, Hot Honey, Parsley. Served with marinara dip.\n- Jalapeño Cream Cheese, Corn, & Chilli Stuffed Garlic Bread (veg, INR 350): Jalapeño Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Corn, Bird's Eye Chilli, Parsley. Served with marinara dip.\n- Caramelised Onion, Mushroom, & Basil Stuffed Garlic Bread (veg, INR 350): Caramelised Onion, Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Mushroom, Black Olive, Oregano, Basil. Served with marinara dip.\n- Jalapeño Cream Cheese, Chicken, & Corn Stuffed Garlic Bread (non-veg, INR 390): Jalapeño Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Roasted Chicken, Corn, Bird's Eye Chilli, Parsley. Served with marinara dip.\n- Caramelised Onion, Smoked Chicken, & Olives Stuffed Garlic Bread (non-veg, INR 390): Caramelised Onion Cream Cheese Stuffed Sourdough, Mozzarella, Garlic, Smoked Chicken Ham, Black Olive, Oregano, Basil. Served with marinara dip.",
+      "item_ids": [
+        "APP-004",
+        "APP-005",
+        "APP-006",
+        "APP-007",
+        "APP-008"
+      ],
+      "item_count": 5
+    },
+    {
+      "chunk_key": "sundaes",
+      "category": "Sundaes",
+      "menu_section": "dine_in",
+      "title": "Sundaes",
+      "chunk_text": "GoodFood Hearth Menu Category: Sundaes (section: dine_in). Contains 4 items. Dietary options: egg, veg. Common allergens noted: dairy, egg, gluten, nuts.\n- Caramello Sundae (veg, INR 340): Vanilla Ice Cream, Biscuit Crumbs, Dulce De Leche, Banana, Caramel Sauce, Chocolate Wafer.\n- BBC - Biscuit, Berry & Cheese Sundae (veg, INR 370): Vanilla Ice Cream, Biscuit Crumbs, Cream Cheese, Berry Compote, Lotus Biscoff, Mint.\n- Café Kahlua Sundae (egg, INR 300): Vanilla Ice Cream, Mascarpone, Coffee, Kahlua Liqueur, Lady Finger Biscuit, Cocoa Dust.\n- Brownie Sundae (egg, INR 320): Vanilla Ice Cream, Fudgy Walnut Brownie, Chocolate Sauce, Roasted Almond.",
+      "item_ids": [
+        "SUN-001",
+        "SUN-002",
+        "SUN-003",
+        "SUN-004"
+      ],
+      "item_count": 4
+    },
+    {
+      "chunk_key": "vegan_garlic_breads",
+      "category": "Vegan Garlic Breads",
+      "menu_section": "vegan",
+      "title": "Vegan Garlic Breads",
+      "chunk_text": "GoodFood Hearth Menu Category: Vegan Garlic Breads (section: vegan). Contains 3 items. Dietary options: vegan. Common allergens noted: gluten, nuts.\n- Vegan Garlic Bread (vegan, INR 190): Sourdough, Garlic, Smoked Olive Oil, Garlic Flakes, Oregano.\n- Vegan Garlic Bread With Cheese (vegan, INR 250): Sourdough, Garlic, Vegan Mozzarella (cashew-based), Smoked Olive Oil, Garlic Flakes, Oregano.\n- Vegan Roasted Pepper, Basil And Feta Garlic Bread (vegan, INR 340): Sourdough, Garlic, Vegan Mozzarella, Roasted Pepper, Smoked Olive Oil, Vegan Feta, Garlic Flakes, Oregano, Basil.",
+      "item_ids": [
+        "VGN-003",
+        "VGN-004",
+        "VGN-005"
+      ],
+      "item_count": 3
+    },
+    {
+      "chunk_key": "vegan_pizzas",
+      "category": "Vegan Pizzas",
+      "menu_section": "vegan",
+      "title": "Vegan Pizzas",
+      "chunk_text": "GoodFood Hearth Menu Category: Vegan Pizzas (section: vegan). Contains 6 items. Dietary options: vegan. Common allergens noted: chilli, gluten, nuts.\n- Vegan Margherita (vegan, INR 365): San Marzano Tomato, Basil, Vegan Mozzarella (cashew-based), Olive Oil\n- Vegan Red Cotta (vegan, INR 420): San Marzano Tomato, Vegan Mozzarella, Red Pepper, Garlic, Spinach, Vegan Feta, Olive Oil\n- Vegan Marinara (vegan, INR 280): San Marzano Tomato, Garlic, Black Olive, Arugula, Olive Oil (No Mozzarella Pizza)\n- Vegan Anna Pizza (vegan, INR 465): San Marzano Tomato, Vegan Mozzarella, Red Pepper, Jalapeño, Red Onion, Garlic, Sun-Dried Tomato, Vegan Feta, Olive Oil\n- Vegan Massive Vibe (vegan, INR 440): San Marzano Tomato, Vegan Mozzarella, Spinach, Sun-Dried Tomato, Black Olive, Sautéed Mushroom, Olive Oil\n- Vegan Briks Farmhouse (vegan, INR 420): San Marzano Tomato, Basil, Vegan Mozzarella, Red Onion, Tomato, Garlic, Jalapeño, Black Olive, Red Pepper, Sautéed Mushroom, Olive Oil",
+      "item_ids": [
+        "VGN-006",
+        "VGN-007",
+        "VGN-008",
+        "VGN-009",
+        "VGN-010",
+        "VGN-011"
+      ],
+      "item_count": 6
+    },
+    {
+      "chunk_key": "vegan_salads",
+      "category": "Vegan Salads",
+      "menu_section": "vegan",
+      "title": "Vegan Salads",
+      "chunk_text": "GoodFood Hearth Menu Category: Vegan Salads (section: vegan). Contains 2 items. Dietary options: vegan. Common allergens noted: nuts.\n- Vegan Smoked Beetroot Salad (vegan, INR 390): Spinach, Arugula, Lemon Dill Dressing, Smoked Beetroot, Red Onion, Vegan Feta, Walnut, Truffle Oil.\n- Vegan Smoked Vinaigrette Salad (vegan, INR 350): Lollo Rosso, Romaine, Smoked Vinaigrette, Confit Cherry Tomato, Bell Pepper, Red Onion, Vegan Feta, Walnut, Green Olive.",
+      "item_ids": [
+        "VGN-001",
+        "VGN-002"
+      ],
+      "item_count": 2
+    },
+    {
+      "chunk_key": "wine_by_the_bottle",
+      "category": "Wine - By The Bottle",
+      "menu_section": "wine",
+      "title": "Wine - By The Bottle",
+      "chunk_text": "GoodFood Hearth Menu Category: Wine - By The Bottle (section: wine). Contains 13 items. Dietary options: veg. Common allergens noted: sulfites.\n- KRSMA Sauvignon Blanc (veg, INR 3000): Sauvignon Blanc | Hampi Hills, India\n- Little James Basket Press Saint Cosme (White) (veg, INR 4600): Sauvignon Blanc - Viognier - Muscat of Alexandria | Pays d'Oc, France\n- Grover La Reserve Blanc (veg, INR 1900): Viognier | Bangalore, India\n- M.A.N Family Wines Padstal Chardonnay (veg, INR 3400): Chardonnay | Coastal Region, South Africa\n- Tenuta Sant Antonio Scaia Chardonnay (veg, INR 4800): Garganega - Chardonnay | Veneto, Italy\n- Little James Basket Press Saint Cosme (Red) (veg, INR 4600): Grenache | Vin de France, France\n- KRSMA Cabernet Sauvignon (veg, INR 3700): Cabernet Sauvignon | Bangalore, India\n- Tenuta Sant Antonio Scaia Corvina (veg, INR 4800): Corvina | Veneto, Italy\n- M.A.N Family Wines Bosstok Pinotage (veg, INR 3400): Pinotage | Coastal Region, South Africa\n- Saint Clair Marlborough Pinot Noir (veg, INR 5000): Pinot Noir | Marlborough, New Zealand\n- Querciabella Chianti Classico (veg, INR 8500): Sangiovese | Chianti, Italy\n- Collavini Il Grigio Prosecco (veg, INR 5000): Pinot Gris - Pinot Grigio - Chardonnay | Friuli-Venezia Giulia, Italy\n- Chandon Brut (veg, INR 3000): Pinot Meunier - Pinot Noir - Chardonnay | California, United States",
+      "item_ids": [
+        "WIN-027",
+        "WIN-028",
+        "WIN-029",
+        "WIN-030",
+        "WIN-031",
+        "WIN-032",
+        "WIN-033",
+        "WIN-034",
+        "WIN-035",
+        "WIN-036",
+        "WIN-037",
+        "WIN-038",
+        "WIN-039"
+      ],
+      "item_count": 13
+    },
+    {
+      "chunk_key": "wine_cocktails_sparkling",
+      "category": "Wine - Cocktails & Sparkling",
+      "menu_section": "wine",
+      "title": "Wine - Cocktails & Sparkling",
+      "chunk_text": "GoodFood Hearth Menu Category: Wine - Cocktails & Sparkling (section: wine). Contains 10 items. Dietary options: veg. Common allergens noted: sulfites.\n- Sangria White (veg, INR 450): Sangria with our house white wine\n- Sangria Rose (veg, INR 450): Sangria with our house rose wine\n- Sangria Red (veg, INR 450): Sangria with our house red wine\n- Viola (veg, INR 599): House white, passion fruit, butterfly pea tea\n- Mela (veg, INR 599): House white, green apple juice, earl grey, orange, rosemary, lime\n- Marina (veg, INR 599): House white, triple sec, spiced blueberry compote, white pear, kafir lime\n- Brulé (Mulled Wine) (veg, INR 599): House red, spice mix, maple syrup, orange, spiced black raisins\n- Rossa (veg, INR 599): House red, rosemary, orange, triple sec, spices\n- Mimosa (veg, INR 599): Sparkling wine, mulled orange, orange juice\n- Bellini (veg, INR 599): Sparkling wine, pear, peach juice",
+      "item_ids": [
+        "WIN-007",
+        "WIN-008",
+        "WIN-009",
+        "WIN-010",
+        "WIN-011",
+        "WIN-012",
+        "WIN-013",
+        "WIN-014",
+        "WIN-015",
+        "WIN-016"
+      ],
+      "item_count": 10
+    },
+    {
+      "chunk_key": "wine_house_wines",
+      "category": "Wine - House Wines",
+      "menu_section": "wine",
+      "title": "Wine - House Wines",
+      "chunk_text": "GoodFood Hearth Menu Category: Wine - House Wines (section: wine). Contains 10 items. Dietary options: veg. Common allergens noted: sulfites.\n- Hardys Chardonnay (veg, INR 450): Chardonnay | Adelaide Hills, Australia\n- El Volquete Verdejo (veg, INR 450): Verdejo | Toro, Spain\n- Sula Riesling (veg, INR 375): Riesling | Nashik, India\n- The Daily Dose Sauvignon Blanc (veg, INR 450): Sauvignon Blanc | Nashik, India\n- Hardys Shiraz (veg, INR 450): Shiraz | Langhorne Creek, Australia\n- El Volquete Tempranillo (veg, INR 450): Tempranillo | Toro, Spain\n- Sula Shiraz Cabernet (veg, INR 375): Shiraz - Cabernet Sauvignon | Nashik, India\n- The Daily Dose Cabernet Sauvignon (veg, INR 450): Cabernet Sauvignon | Solapur, India\n- The Wolftrap Rose (veg, INR 650): Shiraz - Grenache - Cinsaut | Franschhoek, South Africa\n- Grover Art Collection Rose (veg, INR 375): Shiraz | Bangalore, India",
+      "item_ids": [
+        "WIN-017",
+        "WIN-018",
+        "WIN-019",
+        "WIN-020",
+        "WIN-021",
+        "WIN-022",
+        "WIN-023",
+        "WIN-024",
+        "WIN-025",
+        "WIN-026"
+      ],
+      "item_count": 10
+    },
+    {
+      "chunk_key": "wine_moonshine_meads",
+      "category": "Wine - Moonshine Meads",
+      "menu_section": "wine",
+      "title": "Wine - Moonshine Meads",
+      "chunk_text": "GoodFood Hearth Menu Category: Wine - Moonshine Meads (section: wine). Contains 6 items. Dietary options: veg. Common allergens noted: chilli, sulfites.\n- Moonshine Apple Mead (veg, INR 350): Craft mead (drink better, not bitter). Served to patrons 21+ only.\n- Moonshine Coffee Mead (veg, INR 350): Craft mead (drink better, not bitter). Served to patrons 21+ only.\n- Moonshine Hopped Mead (veg, INR 350): Craft mead (drink better, not bitter). Served to patrons 21+ only.\n- Moonshine Traditional Mead (veg, INR 350): Craft mead (drink better, not bitter). Served to patrons 21+ only.\n- Moonshine Guava Chilli Mead (veg, INR 350): Craft mead (drink better, not bitter). Served to patrons 21+ only.\n- Moonshine Grilled Pineapple Mead (veg, INR 350): Craft mead (drink better, not bitter). Served to patrons 21+ only.",
+      "item_ids": [
+        "WIN-001",
+        "WIN-002",
+        "WIN-003",
+        "WIN-004",
+        "WIN-005",
+        "WIN-006"
+      ],
+      "item_count": 6
+    },
+    {
+      "chunk_key": "wood_fired_sourdough_pizzas",
+      "category": "Wood-Fired Sourdough Pizzas",
+      "menu_section": "dine_in",
+      "title": "Wood-Fired Sourdough Pizzas",
+      "chunk_text": "GoodFood Hearth Menu Category: Wood-Fired Sourdough Pizzas (section: dine_in). Contains 28 items. Dietary options: non-veg, veg. Common allergens noted: beef, chilli, dairy, gluten, nuts, pork.\n- Margherita (veg, INR 365): San Marzano Tomato, Basil, Parmesan, Fresh Mozzarella, Olive Oil\n- Margherita 2.0 (veg, INR 420): San Marzano Tomato, Fresh Mozzarella, Provolone, Parmesan, Bocconcini, Basil, Olive Oil\n- Marinara (veg, INR 280): San Marzano Tomato, Black Olive, Garlic, Arugula, Parmesan, Sea Salt, Olive Oil (No Mozzarella Pizza)\n- The Anna (veg, INR 420): San Marzano Tomato, Mozzarella, Red Onion, Red Pepper, Garlic, Jalapeño, Sun-Dried Tomato, Feta, Olive Oil\n- Quattro Formaggi (veg, INR 435): San Marzano Tomato, Mozzarella, Provolone, Blue Cheese, Parmesan\n- Smokey Marzano (veg, INR 420): San Marzano Tomato, Mozzarella, Sun-Dried Tomato, Garlic, Feta, Olive Oil\n- Red-Cotta (veg, INR 420): San Marzano Tomato, Mozzarella, Spinach, Red Pepper, Garlic, Feta, Olive Oil\n- Hawaiian (veg, INR 420): San Marzano Tomato, Mozzarella, Smoked Pineapple, Red Onion, Jalapeño, Olive Oil\n- Farm House (veg, INR 420): San Marzano Tomato, Basil, Mozzarella, Red Onion, Tomato, Red Pepper, Jalapeño, Black Olive, Sautéed Mushroom, Garlic, Parmesan, Olive Oil\n- Shrooms (Veg) (veg, INR 450): San Marzano Tomato, Mozzarella, Sautéed Mushroom, Arugula, Goat Cheese, Truffle Oil\n- Massive Vibe (veg, INR 440): San Marzano Tomato, Mozzarella, Spinach, Black Olive, Sun-Dried Tomato, Sautéed Mushroom, Olive Oil\n- Diavola (Veg) (veg, INR 465): San Marzano Tomato, Basil, Mozzarella, Grilled Baby Eggplant, Sun-Dried Tomato, Bird's Eye Chilli, Green Chilli, Garlic, Feta, Olive Oil\n- Stracciatello (veg, INR 420): San Marzano Tomato, Mozzarella, Confit Cherry Tomato, Pesto, Stracciatella\n- Paneer In A Mood (veg, INR 420): San Marzano Tomato, Basil, Mozzarella, Rosemary Lemon Paneer, Blue Cheese, Red Onion, House-Fermented Banana Pepper, Garlic, Olive Oil\n- Popeye's Paneer (veg, INR 420): San Marzano Tomato, Mozzarella, Spinach, Rosemary Lemon Paneer, Garlic Flakes, Olive Oil\n- Cabo (veg, INR 420): San Marzano Tomato, Mozzarella, Corn, Red Paprika, Red Onion, Garlic Flakes, Chimichuri, Sour Cream, Olive Oil\n- Bird In Hand (non-veg, INR 420): San Marzano Tomato, Mozzarella, Roasted Chicken, Red Onion, Bird's Eye Chilli, Blue Cheese Cream, Olive Oil\n- Popeye & Olive Oyl (non-veg, INR 420): San Marzano Tomato, Mozzarella, Roasted Chicken, Spinach, Red Onion, Olive Oil\n- Smoked Chicken & Mushroom (non-veg, INR 460): San Marzano Tomato, Basil, Mozzarella, Smoked Chicken Ham, Button Mushroom, Caramelised Onion, Bird's Eye Chilli, Garlic, Olive Oil\n- BBQ Chicken (non-veg, INR 420): San Marzano Tomato, Mozzarella, BBQ Chicken, Red Onion, Jalapeño, Garlic, Parmesan, Sour Cream, Parsley, Olive Oil\n- Ultra Marine (non-veg, INR 480): San Marzano Tomato, Mozzarella, Prawns, Squid, Confit Cherry Tomato, Garlic, Basil, Parsley, Chilli Oil\n- Pepperoni (non-veg, INR 535): San Marzano Tomato, Mozzarella, Pepperoni\n- Streaking Pigs (non-veg, INR 535): San Marzano Tomato, Mozzarella, Crispy Bacon, Caramelised Onion\n- Oink! Oink! (non-veg, INR 595): San Marzano Tomato, Mozzarella, Bacon, Pepperoni, Italian Sausage, Smoked Ham, Parsley\n- OG (non-veg, INR 575): San Marzano Tomato, Mozzarella, Bacon, Pepperoni\n- Diavola (Non-Veg) (non-veg, INR 575): San Marzano Tomato, Basil, Mozzarella, Pepperoni, Jalapeño, Red Onion, Bird's Eye Chilli, Garlic\n- Shrooms (Non-Veg) (non-veg, INR 575): San Marzano Tomato, Mozzarella, Sautéed Mushroom, Arugula, Prosciutto Di Parma, Goat Cheese, Truffle Oil\n- Chimi Toro (non-veg, INR 480): San Marzano Tomato, Mozzarella, In-House Smoked Beef, Red Onion, Confit Cherry Tomato, Chimichurri, Chilli Garlic Oil",
+      "item_ids": [
+        "PIZ-001",
+        "PIZ-002",
+        "PIZ-003",
+        "PIZ-004",
+        "PIZ-005",
+        "PIZ-006",
+        "PIZ-007",
+        "PIZ-008",
+        "PIZ-009",
+        "PIZ-010",
+        "PIZ-011",
+        "PIZ-012",
+        "PIZ-013",
+        "PIZ-014",
+        "PIZ-015",
+        "PIZ-016",
+        "PIZ-017",
+        "PIZ-018",
+        "PIZ-019",
+        "PIZ-020",
+        "PIZ-021",
+        "PIZ-022",
+        "PIZ-023",
+        "PIZ-024",
+        "PIZ-025",
+        "PIZ-026",
+        "PIZ-027",
+        "PIZ-028"
+      ],
+      "item_count": 28
+    }
+  ]
+}
