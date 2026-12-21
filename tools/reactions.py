@@ -122,18 +122,6 @@ def react_to_message(
                     _log_blocked(cur, message_id, who, rkey, emoji, channel, reason, note)
                     return ok_response({"applied": False, "blocked_by_policy": True, "policy_note": note, "emoji": emoji}, thought_note=note)
 
-                cur.execute(
-                    """
-                    SELECT COUNT(*) AS cnt FROM support_tickets
-                    WHERE user_id = %s AND status IN ('OPEN', 'ESCALATED') AND severity IN ('high', 'critical')
-                    """,
-                    (msg["user_id"],),
-                )
-                if cur.fetchone()["cnt"] > 0:
-                    note = "Blocked: guest has an open high-severity support ticket."
-                    _log_blocked(cur, message_id, who, rkey, emoji, channel, reason, note)
-                    return ok_response({"applied": False, "blocked_by_policy": True, "policy_note": note, "emoji": emoji}, thought_note=note)
-
                 if msg.get("sentiment") == "negative" or COMPLAINT_RE.search(text):
                     note = "Blocked: reactions suppressed on complaints/negative sentiment."
                     _log_blocked(cur, message_id, who, rkey, emoji, channel, reason, note)

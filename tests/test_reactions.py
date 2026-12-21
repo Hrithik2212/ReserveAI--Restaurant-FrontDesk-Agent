@@ -68,13 +68,12 @@ def test_reaction_blocked_in_support_mode():
         _cleanup_msg(mid)
 
 
-def test_reaction_blocked_when_open_high_severity_ticket_exists():
-    # Divya (+919845066666) has open ESCALATED high-severity ticket TK-2049.
+def test_reaction_allowed_in_concierge_despite_other_open_ticket():
+    # Divya (+919845066666) has open ESCALATED high-severity ticket TK-2049 from another thread.
     mid = _make_temp_message("+919845066666", "concierge", "concierge", "Okay noted", "neutral")
     try:
         r = react_to_message(mid, "fire")
-        assert r["ok"] and r["data"]["applied"] is False and r["data"]["blocked_by_policy"] is True
-        assert "ticket" in r["data"]["policy_note"].lower()
+        assert r["ok"] and r["data"]["applied"] is True and r["data"]["blocked_by_policy"] is False
     finally:
         _cleanup_msg(mid)
 
