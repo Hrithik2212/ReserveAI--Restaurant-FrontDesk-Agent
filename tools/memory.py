@@ -8,7 +8,7 @@ from pgvector import Vector
 
 from db import get_conn
 from retrieval.embeddings import EMBEDDING_DIM, EMBEDDING_MODEL, EmbeddingError, embed_text
-from .common import err_response, ok_response, resolve_user, serialize_row
+from .common import err_response, is_uuid, ok_response, resolve_user, serialize_row
 
 
 def recall_memory(
@@ -150,3 +150,80 @@ def save_memory(
         {"saved": True, "memory": row, "embedded": emb_vec is not None},
         thought_note=f"Saved {category} memory for '{subject}' (embedded={'yes' if emb_vec is not None else 'no'}).",
     )
+
+
+def list_memories(
+    user_id: str,
+    include_inactive: bool = False,
+) -> dict[str, Any]:
+    """Return all stored memories and the Peer Card summary for a guest."""
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            user = resolve_user(cur, user_id)
+            if not user:
+                return err_response(f"Unknown user: {user_id}")
+            uid = str(user["id"])
+
+            if include_inactive:
+                cur.execute(
+                    """
+                    SELECT id::text AS id, subject, category, content,
+                           confidence, status, created_at
+                    FROM memories
+                    WHERE user_id = %s
+                    ORDER BY created_at DESC
+                    """,
+                    (uid,),
+                )
+            else:
+                cur.execute(
+                    """
+                    SELECT id::text AS id, subject, category, content,
+                           confidence, status, created_at
+                    FROM memories
+                    WHERE user_id = %s AND status = 'active'
+                    ORDER BY created_at DESC
+                    """,
+                    (uid,),
+                )
+            mems = [serialize_row(m) for m in cur.fetchall()]
+
+            cur.execute("SELECT * FROM peer_cards WHERE user_id = %s", (uid,))
+            peer_card = cur.fetchone()
+
+    return ok_response(
+        {
+            "user_id": uid,
+            "memories": mems,
+            "peer_card": serialize_row(peer_card) if peer_card else {},
+        }
+    )
+
+
+def delete_memory(user_id: str, memory_id: str) -> dict[str, Any]:
+    """Permanently delete a single memory owned by the given user."""
+    if not is_uuid(memory_id):
+        return err_response(f"Invalid memory id: {memory_id}")
+
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            user = resolve_user(cur, user_id)
+            if not user:
+                return err_response(f"Unknown user: {user_id}")
+            uid = str(user["id"])
+
+            cur.execute(
+                """
+                DELETE FROM memories
+                WHERE id = %s AND user_id = %s
+                RETURNING id::text AS id
+                """,
+                (memory_id, uid),
+            )
+            deleted = cur.fetchone()
+            if not deleted:
+                return err_response("Memory not found for this user")
+
+            cur.execute("UPDATE peer_cards SET updated_at = NOW() WHERE user_id = %s", (uid,))
+
+    return ok_response({"deleted": True, "id": deleted["id"]})

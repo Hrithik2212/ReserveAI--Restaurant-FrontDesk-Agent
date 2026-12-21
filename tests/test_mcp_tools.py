@@ -54,6 +54,41 @@ def test_memory_save_and_recall_via_dispatcher():
                 cur.execute("DELETE FROM memories WHERE id = %s", (mem_id,))
 
 
+def test_memory_list_and_delete():
+    from tools.memory import delete_memory, list_memories
+
+    s = dispatch_tool("save_memory", {
+        "user_id": "+919845011111",
+        "subject": "self",
+        "category": "test_note",
+        "content": "Temporary memory to verify list and delete.",
+    })
+    assert s["ok"] and s["data"]["saved"] is True
+    mem_id = s["data"]["memory"]["id"]
+
+    try:
+        listed = list_memories("+919845011111")
+        assert listed["ok"] is True
+        assert any(m["id"] == mem_id for m in listed["data"]["memories"])
+
+        bad_uuid = delete_memory("+919845011111", "not-a-uuid")
+        assert bad_uuid["ok"] is False
+
+        wrong_owner = delete_memory("+919845066666", mem_id)
+        assert wrong_owner["ok"] is False
+
+        deleted = delete_memory("+919845011111", mem_id)
+        assert deleted["ok"] is True and deleted["data"]["deleted"] is True
+
+        after = list_memories("+919845011111")
+        assert after["ok"] is True
+        assert all(m["id"] != mem_id for m in after["data"]["memories"])
+    finally:
+        with get_conn() as conn:
+            with conn.cursor() as cur:
+                cur.execute("DELETE FROM memories WHERE id = %s", (mem_id,))
+
+
 def test_lifecycle_review_refusal_and_quiet_hours_shift():
     # Divya has negative feedback at Koramangala -> review link refused.
     ref = dispatch_tool("generate_review_link", {

@@ -8,6 +8,7 @@ import {
   LayoutGrid,
   Plus,
   RotateCcw,
+  Settings,
   LogOut,
   Menu,
   ArrowRight,
@@ -48,6 +49,7 @@ import { HistoryDrawer } from './HistoryDrawer';
 import { IMessagePromptPopup } from './IMessagePromptPopup';
 import { BrandLogo } from './BrandLogo';
 import { IMessageQRModal } from './IMessageQRModal';
+import { SettingsModal } from './SettingsModal';
 
 type ChatShellProps = {
   user: AuthUser;
@@ -66,6 +68,7 @@ export const ChatShell: React.FC<ChatShellProps> = ({ user, onLogout }) => {
   const [modelMenuOpen, setModelMenuOpen] = useState(false);
   const [showIMessagePopup, setShowIMessagePopup] = useState(false);
   const [qrModalOpen, setQrModalOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [sending, setSending] = useState(false);
   const [loadingThreads, setLoadingThreads] = useState(true);
   const [apiError, setApiError] = useState<string | null>(null);
@@ -436,6 +439,15 @@ export const ChatShell: React.FC<ChatShellProps> = ({ user, onLogout }) => {
           </button>
           <button
             type="button"
+            title="Settings & memory"
+            aria-label="Settings"
+            onClick={() => setSettingsOpen(true)}
+            className="w-9 h-9 rounded-full flex items-center justify-center text-muted hover:text-charcoal hover:bg-surface-alt/80 transition"
+          >
+            <Settings className="w-[17px] h-[17px]" strokeWidth={1.7} />
+          </button>
+          <button
+            type="button"
             title={`Sign out (${user.name})`}
             aria-label="Sign out"
             onClick={onLogout}
@@ -541,6 +553,16 @@ export const ChatShell: React.FC<ChatShellProps> = ({ user, onLogout }) => {
                 )}
               </div>
             )}
+
+            <button
+              type="button"
+              onClick={() => setSettingsOpen(true)}
+              aria-label="Settings"
+              title="Settings & memory"
+              className="md:hidden inline-flex items-center justify-center bg-white border border-charcoal/8 rounded-full p-2 shadow-pill hover:bg-surface-alt/70 transition text-charcoal"
+            >
+              <Settings className="w-3.5 h-3.5 text-charcoal" />
+            </button>
 
             <button
               type="button"
@@ -775,6 +797,9 @@ export const ChatShell: React.FC<ChatShellProps> = ({ user, onLogout }) => {
 
       {/* QR Code modal */}
       <IMessageQRModal open={qrModalOpen} onClose={() => setQrModalOpen(false)} />
+
+      {/* Settings & Memory modal */}
+      <SettingsModal open={settingsOpen} user={user} onClose={() => setSettingsOpen(false)} />
 
       {/* Left slide-out Chats & Static Demo Previews drawer */}
       <HistoryDrawer

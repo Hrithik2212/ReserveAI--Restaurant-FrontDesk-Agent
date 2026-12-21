@@ -239,3 +239,30 @@ export type SendMessageResponse = {
     detail: Record<string, unknown>;
   }[];
 };
+
+export type MemoryItem = {
+  id: string;
+  subject: string;
+  category: string;
+  content: string;
+  confidence: number;
+  status: 'active' | 'superseded' | 'expired';
+  created_at: string;
+};
+
+export type PeerCardSummary = {
+  user_id?: string;
+  home_city?: string;
+  preferred_areas?: string[];
+  dietary_summary?: string[];
+  companions_diet?: unknown[];
+  favorite_dishes?: string[];
+  rolling_summary?: string;
+  updated_at?: string;
+};
+
+export type MemoriesResponse = {
+  user_id: string;
+  memories: MemoryItem[];
+  peer_card: PeerCardSummary;
+};

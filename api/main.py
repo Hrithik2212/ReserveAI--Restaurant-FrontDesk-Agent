@@ -34,6 +34,7 @@ from agent.service import (
     sanitize_guest_name,
 )
 from db import ensure_message_columns, get_conn
+from tools.memory import delete_memory, list_memories
 from tools.reactions import react_to_message
 
 logger = logging.getLogger(__name__)
@@ -238,6 +239,26 @@ def set_message_reaction(message_id: str, req: ReactionRequest):
     if not res.get("ok"):
         raise HTTPException(status_code=400, detail=res.get("error") or "Reaction failed")
     return res
+
+
+@app.get("/api/memories")
+def get_memories(
+    user_id: str = Query(...),
+    include_inactive: bool = Query(default=False),
+):
+    res = list_memories(user_id=user_id, include_inactive=include_inactive)
+    if not res.get("ok"):
+        raise HTTPException(status_code=404, detail=res.get("error") or "User not found")
+    return res["data"]
+
+
+@app.delete("/api/memories/{memory_id}")
+def remove_memory(memory_id: str, user_id: str = Query(...)):
+    res = delete_memory(user_id=user_id, memory_id=memory_id)
+    if not res.get("ok"):
+        status = 400 if "Invalid" in (res.get("error") or "") else 404
+        raise HTTPException(status_code=status, detail=res.get("error") or "Memory not found")
+    return res["data"]
 
 
 @app.get("/api/scheduled-events")

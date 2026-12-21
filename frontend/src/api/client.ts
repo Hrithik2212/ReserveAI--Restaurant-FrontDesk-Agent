@@ -2,6 +2,7 @@ import {
   ConversationThread,
   DemoGuestPreset,
   LoginResponse,
+  MemoriesResponse,
   ModelsCatalogResponse,
   SendMessageResponse,
 } from '../types/chat';
@@ -90,5 +91,24 @@ export async function sendChatMessage(
         model: opts?.model,
       }),
     }
+  );
+}
+
+export async function fetchMemories(
+  userId: string,
+  includeInactive = false
+): Promise<MemoriesResponse> {
+  return apiFetch<MemoriesResponse>(
+    `/api/memories?user_id=${encodeURIComponent(userId)}&include_inactive=${includeInactive}`
+  );
+}
+
+export async function deleteMemory(
+  userId: string,
+  memoryId: string
+): Promise<{ deleted: boolean; id: string }> {
+  return apiFetch<{ deleted: boolean; id: string }>(
+    `/api/memories/${encodeURIComponent(memoryId)}?user_id=${encodeURIComponent(userId)}`,
+    { method: 'DELETE' }
   );
 }
